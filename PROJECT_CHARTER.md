@@ -2,7 +2,7 @@
 
 | Atribut | Nilai |
 |---|---|
-| Nama proyek | JobTrack (nama kerja, belum final) |
+| Nama proyek | Jejakerja |
 | Versi dokumen | 1.0 (disetujui) |
 | Tanggal | 8 Desember 2026 |
 | Pemilik proyek | Rommy |
