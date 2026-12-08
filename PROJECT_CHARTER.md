@@ -31,7 +31,7 @@ Rincian lengkap ada di `docs/initiation/PROJECT_SCOPE.md`.
 Lihat `docs/initiation/BUSINESS_CASE.md` bagian KPI.
 
 ## 6. Pendekatan Delivery
-- Polyrepo: `jobtrack-docs`, `jobtrack-api`, `jobtrack-web`, `jobtrack-extension`, `jobtrack-rules`.
+- Polyrepo: `jejakerja-docs`, `jejakerja-api`, `jejakerja-web`, `jejakerja-extension`, `jejakerja-rules`.
 - AI-assisted development: Claude untuk discovery dan dokumen, Google Stitch untuk UI/UX, Claude Code untuk implementasi, GitHub untuk version control dan CI.
 - Target MVP di staging: 7 hari kerja setelah dokumen inti disetujui.
 - Publikasi ke Chrome Web Store berada di luar target 7 hari.
