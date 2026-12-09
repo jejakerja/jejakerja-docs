@@ -1,6 +1,6 @@
 # SPRINT PLAN
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 Panjang sprint 7 hari. Kapasitas asumsi 70 jam per sprint (lihat EFFORT_ESTIMATION). Tanggal mulai ditentukan saat Fase 08 selesai.
 

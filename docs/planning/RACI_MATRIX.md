@@ -1,6 +1,6 @@
 # RACI MATRIX
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 R: Responsible (mengerjakan), A: Accountable (bertanggung jawab akhir, menyetujui), C: Consulted, I: Informed.
 

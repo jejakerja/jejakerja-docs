@@ -1,6 +1,6 @@
 # PRODUCT BACKLOG
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 Setiap item memiliki referensi requirement, acceptance criteria, dependensi, estimasi, dan owner (quality gate Fase 07).
 

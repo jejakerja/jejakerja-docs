@@ -33,8 +33,8 @@ Lihat `docs/initiation/BUSINESS_CASE.md` bagian KPI.
 ## 6. Pendekatan Delivery
 - Polyrepo: `jejakerja-docs`, `jejakerja-api`, `jejakerja-web`, `jejakerja-extension`, `jejakerja-rules`.
 - AI-assisted development: Claude untuk discovery dan dokumen, Google Stitch untuk UI/UX, Claude Code untuk implementasi, GitHub untuk version control dan CI.
-- Target MVP di staging: 7 hari kerja setelah dokumen inti disetujui.
-- Publikasi ke Chrome Web Store berada di luar target 7 hari.
+- Target MVP siap beta: 4 sprint x 7 hari (sekitar 240 jam, kapasitas 10 jam per hari), sesuai `docs/planning/RELEASE_PLAN.md` (CR-07).
+- Publikasi ke Chrome Web Store berada di luar target 4 sprint.
 
 ## 7. Peran dan Tanggung Jawab
 Pemilik proyek memegang seluruh peran manusia dalam panduan (sponsor, product owner, process owner, reviewer, approver rilis). AI tidak boleh menyetujui risiko, mengakses production, atau merilis tanpa izin eksplisit pemilik proyek. Rincian di `docs/initiation/STAKEHOLDER_REGISTER.md`.

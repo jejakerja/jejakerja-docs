@@ -1,6 +1,6 @@
 # DEPENDENCY MATRIX
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 ## 1. Dependensi Antar Task
 | Task | Bergantung pada | Dibutuhkan oleh | Sprint |

@@ -53,7 +53,7 @@ Item out of scope nomor 4 sampai 7, ditambah email forwarding sebagai fallback u
 1. Biaya operasional Rp0 di tahap awal.
 2. Tanpa VPS dan tanpa server yang harus menyala di laptop pemilik.
 3. Dikerjakan satu orang dengan bantuan AI.
-4. Target MVP di staging 7 hari kerja setelah dokumen inti disetujui.
+4. Target MVP siap beta dalam 4 sprint x 7 hari (CR-07).
 
 ## 6. Dependensi
 Supabase, Google Cloud Run, Vercel, Gemini API, Gemini Nano di Chrome, struktur Gmail web, struktur halaman platform job, GitHub.
@@ -65,5 +65,5 @@ Go dengan Fiber dan sqlc, PostgreSQL di Supabase, Next.js dengan Tailwind dan sh
 | Tahap | Durasi |
 |---|---|
 | Dokumen inti (Fase 02 sampai 08) | Bagian dari Hari 1 sampai 2, dibantu AI |
-| Implementasi MVP sampai staging | 7 hari kerja |
+| Implementasi MVP sampai siap beta | 4 sprint x 7 hari, sekitar 240 jam (lihat docs/planning/EFFORT_ESTIMATION.md) |
 | Fase 12 sampai 15 | Saat menjelang publikasi |

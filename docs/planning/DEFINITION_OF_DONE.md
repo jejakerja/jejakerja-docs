@@ -1,6 +1,6 @@
 # DEFINITION OF DONE
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 Sebuah item dianggap selesai jika semua poin berikut terpenuhi. Daftar ini sama dengan bagian "Definisi selesai" di `CLAUDE.md` setiap repo.
 

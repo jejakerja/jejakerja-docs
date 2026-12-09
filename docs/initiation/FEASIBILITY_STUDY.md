@@ -24,7 +24,7 @@ Skala penilaian: Layak, Layak bersyarat, Tidak layak.
 Biaya awal mendekati Rp0. Lihat `BUSINESS_CASE.md` bagian Biaya. Risiko: kuota free tier berubah sewaktu-waktu.
 
 ## 4. Kelayakan Jadwal: Layak bersyarat
-- Target MVP di staging dalam 7 hari kerja setelah dokumen inti disetujui.
+- Target awal 7 hari direvisi menjadi 4 sprint x 7 hari setelah estimasi rinci di Fase 07 (CR-07).
 - Syarat: scope dibekukan, spike Gmail berhasil, dan fitur pasca MVP tidak ditarik masuk.
 - Titik rawan keterlambatan: E2EE dan pembacaan Gmail.
 

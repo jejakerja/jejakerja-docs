@@ -1,6 +1,6 @@
 # EFFORT ESTIMATION
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 ## 1. Metode
 Three-point estimation (PERT) per task: O (optimis), M (paling mungkin), P (pesimis). Estimasi E = (O + 4M + P) / 6, simpangan SD = (P - O) / 6.

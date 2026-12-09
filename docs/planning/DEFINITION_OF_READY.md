@@ -1,6 +1,6 @@
 # DEFINITION OF READY
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 07
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 
 Sebuah item backlog boleh dikerjakan jika semua poin berikut terpenuhi.
 
