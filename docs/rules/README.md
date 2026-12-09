@@ -16,6 +16,7 @@ Folder ini adalah sumber utama aturan kerja untuk manusia dan AI coding agent di
 | database.md | Migrasi, query, dan endpoint API |
 | dependencies.md | Sebelum menambah library |
 | documentation.md | Saat perilaku, keputusan, atau kontrak berubah |
+| environments-release.md | Pekerjaan config, environment, CI, deploy, migrasi di luar local, dan rilis |
 | templates/CLAUDE.<repo>.md | Disalin menjadi `CLAUDE.md` di root setiap repo kode |
 
 ## Sinkronisasi ke repo kode
@@ -23,4 +24,4 @@ Folder ini adalah sumber utama aturan kerja untuk manusia dan AI coding agent di
 2. Salin semua file aturan ke `docs/rules/` di repo tersebut.
 3. Perubahan aturan hanya dilakukan di jejakerja-docs, lalu disalin ulang. CI di repo kode (Fase 08) akan memeriksa salinan tetap sama dengan versi di jejakerja-docs.
 
-Catatan: keputusan arsitektur tetap di `docs/architecture/ADR/`, bukan `docs/decisions/`, agar konsisten dengan struktur dokumen yang sudah disetujui.
+Catatan: keputusan arsitektur tetap di `docs/architecture/ADR/` dan berfungsi sebagai `docs/decisions/` yang diminta panduan environment, agar konsisten dengan struktur dokumen yang sudah disetujui.

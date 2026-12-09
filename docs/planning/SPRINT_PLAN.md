@@ -1,10 +1,10 @@
 # SPRINT PLAN
 
-Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
+Versi 1.2 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09) | Pemilik: Rommy | Fase 07
 
 Panjang sprint 7 hari. Kapasitas asumsi 70 jam per sprint (lihat EFFORT_ESTIMATION). Tanggal mulai ditentukan saat Fase 08 selesai.
 
-## Sprint 1 (70.6 jam)
+## Sprint 1 (73.8 jam)
 Tujuan: Fondasi berjalan: repo publik, CI dengan pemindaian keamanan, kontrak API, kripto, API inti di staging, login extension, dan keputusan spike Gmail.
 
 | Task | Item | Estimasi |
@@ -27,6 +27,7 @@ Tujuan: Fondasi berjalan: repo publik, CI dengan pemindaian keamanan, kontrak AP
 | T-060 | Scaffold WXT, manifest dan permission, i18n, tema | 3.2 |
 | T-061 | Login lewat launchWebAuthFlow dan penyimpanan token | 3.3 |
 | T-085 | Pemindaian di CI: CodeQL, Semgrep, Gitleaks (pre-commit dan CI), OSV-Scanner, govulncheck | 3.2 |
+| T-093 | Modul config terpusat dengan validasi, .env.example berkomentar, dan penegakan linter di api, web, extension; inventaris hardcode | 3.2 |
 
 ## Sprint 2 (74.1 jam)
 Tujuan: Desain lengkap di Stitch selesai di awal sprint; pencatatan otomatis end-to-end: deteksi 4 platform, pembacaan Gmail, matching, mesin status, vault terenkripsi, login dan layar kunci dashboard. Beban sedikit di atas kapasitas.
@@ -77,8 +78,8 @@ Tujuan: MVP hampir lengkap: backfill, popup, onboarding, ringkasan dan kanban, P
 | T-088 | Header keamanan web dan API (CSP, HSTS, X-Content-Type-Options, Referrer-Policy) | 2.0 |
 | T-089 | Korpus uji prompt injection untuk rule learning | 3.0 |
 
-## Sprint 4 (57.3 jam)
-Tujuan: Siap beta: detail lamaran, pengaturan, admin, supply chain (SBOM, cosign, Scorecard), ZAP, E2E, uji keamanan dan laporan pentest, aksesibilitas, perbaikan bug, UAT.
+## Sprint 4 (65.6 jam)
+Tujuan: Siap beta: detail lamaran, pengaturan, admin, setup production dengan approval, uji rollback dan restore, supply chain (SBOM, cosign, Scorecard), ZAP, E2E, uji keamanan dan laporan pentest, aksesibilitas, perbaikan bug, UAT.
 
 | Task | Item | Estimasi |
 |---|---|---|
@@ -94,12 +95,14 @@ Tujuan: Siap beta: detail lamaran, pengaturan, admin, supply chain (SBOM, cosign
 | T-086 | Supply chain: Trivy scan image, SBOM CycloneDX, tanda tangan cosign, OpenSSF Scorecard, pin Actions ke SHA | 4.3 |
 | T-08A | ZAP baseline otomatis di CI terhadap staging | 2.2 |
 | T-08B | Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio | 6.2 |
+| T-091 | Setup production (Supabase, Cloud Run, Vercel, bucket rule, GitHub Environment dengan approval) dan deploy beta pertama | 4.3 |
+| T-092 | Uji rollback semua komponen di staging dan uji restore backup database | 4.0 |
 
 ## Urutan Hari Sprint 1
 | Hari | Fokus |
 |---|---|
 | 1 | T-001, T-010, T-020 (spike Gmail dimulai paling awal karena risiko tertinggi) |
-| 2 | T-020 selesai dan keputusan ADR-005, T-011, T-085 (pemindaian keamanan di CI), T-012, T-013 |
+| 2 | T-020 selesai dan keputusan ADR-005, T-093 (modul config), T-011, T-085 (pemindaian keamanan di CI), T-012, T-013 |
 | 3 | T-014, T-030, T-031 (kripto, review manual) |
 | 4 | T-040, T-041, T-042 |
 | 5 | T-044 |

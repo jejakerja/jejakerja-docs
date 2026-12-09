@@ -11,7 +11,8 @@ Sistem ini dipakai banyak orang dan menyimpan data pribadi yang terenkripsi. Set
 - Aturan bersama: docs/rules/ (sumber utama; repo kode menyalin folder ini). Untuk pekerjaan dokumen, baca docs/rules/documentation.md dan docs/rules/ai-agent.md
 - Template CLAUDE.md per repo: docs/rules/templates/
 - Requirement: docs/requirements/; business rules: docs/business-analysis/BUSINESS_RULES.md
-- Keputusan: docs/architecture/ADR/
+- Keputusan: docs/architecture/ADR/ (berfungsi sebagai docs/decisions/)
+- Environment dan rilis: docs/environments.md, docs/deployment.md, docs/rules/environments-release.md
 - UI: docs/ui-ux/ dan jejakerja-brand-kit/v1.1/
 
 ## Cara kerja dokumen

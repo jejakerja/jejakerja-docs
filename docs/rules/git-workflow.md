@@ -2,9 +2,14 @@
 
 ## Branch
 - `main` selalu bisa di-deploy ke staging. Dilarang push langsung ke `main`; semua lewat Pull Request.
-- Nama branch: `<tipe>/<task-id>-<ringkas>`, contoh `feat/T-064-detektor-glints`, `fix/T-065-thread-ganda`.
-- Tipe: `feat`, `fix`, `refactor`, `test`, `docs`, `chore`, `ci`, `spike`.
-- Branch `spike/*` boleh berisi kode eksperimen dan tidak di-merge; hasilnya dicatat sebagai ADR atau dokumen.
+- Nama branch: `<jenis>/<task-id>-<ringkas>` dengan tiga jenis saja (`environments-release.md`):
+  | Jenis | Untuk | Contoh |
+  |---|---|---|
+  | `feature/` | Fitur baru | `feature/T-064-detektor-glints` |
+  | `fix/` | Perbaikan bug | `fix/T-065-thread-ganda` |
+  | `chore/` | Infrastruktur, CI, dokumentasi, refactor, tes, dependency, spike | `chore/T-011-ci`, `chore/T-020-spike-gmail` |
+- Branch spike (`chore/T-xxx-spike-...`) boleh berisi kode eksperimen dan tidak di-merge; hasilnya dicatat sebagai ADR atau dokumen.
+- Branch dihapus setelah merge oleh GitHub (pengaturan repo), bukan dihapus manual oleh AI agent.
 
 ## Commit
 - Format Conventional Commits: `<tipe>(<scope>): <ringkasan>`, contoh `feat(core): matching email ke lamaran`.

@@ -1,6 +1,6 @@
 # PRODUCT BACKLOG
 
-Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
+Versi 1.2 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09) | Pemilik: Rommy | Fase 07
 
 Setiap item memiliki referensi requirement, acceptance criteria, dependensi, estimasi, dan owner (quality gate Fase 07).
 
@@ -78,5 +78,8 @@ Setiap item memiliki referensi requirement, acceptance criteria, dependensi, est
 | T-08B | Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio | Enabler | semua | KPI-05 | - | DoD dan dokumen acuan | M | 6.2 | T-081 | S4 | Rommy |
 | T-08C | SECURITY.md, security.txt, kebijakan pelaporan celah, badge di README | Enabler | semua | ADR-013 | - | DoD dan dokumen acuan | M | 1.2 | T-010 | S2 | Rommy |
 | T-090 | Desain lengkap di Google Stitch memakai DESIGN.md dan paket prompt (prioritas 1 dan 2), cek terhadap design system, ekspor ke brand kit 1.2 | Story | brand-kit | FR-30..36, NFR-28 | US-09, US-11, US-18, US-21, US-22, US-23, US-24, US-25, US-26 | AC-30.x, AC-31.x, AC-32.x, AC-33.x, AC-34.x, AC-35.x, AC-36.x, AC-28.x | M | 9.3 | - | S2 | Rommy |
+| T-093 | Modul config terpusat dengan validasi, .env.example berkomentar, dan penegakan linter di api, web, extension; inventaris hardcode | Enabler | semua | ADR-014, SR-17 | - | DoD dan dokumen acuan | M | 3.2 | T-010 | S1 | Rommy |
+| T-091 | Setup production (Supabase, Cloud Run, Vercel, bucket rule, GitHub Environment dengan approval) dan deploy beta pertama | QA | semua | ADR-014, NFR-27 | US-20 | AC-27.x | S | 4.3 | T-04A, T-080 | S4 | Rommy |
+| T-092 | Uji rollback semua komponen di staging dan uji restore backup database | QA | semua | ADR-014, docs/deployment.md | - | DoD dan dokumen acuan | M | 4.0 | T-04A | S4 | Rommy |
 
 Catatan: `AC-NN.x` berarti seluruh acceptance criteria untuk FR tersebut di `docs/requirements/ACCEPTANCE_CRITERIA.md`.

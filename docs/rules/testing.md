@@ -11,7 +11,7 @@
 - Dilarang klaim "sudah jalan" tanpa menunjukkan output tes.
 
 ## Pengecualian yang Diizinkan
-- Branch `spike/*` tidak wajib tes karena tidak di-merge.
+- Branch spike (`chore/T-xxx-spike-...`) tidak wajib tes karena tidak di-merge.
 - Perubahan teks katalog i18n, gaya visual di dalam token, dan dokumentasi tidak wajib tes baru, cukup tes yang ada tetap lulus.
 - Kode hasil generate tidak dites langsung; yang dites adalah pemakainya.
 - Komponen UI presentational sederhana cukup dicakup E2E atau tes halaman, tidak wajib unit test sendiri.

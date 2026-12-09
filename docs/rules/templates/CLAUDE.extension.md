@@ -24,6 +24,7 @@ Aturan ada di `docs/rules/` (salinan dari repo jejakerja-docs; jangan diedit di 
 - Selalu (AI coding agent): docs/rules/ai-agent.md
 - Branch, commit, PR, rilis: docs/rules/git-workflow.md
 - Library baru: docs/rules/dependencies.md
+- Config, environment, CI, deploy, rilis: docs/rules/environments-release.md
 - Perilaku, keputusan, atau kontrak berubah: docs/rules/documentation.md
 - Semua perubahan di repo ini: docs/rules/extension.md
 - Struktur, modul baru, dependency baru: docs/rules/architecture.md
@@ -42,8 +43,9 @@ Aturan ada di `docs/rules/` (salinan dari repo jejakerja-docs; jangan diedit di 
    - Tingkat 2 (dependency baru, permission, migrasi, kontrak, kripto, auth, RLS, tes dilemahkan, lintas repo, CI atau deploy): jelaskan rencana dan risiko, TUNGGU persetujuan.
 3. Kerjakan bertahap, satu PR untuk satu task backlog (docs/rules/git-workflow.md).
 4. Dilarang mengubah di luar scope task atau rewrite total tanpa izin.
-5. Dilarang deploy production, memakai secret production, atau menjalankan perintah destruktif.
-6. Jika ragu, TANYA.
+5. Dilarang menyentuh production, memakai data atau secret production, menulis secret asli di mana pun, menebak nilai konfigurasi, menonaktifkan tes atau CI, dan menjalankan perintah destruktif.
+6. Environment variable hanya dibaca lewat modul config terpusat; setiap variabel baru ditambahkan ke `.env.example` dengan komentar.
+7. Jika ragu, TANYA.
 
 ## Catatan khusus repo ini
 - Extension pasif di halaman platform job (NFR-17): tanpa request tambahan, klik otomatis, atau injeksi UI.

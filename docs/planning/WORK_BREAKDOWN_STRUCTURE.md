@@ -1,6 +1,6 @@
 # WORK BREAKDOWN STRUCTURE
 
-Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
+Versi 1.2 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09) | Pemilik: Rommy | Fase 07
 
 Struktur: Proyek, Work Package (WP), Task. Estimasi per task ada di `EFFORT_ESTIMATION.md`.
 
@@ -15,6 +15,7 @@ Jejakerja MVP
 |   +-- T-012 Kontrak OpenAPI v0 dan generate klien TypeScript
 |   +-- T-013 Docker Compose lokal: PostgreSQL dan Supabase CLI
 |   +-- T-014 Token desain terang dan gelap, preset Tailwind, kerangka katalog i18n id dan en di core
+|   +-- T-093 Modul config terpusat dengan validasi, .env.example berkomentar, dan penegakan linter di api, web, extension; inventaris hardcode
 +-- WP-2 Spike Gmail web
 |   +-- T-020 Spike Gmail web: daftar email, pencarian, baca thread, ritme backfill; putuskan gmail.js atau parser sendiri
 +-- WP-3 jejakerja-core
@@ -73,6 +74,8 @@ Jejakerja MVP
 |   +-- T-082 Audit aksesibilitas kedua tema
 |   +-- T-083 Buffer perbaikan bug
 |   +-- T-084 UAT bersama minimal 3 tester
+|   +-- T-091 Setup production (Supabase, Cloud Run, Vercel, bucket rule, GitHub Environment dengan approval) dan deploy beta pertama
+|   +-- T-092 Uji rollback semua komponen di staging dan uji restore backup database
 +-- WP-9 DevSecOps dan portofolio security
 |   +-- T-085 Pemindaian di CI: CodeQL, Semgrep, Gitleaks (pre-commit dan CI), OSV-Scanner, govulncheck
 |   +-- T-086 Supply chain: Trivy scan image, SBOM CycloneDX, tanda tangan cosign, OpenSSF Scorecard, pin Actions ke SHA
@@ -90,14 +93,14 @@ Jejakerja MVP
 | WP | Nama | Jumlah task | Estimasi (jam) |
 |---|---|---|---|
 | WP-0 | Persiapan | 2 | 8.4 |
-| WP-1 | Fondasi engineering | 5 | 15.8 |
+| WP-1 | Fondasi engineering | 6 | 19.0 |
 | WP-2 | Spike Gmail web | 1 | 6.3 |
 | WP-3 | jejakerja-core | 10 | 35.4 |
 | WP-4 | jejakerja-api | 11 | 41.6 |
 | WP-5 | jejakerja-rules | 2 | 9.5 |
 | WP-6 | jejakerja-extension | 12 | 50.4 |
 | WP-7 | jejakerja-web | 10 | 46.0 |
-| WP-8 | Kualitas dan keamanan | 5 | 26.4 |
+| WP-8 | Kualitas dan keamanan | 7 | 34.7 |
 | WP-9 | DevSecOps dan portofolio security | 8 | 25.3 |
 | WP-10 | Desain UI | 1 | 9.3 |
-| | Total | 67 | 274.4 |
+| | Total | 70 | 285.9 |

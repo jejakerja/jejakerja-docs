@@ -1,13 +1,13 @@
 # DEPENDENCY MATRIX
 
-Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
+Versi 1.2 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09) | Pemilik: Rommy | Fase 07
 
 ## 1. Dependensi Antar Task
 | Task | Bergantung pada | Dibutuhkan oleh | Sprint |
 |---|---|---|---|
 | T-001 | - | T-010, T-04A | S1 |
 | T-002 | - | T-033, T-038, T-050 | S1 |
-| T-010 | T-001 | T-011, T-012, T-013, T-014, T-020, T-08C | S1 |
+| T-010 | T-001 | T-011, T-012, T-013, T-014, T-020, T-08C, T-093 | S1 |
 | T-011 | T-010 | T-085 | S1 |
 | T-012 | T-010 | T-040 | S1 |
 | T-013 | T-010 | T-041 | S1 |
@@ -33,7 +33,7 @@ Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 
 | T-047 | T-041, T-042 | T-049, T-081 | S3 |
 | T-048 | T-041 | T-049, T-06B, T-089 | S3 |
 | T-049 | T-047, T-048 | T-079 | S4 |
-| T-04A | T-040, T-001 | T-086, T-08A | S1 |
+| T-04A | T-040, T-001 | T-086, T-08A, T-091, T-092 | S1 |
 | T-050 | T-002, T-037 | T-051 | S2 |
 | T-051 | T-050, T-038 | T-063 | S2 |
 | T-060 | T-014 | T-061, T-063 | S1 |
@@ -58,7 +58,7 @@ Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 
 | T-077 | T-071, T-043 | T-080, T-082 | S4 |
 | T-078 | T-070 | - | S3 |
 | T-079 | T-049 | - | S4 |
-| T-080 | T-068, T-077 | T-084 | S4 |
+| T-080 | T-068, T-077 | T-084, T-091 | S4 |
 | T-081 | T-044, T-047 | T-08B | S4 |
 | T-082 | T-077 | - | S4 |
 | T-083 | - | - | S4 |
@@ -72,11 +72,14 @@ Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 
 | T-08B | T-081 | - | S4 |
 | T-08C | T-010 | - | S2 |
 | T-090 | - | - | S2 |
+| T-093 | T-010 | - | S1 |
+| T-091 | T-04A, T-080 | - | S4 |
+| T-092 | T-04A | - | S4 |
 
 ## 2. Critical Path
-Rantai dependensi terpanjang (42.7 jam kerja berurutan):
+Rantai dependensi terpanjang (42.8 jam kerja berurutan):
 
-T-001 -> T-010 -> T-012 -> T-040 -> T-042 -> T-044 -> T-062 -> T-068 -> T-080 -> T-084
+T-001 -> T-010 -> T-012 -> T-040 -> T-042 -> T-044 -> T-062 -> T-068 -> T-080 -> T-091
 
 Keterlambatan pada task di rantai ini langsung menggeser selesainya MVP.
 

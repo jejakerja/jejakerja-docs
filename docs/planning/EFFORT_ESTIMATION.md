@@ -1,6 +1,6 @@
 # EFFORT ESTIMATION
 
-Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
+Versi 1.2 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09) | Pemilik: Rommy | Fase 07
 
 ## 1. Metode
 Three-point estimation (PERT) per task: O (optimis), M (paling mungkin), P (pesimis). Estimasi E = (O + 4M + P) / 6, simpangan SD = (P - O) / 6.
@@ -81,17 +81,20 @@ Three-point estimation (PERT) per task: O (optimis), M (paling mungkin), P (pesi
 | T-08B | Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio | 4 | 6 | 9 | 6.2 | 0.8 |
 | T-08C | SECURITY.md, security.txt, kebijakan pelaporan celah, badge di README | 1 | 1 | 2 | 1.2 | 0.2 |
 | T-090 | Desain lengkap di Google Stitch memakai DESIGN.md dan paket prompt (prioritas 1 dan 2), cek terhadap design system, ekspor ke brand kit 1.2 | 6 | 9 | 14 | 9.3 | 1.3 |
+| T-093 | Modul config terpusat dengan validasi, .env.example berkomentar, dan penegakan linter di api, web, extension; inventaris hardcode | 2 | 3 | 5 | 3.2 | 0.5 |
+| T-091 | Setup production (Supabase, Cloud Run, Vercel, bucket rule, GitHub Environment dengan approval) dan deploy beta pertama | 3 | 4 | 7 | 4.3 | 0.7 |
+| T-092 | Uji rollback semua komponen di staging dan uji restore backup database | 2 | 4 | 6 | 4.0 | 0.7 |
 
 ## 4. Total
 | Ukuran | Nilai |
 |---|---|
-| Total estimasi (E) | 274.4 jam |
-| Simpangan total | 5.5 jam |
-| Rentang keyakinan sekitar 95% | 263 sampai 285 jam |
+| Total estimasi (E) | 285.9 jam |
+| Simpangan total | 5.6 jam |
+| Rentang keyakinan sekitar 95% | 275 sampai 297 jam |
 | Kapasitas per sprint (asumsi) | 70 jam |
-| Jumlah sprint yang dibutuhkan | 3.9, dibulatkan menjadi 4 sprint |
+| Jumlah sprint yang dibutuhkan | 4.1 (kapasitas 4 sprint = 280 jam) |
 
 ## 5. Kesimpulan
-Seluruh scope MVP yang sudah disetujui (36 FR, termasuk dua bahasa, mode gelap, responsif, dan pipeline DevSecOps) membutuhkan sekitar 274 jam. Dengan kapasitas 70 jam per minggu, scope ini tidak muat dalam satu sprint 7 hari. Rencana realistis: 4 sprint 7 hari (sekitar 28 hari). Sprint 1 tetap 7 hari dan menghasilkan fondasi yang berjalan di staging.
+Seluruh scope MVP yang sudah disetujui (36 FR, termasuk dua bahasa, mode gelap, responsif, dan pipeline DevSecOps) membutuhkan sekitar 286 jam. Dengan kapasitas 70 jam per minggu, scope ini membutuhkan 4 sprint 7 hari (sekitar 28 hari). Total estimasi sedikit melebihi kapasitas 4 sprint (sekitar 6 jam); selisih ini diserap buffer bug T-083 jika tidak terpakai penuh, atau menggeser M4 sekitar 1 hari. Sprint 1 tetap 7 hari dan menghasilkan fondasi yang berjalan di staging.
 
 Simpangan total kecil karena dihitung dengan asumsi task independen. Dalam praktik risiko saling terkait (misalnya Gmail berubah), sehingga buffer bug di Sprint 4 tetap dipertahankan.
