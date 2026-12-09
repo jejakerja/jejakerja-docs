@@ -67,3 +67,5 @@ Prioritas MoSCoW: M (Must), S (Should), C (Could). Komponen: EXT (extension), WE
 | FR-32 | Halaman pengaturan: aktif atau nonaktif pembacaan Gmail, platform yang dipantau | M | WEB, EXT | PP-07 |
 | FR-33 | Popup extension menampilkan status halaman saat ini, 5 lamaran terakhir, dan tautan ke dashboard | M | EXT | |
 | FR-34 | Onboarding setelah install: login, pengaturan kunci enkripsi, izin Gmail | M | EXT, WEB | PP-07 |
+| FR-35 | Pengguna harus bisa memilih bahasa antarmuka Indonesia atau Inggris untuk extension, dashboard, dan landing; default mengikuti bahasa browser dengan fallback Indonesia | M | EXT, WEB | CR-06 |
+| FR-36 | Pengguna harus bisa memilih tema Sistem, Terang, atau Gelap untuk extension dan dashboard; default Sistem | M | EXT, WEB | CR-06 |

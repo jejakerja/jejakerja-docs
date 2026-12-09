@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Jejakerja UI kit v1.1</title>
+<style>
+@font-face{font-family:Lexend;font-weight:500;src:url(lexend-latin-500-normal.woff2)}
+@font-face{font-family:Lexend;font-weight:600;src:url(lexend-latin-600-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:400;src:url(figtree-latin-400-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:500;src:url(figtree-latin-500-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:600;src:url(figtree-latin-600-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:700;src:url(figtree-latin-700-normal.woff2)}
+:root{
+--p50:#F3F5FF;--p100:#E6EBFF;--p200:#CBD5FF;--p300:#A9B9FD;--p400:#8199FA;--p500:#6383F5;--p600:#4B66D9;--p900:#232F66;
+--m0:#FFFFFF;--m50:#F7F8FC;--m100:#EEF0F7;--m200:#DDE1EE;--m500:#6B7392;--m600:#5F6786;--m700:#3E4560;--m900:#1F2437;--night:#161B33;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Figtree;color:var(--m900);background:#e9ebf3;padding:40px;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3,.lex{font-family:Lexend;font-weight:600}
+.frame{background:var(--m50);overflow:hidden;position:relative}
+.white{background:#fff}
+/* badges */
+.b{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;white-space:nowrap}
+.b.sm{font-size:12px;padding:2px 9px}
+.s-applied{background:#EEF0F7;color:#3E4560}
+.s-assessment{background:#E6EBFF;color:#3B50B0}
+.s-interview{background:#F1EAFE;color:#7048C4}
+.s-offer{background:#E3F6EC;color:#27704C}
+.s-rejected{background:#FDE8EA;color:#A0424D}
+.s-ghosted{background:#FDF3DF;color:#8C5C0E}
+.s-withdrawn{background:#fff;color:#5F6786;border:1px solid #DDE1EE}
+.r-aman{background:#E3F6EC;color:#27704C}.r-waspada{background:#FDF3DF;color:#8C5C0E}.r-bahaya{background:#FDE8EA;color:#A0424D}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:11px 18px;font-weight:600;font-size:15px;border:1px solid transparent;font-family:Figtree}
+.btn.pri{background:var(--p600);color:#fff}
+.btn.sec{background:#fff;color:var(--m900);border-color:var(--m200)}
+.btn.ghost{background:transparent;color:var(--p600)}
+.btn.danger{background:#fff;color:#A0424D;border-color:#F3C5CA}
+.card{background:#fff;border:1px solid var(--m200);border-radius:16px}
+.muted{color:var(--m600)}
+.cap{font-size:13px;color:var(--m600)}
+.logo{display:flex;align-items:center;gap:10px;font-family:Lexend;font-weight:600;font-size:20px;color:var(--m900)}
+.logo svg{width:30px;height:30px}
+input.in,.in{border:1px solid var(--m200);border-radius:10px;padding:10px 12px;font-size:15px;font-family:Figtree;background:#fff;color:var(--m900)}
+/* app shell */
+.app{display:flex;width:1440px;height:900px}
+.side{width:248px;background:#fff;border-right:1px solid var(--m200);padding:22px 16px;display:flex;flex-direction:column;gap:6px}
+.side .logo{margin:0 8px 22px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:10px;font-size:15px;font-weight:500;color:var(--m700)}
+.nav.on{background:var(--p100);color:var(--p900);font-weight:600}
+.nav .cnt{background:var(--p600);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:1px 8px}
+.nav i{display:inline-block;width:16px;height:16px;border-radius:5px;background:var(--m200);margin-right:10px;vertical-align:-2px}
+.nav.on i{background:var(--p500)}
+.side .foot{margin-top:auto;display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;background:var(--m50)}
+.av{width:34px;height:34px;border-radius:50%;background:var(--p200)}
+.main{flex:1;padding:28px 32px;display:flex;flex-direction:column;gap:22px;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{padding:16px 18px}
+.stat .n{font-family:Lexend;font-weight:600;font-size:30px;margin:4px 0}
+.kan{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;flex:1;min-height:0}
+.col{background:var(--m100);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.col h4{font-size:14px;font-weight:700;display:flex;justify-content:space-between;color:var(--m700)}
+.kc{background:#fff;border-radius:12px;padding:12px;border:1px solid var(--m200);display:flex;flex-direction:column;gap:6px}
+.kc b{font-size:14px}
+.kc .row{display:flex;justify-content:space-between;align-items:center}
+.lock{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#27704C;font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- ====== A. PALET ====== -->
+<section id="color-palette" class="frame white" style="width:1400px;padding:56px">
+  <h1 style="font-size:44px">Sistem warna</h1>
+  <p class="muted" style="font-size:19px;margin:8px 0 34px">Versi 1.1. Periwinkle sebagai primary, Mist sebagai neutral, pastel untuk status. Disesuaikan agar lulus WCAG 2.1 AA.</p>
+  <h3 style="font-size:19px;margin-bottom:12px">Primary, Jejak Periwinkle</h3>
+  <div id="prow" style="display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-bottom:28px"></div>
+  <h3 style="font-size:19px;margin-bottom:12px">Neutral, Mist</h3>
+  <div id="mrow" style="display:grid;grid-template-columns:repeat(9,1fr);gap:12px;margin-bottom:28px"></div>
+  <h3 style="font-size:19px;margin-bottom:12px">Status lamaran</h3>
+  <div id="srow" style="display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-bottom:28px"></div>
+  <h3 style="font-size:19px;margin-bottom:12px">Level risiko lowongan</h3>
+  <div id="rrow" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:640px;margin-bottom:28px"></div>
+  <div style="display:flex;gap:24px;font-size:15px;color:var(--m700)">
+    <div class="card" style="padding:16px 18px;flex:1"><b>Aturan 60-30-10.</b> 60% latar putih atau Mist, 30% teks dan garis Mist, 10% periwinkle untuk brand dan aksi.</div>
+    <div class="card" style="padding:16px 18px;flex:1"><b>Aturan kontras.</b> Tombol dan link memakai 600 (5,00:1). 500 hanya untuk logo, ikon, dan teks besar. Teks sekunder di latar Mist memakai mist-600.</div>
+  </div>
+</section>
+
+<!-- ====== B. BADGE ====== -->
+<section id="status-badges" class="frame white" style="width:1400px;padding:48px 56px">
+  <h1 style="font-size:32px;margin-bottom:22px">Badge status dan risiko</h1>
+  <div class="cap" style="margin-bottom:10px">Status lamaran, ukuran normal</div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px">
+    <span class="b s-applied">Dilamar</span><span class="b s-assessment">Tes</span><span class="b s-interview">Interview</span><span class="b s-offer">Ditawari</span><span class="b s-rejected">Ditolak</span><span class="b s-ghosted">Tanpa kabar</span><span class="b s-withdrawn">Dibatalkan</span>
+  </div>
+  <div class="cap" style="margin-bottom:10px">Ukuran kecil (popup dan kartu)</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px">
+    <span class="b sm s-applied">Dilamar</span><span class="b sm s-assessment">Tes</span><span class="b sm s-interview">Interview</span><span class="b sm s-offer">Ditawari</span><span class="b sm s-rejected">Ditolak</span><span class="b sm s-ghosted">Tanpa kabar</span><span class="b sm s-withdrawn">Dibatalkan</span>
+  </div>
+  <div class="cap" style="margin-bottom:10px">Level risiko lowongan, selalu dengan ikon dan label</div>
+  <div style="display:flex;gap:12px">
+    <span class="b r-aman">&#10003; Aman</span><span class="b r-waspada">! Waspada</span><span class="b r-bahaya">&#10005; Bahaya</span>
+  </div>
+</section>
+
+<!-- ====== C. DASHBOARD ====== -->
+<section id="ui-dashboard" class="frame">
+<div class="app">
+  <aside class="side" data-active="Ringkasan"></aside>
+  <main class="main">
+    <div class="top">
+      <div><h1 style="font-size:26px">Halo, selamat datang kembali</h1><p class="cap" style="margin-top:4px">Semua lamaranmu tercatat otomatis dari 5 sumber.</p></div>
+      <div style="display:flex;gap:10px;align-items:center"><input class="in" style="width:280px" placeholder="Cari lamaran atau perusahaan"><span class="btn pri">+ Tambah manual</span></div>
+    </div>
+    <div class="stats">
+      <div class="card stat"><div class="cap">Total lamaran</div><div class="n">24</div><div class="cap t-ok">+6 minggu ini</div></div>
+      <div class="card stat"><div class="cap">Dalam proses</div><div class="n">9</div><div class="cap">38% dari total</div></div>
+      <div class="card stat"><div class="cap">Interview</div><div class="n">3</div><div class="cap">2 jadwal minggu ini</div></div>
+      <div class="card stat"><div class="cap">Tanpa kabar</div><div class="n">5</div><div class="cap t-warn">Perlu follow-up</div></div>
+    </div>
+    <div class="kan" id="kanban"></div>
+  </main>
+</div>
+</section>
+
+<!-- ====== D. POPUP ====== -->
+<section id="ui-extension-popup" class="frame" style="width:520px;padding:40px 80px;background:#e3e6f0">
+<div class="card" style="width:360px;padding:16px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(31,36,55,.12)">
+  <div style="display:flex;justify-content:space-between;align-items:center"><div class="logo" style="font-size:17px" data-logo></div><span class="b sm s-assessment">12 lamaran</span></div>
+  <div style="border:1px solid var(--m200);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px">
+    <div class="cap">Halaman ini, lowongan di Glints</div>
+    <b style="font-size:15px">Frontend Developer</b><div class="cap" style="margin-top:-6px">PT Contoh Kreatif</div>
+    <span class="b sm r-waspada" style="align-self:flex-start">! Waspada</span>
+    <ul style="font-size:13px;color:var(--m700);padding-left:18px;line-height:1.5"><li>Kontak hanya lewat WhatsApp</li><li>Domain email bukan domain perusahaan</li></ul>
+    <span class="btn sec" style="padding:8px 12px;font-size:13px">Laporkan lowongan</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+    <div style="background:var(--m50);border-radius:10px;padding:8px 10px"><div class="lex" style="font-size:18px;color:var(--p600)">9</div><div class="cap" style="font-size:12px">Proses</div></div>
+    <div style="background:var(--m50);border-radius:10px;padding:8px 10px"><div class="lex t-int" style="font-size:18px">3</div><div class="cap" style="font-size:12px">Interview</div></div>
+    <div style="background:var(--m50);border-radius:10px;padding:8px 10px"><div class="lex t-warn" style="font-size:18px">5</div><div class="cap" style="font-size:12px">Tanpa kabar</div></div>
+  </div>
+  <div><div class="cap" style="margin-bottom:6px">Terbaru</div><div id="poplist" style="display:flex;flex-direction:column"></div></div>
+  <span class="btn pri" style="font-size:14px">Buka dashboard</span>
+</div>
+</section>
+
+<!-- ====== E. ONBOARDING RECOVERY ====== -->
+<section id="ui-onboarding" class="frame" style="width:1100px;height:780px;display:flex;align-items:center;justify-content:center">
+<div class="card" style="width:640px;padding:36px;display:flex;flex-direction:column;gap:18px">
+  <div style="display:flex;justify-content:space-between;align-items:center"><div class="logo" data-logo></div><span class="cap">Langkah 4 dari 5</span></div>
+  <div style="height:6px;background:var(--m100);border-radius:99px"><div style="width:80%;height:6px;background:var(--p600);border-radius:99px"></div></div>
+  <h2 style="font-size:26px">Simpan recovery code kamu</h2>
+  <p class="muted" style="font-size:16px;line-height:1.5">Kode ini satu-satunya cara membuka datamu jika lupa passphrase. Jejakerja tidak bisa memulihkannya karena datamu terenkripsi.</p>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:var(--m50);border:1px dashed var(--p300);border-radius:14px;padding:16px">
+    <code class="rc">K7PQ</code><code class="rc">M2XA</code><code class="rc">9TRE</code><code class="rc">WB4N</code><code class="rc">HD6Z</code><code class="rc">Q3LS</code><code class="rc">VF8C</code><code class="rc">J5YU</code>
+  </div>
+  <div style="display:flex;gap:10px"><span class="btn sec">Salin</span><span class="btn sec">Unduh .txt</span></div>
+  <label style="font-size:15px;font-weight:600">Ketik kelompok ke-3 dan ke-7 untuk konfirmasi</label>
+  <div style="display:flex;gap:10px"><input class="in" style="width:120px" value="9TRE"><input class="in" style="width:120px" placeholder="Kelompok 7"></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span class="btn ghost">Kembali</span><span class="btn pri" style="opacity:.45">Lanjut</span></div>
+</div>
+</section>
+
+<!-- ====== F. DETAIL ====== -->
+<section id="ui-lamaran-detail" class="frame">
+<div class="app">
+  <aside class="side" data-active="Semua lamaran"></aside>
+  <main class="main">
+    <div class="cap">&larr; Semua lamaran</div>
+    <div class="top">
+      <div><div style="display:flex;gap:12px;align-items:center"><h1 style="font-size:28px">Frontend Developer</h1><span class="b s-interview">Interview</span></div>
+      <p class="muted" style="margin-top:6px;font-size:16px">PT Contoh Teknologi &middot; Glints &middot; dilamar 3 Des 2026</p></div>
+    </div>
+    <div style="display:flex;gap:10px"><span class="btn sec">Buka lowongan</span><span class="btn sec">Ubah status &#9662;</span><span class="btn sec">Tulis follow-up</span><span class="btn pri">Tambah ke Google Calendar</span></div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:18px;flex:1">
+      <div class="card" style="padding:22px">
+        <h3 style="font-size:18px;margin-bottom:16px">Timeline</h3>
+        <div id="timeline"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px">
+          <h3 style="font-size:16px">Info</h3>
+          <div><div class="cap">Versi CV</div><b style="font-size:15px">cv-frontend-v2.pdf</b></div>
+          <div><div class="cap">Risiko lowongan</div><span class="b sm r-aman" style="margin-top:4px">&#10003; Aman</span></div>
+          <div><div class="cap">Jadwal berikutnya</div><b style="font-size:15px">Kamis, 11 Des 2026, 10.00 WIB</b></div>
+          <div><div class="cap">Catatan</div><div class="in" style="margin-top:4px;min-height:74px;font-size:14px;color:var(--m600)">Tanya soal tech stack tim.</div></div>
+        </div>
+        <div class="card" style="padding:14px 18px"><span class="lock">&#128274; Data lamaran ini terenkripsi</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+</section>
+
+<!-- ====== G. PERLU DICEK ====== -->
+<section id="ui-perlu-dicek" class="frame">
+<div class="app">
+  <aside class="side" data-active="Perlu dicek"></aside>
+  <main class="main">
+    <div><h1 style="font-size:26px">Perlu dicek</h1><p class="cap" style="margin-top:4px">Jejakerja ragu email ini untuk lamaran yang mana. Pilihanmu akan diingat.</p></div>
+    <div class="card" style="padding:22px;display:flex;flex-direction:column;gap:14px;max-width:860px">
+      <div style="display:flex;justify-content:space-between;align-items:center"><div class="cap">Email dari no-reply@greenhouse.io &middot; 8 Des 2026</div><span class="b sm s-interview">Interview</span></div>
+      <b style="font-size:17px">Undangan interview tahap 2, PT Sampel Digital</b>
+      <p class="muted" style="font-size:15px">"Terima kasih atas lamaranmu. Kami ingin mengundangmu ke interview tahap berikutnya..."</p>
+      <div style="font-weight:600;font-size:15px">Untuk lamaran yang mana?</div>
+      <label class="opt on"><span class="radio on"></span><div><b>QA Engineer</b><div class="cap">PT Sampel Digital &middot; JobStreet &middot; dilamar 20 Nov</div></div></label>
+      <label class="opt"><span class="radio"></span><div><b>Software Tester</b><div class="cap">PT Sampel Digital &middot; Situs perusahaan &middot; dilamar 22 Nov</div></div></label>
+      <div style="display:flex;gap:10px;margin-top:4px"><span class="btn pri">Simpan</span><span class="btn sec">Buat lamaran baru</span><span class="btn ghost">Abaikan</span></div>
+    </div>
+    <div class="card" style="padding:18px 22px;max-width:860px;display:flex;justify-content:space-between;align-items:center">
+      <div><div class="cap">Email dari karir@contoh.co.id &middot; 7 Des 2026</div><b style="font-size:15px">Hasil seleksi administrasi</b></div><span class="btn sec">Periksa</span>
+    </div>
+    <div class="card" style="padding:18px 22px;max-width:860px;display:flex;justify-content:space-between;align-items:center">
+      <div><div class="cap">Email dari talent@sampel.id &middot; 6 Des 2026</div><b style="font-size:15px">Status transisi tidak biasa: Ditolak setelah Ditawari</b></div><span class="btn sec">Periksa</span>
+    </div>
+  </main>
+</div>
+</section>
+
+<!-- ====== H. LAYAR KUNCI ====== -->
+<section id="ui-layar-kunci" class="frame" style="width:1100px;height:680px;display:flex;align-items:center;justify-content:center">
+<div class="card" style="width:440px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:stretch;text-align:center">
+  <div style="margin:0 auto" data-icon="64"></div>
+  <h2 style="font-size:24px">Buka datamu</h2>
+  <p class="muted" style="font-size:15px">Masukkan passphrase untuk membuka lamaranmu yang terenkripsi.</p>
+  <input class="in" type="password" value="passphrase123" style="text-align:left">
+  <label style="display:flex;gap:8px;align-items:center;font-size:14px;color:var(--m700);text-align:left"><span style="width:18px;height:18px;border:1.5px solid var(--m500);border-radius:5px;display:inline-block"></span>Ingat di perangkat ini</label>
+  <span class="btn pri">Buka</span>
+  <span class="btn ghost" style="font-size:14px">Lupa passphrase? Pakai recovery code</span>
+</div>
+</section>
+
+<!-- ====== I. BACKFILL ====== -->
+<section id="ui-backfill" class="frame" style="width:1100px;height:780px;display:flex;align-items:center;justify-content:center">
+<div class="card" style="width:640px;padding:36px;display:flex;flex-direction:column;gap:16px">
+  <div style="display:flex;justify-content:space-between;align-items:center"><div class="logo" data-logo></div><span class="cap">Langkah 5 dari 5</span></div>
+  <h2 style="font-size:26px">Mencari lamaran lamamu</h2>
+  <p class="muted" style="font-size:16px">Jejakerja memindai email lowongan 6 bulan terakhir di Gmail. Email lain tidak dibaca.</p>
+  <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:600"><span>Memindai 47 dari 120 email</span><span class="muted">sekitar 4 menit lagi</span></div>
+  <div style="height:10px;background:var(--m100);border-radius:99px"><div style="width:39%;height:10px;background:var(--p600);border-radius:99px"></div></div>
+  <div class="cap" style="margin-top:6px">Ditemukan 9 lamaran</div>
+  <div id="bflist" style="display:flex;flex-direction:column;gap:8px"></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px"><span class="btn sec">Jeda</span><span class="btn ghost">Lanjutkan di latar belakang</span></div>
+</div>
+</section>
+
+<!-- ====== J. PENGATURAN ====== -->
+<section id="ui-pengaturan" class="frame">
+<div class="app" style="height:1300px">
+  <aside class="side" data-active="Pengaturan"></aside>
+  <main class="main" style="max-width:960px">
+    <h1 style="font-size:26px">Pengaturan</h1>
+    <div class="card set"><h3>Akun</h3><div class="srow"><div><b>rommy@contoh.com</b><div class="cap">Login dengan Google</div></div><span class="btn sec">Keluar</span></div></div>
+    <div class="card set"><h3>Tampilan</h3><div class="srow"><div><b>Bahasa</b><div class="cap">Berlaku untuk extension dan dashboard</div></div><div class="seg"><span class="on">Indonesia</span><span>English</span></div></div><div class="srow"><div><b>Tema</b><div class="cap">Sistem mengikuti pengaturan perangkatmu</div></div><div class="seg"><span class="on">Sistem</span><span>Terang</span><span>Gelap</span></div></div></div>
+    <div class="card set"><h3>Gmail</h3>
+      <div class="srow"><div><b>Baca email lowongan</b><div class="cap">Hanya email dari pengirim lowongan, diproses di perangkatmu</div></div><span class="tg on"></span></div>
+      <div class="srow"><div><b>Akun yang dipantau</b><div class="cap">rommy@contoh.com</div></div><span class="btn sec">Ganti</span></div>
+    </div>
+    <div class="card set"><h3>Platform dipantau</h3>
+      <div class="srow"><b>JobStreet</b><span class="tg on"></span></div><div class="srow"><b>Glints</b><span class="tg on"></span></div><div class="srow"><b>Dealls</b><span class="tg on"></span></div><div class="srow"><b>LinkedIn</b><span class="tg"></span></div>
+    </div>
+    <div class="card set"><h3>Keamanan</h3>
+      <div class="srow"><div><b>Passphrase</b><div class="cap">Terakhir diganti 9 Des 2026</div></div><span class="btn sec">Ganti passphrase</span></div>
+      <div class="srow"><div><b>Ingat di perangkat ini</b><div class="cap">Kunci disimpan di browser ini. Matikan di perangkat bersama.</div></div><span class="tg"></span></div>
+    </div>
+    <div class="card set"><h3>Data</h3><div class="srow"><div><b>Ekspor data</b><div class="cap">Data didekripsi di browser lalu diunduh</div></div><div style="display:flex;gap:8px"><span class="btn sec">CSV</span><span class="btn sec">JSON</span></div></div></div>
+    <div class="card set" style="border-color:#F3C5CA"><h3 style="color:#A0424D">Zona bahaya</h3><div class="srow"><div><b>Hapus akun</b><div class="cap">Semua data di server dihapus permanen</div></div><span class="btn danger">Hapus akun</span></div></div>
+  </main>
+</div>
+</section>
+
+<!-- ====== K. LANDING BAWAH ====== -->
+<section id="ui-landing-bawah" class="frame white" style="width:1440px;padding:80px 120px;display:flex;flex-direction:column;gap:80px">
+  <div>
+    <div class="cap" style="color:var(--p600);font-weight:700;letter-spacing:.04em">KEUNGGULAN</div>
+    <h2 style="font-size:36px;margin:8px 0 28px">Kamu fokus melamar, Jejakerja yang mencatat setiap jejaknya.</h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px" id="feat"></div>
+  </div>
+  <div>
+    <div class="cap" style="color:var(--p600);font-weight:700;letter-spacing:.04em">CARA KERJA</div>
+    <h2 style="font-size:36px;margin:8px 0 28px">Tiga langkah, lalu lupakan spreadsheet.</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px" id="steps"></div>
+  </div>
+  <div style="background:var(--p50);border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px">
+    <div><div class="cap" style="color:var(--p600);font-weight:700;letter-spacing:.04em">KEAMANAN</div><h2 style="font-size:32px;margin:8px 0 14px">Datamu hanya milikmu.</h2><p class="muted" style="font-size:17px;line-height:1.6">Data lamaran dienkripsi di perangkatmu sebelum disimpan. Kami pun tidak bisa membacanya.</p></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="card" style="padding:18px"><b class="t-ok">Yang dibaca</b><ul class="lst"><li>Halaman lowongan saat kamu melamar</li><li>Email dari pengirim lowongan</li><li>Nama file CV yang kamu unggah</li></ul></div>
+      <div class="card" style="padding:18px"><b class="t-bad">Yang tidak pernah</b><ul class="lst"><li>Email pribadi lainnya</li><li>Isi file CV</li><li>Mengirim email atas namamu</li></ul></div>
+    </div>
+  </div>
+  <div>
+    <h2 style="font-size:32px;margin-bottom:20px">Pertanyaan umum</h2>
+    <div style="display:flex;flex-direction:column;gap:10px" id="faq"></div>
+  </div>
+  <footer style="border-top:1px solid var(--m200);padding-top:28px;display:flex;justify-content:space-between;align-items:center">
+    <div class="logo" data-logo></div>
+    <div style="display:flex;gap:26px;font-size:15px;color:var(--m700)"><span>Privasi</span><span>Ketentuan</span><span>Sanggahan perusahaan</span><span>Kontak</span></div>
+    <span class="cap">&copy; 2026 Jejakerja</span>
+  </footer>
+</section>
+
+<!-- ====== L. PALET GELAP ====== -->
+<section id="color-palette-dark" class="frame dark" style="width:1400px;padding:56px">
+  <h1 style="font-size:44px">Sistem warna, mode gelap</h1>
+  <p class="muted" style="font-size:19px;margin:8px 0 34px">Semua pasangan teks dan latar lulus WCAG 2.1 AA (minimal 4,5:1).</p>
+  <h3 style="font-size:19px;margin-bottom:12px">Permukaan dan teks</h3>
+  <div id="drow" style="display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-bottom:28px"></div>
+  <h3 style="font-size:19px;margin-bottom:12px">Status lamaran</h3>
+  <div id="dsrow" style="display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-bottom:28px"></div>
+  <h3 style="font-size:19px;margin-bottom:12px">Contoh komponen</h3>
+  <div style="display:flex;gap:12px;align-items:center"><span class="btn pri">Tombol utama</span><span class="btn sec">Tombol sekunder</span><span class="btn ghost">Link</span><span class="b r-aman">&#10003; Aman</span><span class="b r-waspada">! Waspada</span><span class="b r-bahaya">&#10005; Bahaya</span></div>
+</section>
+<section id="ui-dashboard-dark" class="frame dark">
+<div class="app">
+  <aside class="side" data-active="Ringkasan"></aside>
+  <main class="main">
+    <div class="top">
+      <div><h1 style="font-size:26px">Halo, selamat datang kembali</h1><p class="cap" style="margin-top:4px">Semua lamaranmu tercatat otomatis dari 5 sumber.</p></div>
+      <div style="display:flex;gap:10px;align-items:center"><input class="in" style="width:280px" placeholder="Cari lamaran atau perusahaan"><span class="btn pri">+ Tambah manual</span></div>
+    </div>
+    <div class="stats">
+      <div class="card stat"><div class="cap">Total lamaran</div><div class="n">24</div><div class="cap t-ok">+6 minggu ini</div></div>
+      <div class="card stat"><div class="cap">Dalam proses</div><div class="n">9</div><div class="cap">38% dari total</div></div>
+      <div class="card stat"><div class="cap">Interview</div><div class="n">3</div><div class="cap">2 jadwal minggu ini</div></div>
+      <div class="card stat"><div class="cap">Tanpa kabar</div><div class="n">5</div><div class="cap t-warn">Perlu follow-up</div></div>
+    </div>
+    <div class="kan" id="kanban"></div>
+  </main>
+</div>
+</section>
+
+
+<!-- ====== N. POPUP GELAP EN ====== -->
+<section id="ui-extension-popup-dark-en" class="frame dark" style="width:520px;padding:40px 80px;background:#0c0f1f">
+<div class="card" style="width:360px;padding:16px;display:flex;flex-direction:column;gap:14px">
+  <div style="display:flex;justify-content:space-between;align-items:center"><div class="logo" style="font-size:17px" data-logo></div><span class="b sm s-assessment">12 applications</span></div>
+  <div style="border:1px solid var(--m200);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px">
+    <div class="cap">This page, a job on Glints</div>
+    <b style="font-size:15px">Frontend Developer</b><div class="cap" style="margin-top:-6px">PT Contoh Kreatif</div>
+    <span class="b sm r-waspada" style="align-self:flex-start">! Caution</span>
+    <ul style="font-size:13px;color:var(--m700);padding-left:18px;line-height:1.5"><li>Contact only via WhatsApp</li><li>Email domain does not match the company</li></ul>
+    <span class="btn sec" style="padding:8px 12px;font-size:13px">Report this job</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+    <div style="background:var(--m100);border-radius:10px;padding:8px 10px"><div class="lex" style="font-size:18px;color:var(--p600)">9</div><div class="cap" style="font-size:12px">In progress</div></div>
+    <div style="background:var(--m100);border-radius:10px;padding:8px 10px"><div class="lex t-int" style="font-size:18px">3</div><div class="cap" style="font-size:12px">Interview</div></div>
+    <div style="background:var(--m100);border-radius:10px;padding:8px 10px"><div class="lex t-warn" style="font-size:18px">5</div><div class="cap" style="font-size:12px">No response</div></div>
+  </div>
+  <div><div class="cap" style="margin-bottom:6px">Latest</div>
+    <div style="display:flex;flex-direction:column">
+      <div class="prow"><div><b style="font-size:13px">Frontend Developer</b><div class="cap" style="font-size:12px">PT Contoh Teknologi &middot; Glints</div></div><div style="text-align:right"><span class="b sm s-interview">Interview</span><div class="cap" style="font-size:11px;margin-top:2px">Today</div></div></div>
+      <div class="prow"><div><b style="font-size:13px">QA Engineer</b><div class="cap" style="font-size:12px">PT Sampel Digital &middot; JobStreet</div></div><div style="text-align:right"><span class="b sm s-assessment">Assessment</span><div class="cap" style="font-size:11px;margin-top:2px">Yesterday</div></div></div>
+      <div class="prow"><div><b style="font-size:13px">IT Support</b><div class="cap" style="font-size:12px">CV Ilustrasi &middot; LinkedIn</div></div><div style="text-align:right"><span class="b sm s-ghosted">No response</span><div class="cap" style="font-size:11px;margin-top:2px">12 days</div></div></div>
+    </div></div>
+  <span class="btn pri" style="font-size:14px">Open dashboard</span>
+</div>
+</section>
+
+<!-- ====== O. MOBILE ====== -->
+<section id="ui-mobile" class="frame">
+<div class="phones">
+  <div class="phone">
+    <div class="ph-top"><div class="logo" style="font-size:17px" data-logo></div><div class="av" style="width:30px;height:30px"></div></div>
+    <div class="ph-body">
+      <div><h2 style="font-size:20px">Halo, selamat datang</h2><div class="cap">Tercatat otomatis dari 5 sumber</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <div class="card stat" style="padding:12px"><div class="cap">Total lamaran</div><div class="n" style="font-size:24px">24</div></div>
+        <div class="card stat" style="padding:12px"><div class="cap">Dalam proses</div><div class="n" style="font-size:24px">9</div></div>
+        <div class="card stat" style="padding:12px"><div class="cap">Interview</div><div class="n" style="font-size:24px">3</div></div>
+        <div class="card stat" style="padding:12px"><div class="cap">Tanpa kabar</div><div class="n" style="font-size:24px">5</div></div>
+      </div>
+      <div class="chips"><span class="on">Semua</span><span>Dilamar</span><span>Tes</span><span>Interview</span><span>Ditawari</span></div>
+      <div class="kc"><b>Frontend Developer</b><span class="cap">PT Contoh Teknologi &middot; Glints</span><span class="b sm s-interview" style="align-self:flex-start">Interview</span></div>
+      <div class="kc"><b>QA Engineer</b><span class="cap">PT Sampel Digital &middot; JobStreet</span><span class="b sm s-assessment" style="align-self:flex-start">Tes</span></div>
+      <div class="kc"><b>IT Support</b><span class="cap">CV Ilustrasi &middot; LinkedIn</span><span class="b sm s-ghosted" style="align-self:flex-start">Tanpa kabar</span></div>
+    </div>
+    <div class="bnav"><div class="on"><i></i>Ringkasan</div><div><i></i>Lamaran</div><div><span class="dotc">3</span><i></i>Perlu dicek</div><div><i></i>Wawasan</div><div><i></i>Lainnya</div></div>
+  </div>
+  <div class="phone">
+    <div class="ph-top"><span class="cap" style="font-size:15px">&larr; Kembali</span><div class="ham"></div></div>
+    <div class="ph-body">
+      <span class="b s-interview" style="align-self:flex-start">Interview</span>
+      <h2 style="font-size:22px">Frontend Developer</h2>
+      <div class="cap" style="margin-top:-6px">PT Contoh Teknologi &middot; Glints &middot; 3 Des 2026</div>
+      <span class="btn pri">Tambah ke Google Calendar</span>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><span class="btn sec" style="font-size:14px">Ubah status</span><span class="btn sec" style="font-size:14px">Tulis follow-up</span></div>
+      <div class="card" style="padding:14px"><b style="font-size:15px">Timeline</b><div style="margin-top:12px" class="tlm"></div></div>
+      <div class="card" style="padding:14px;display:flex;flex-direction:column;gap:8px"><div><div class="cap">Versi CV</div><b style="font-size:14px">cv-frontend-v2.pdf</b></div><div><div class="cap">Jadwal berikutnya</div><b style="font-size:14px">Kamis, 11 Des, 10.00 WIB</b></div></div>
+    </div>
+  </div>
+  <div class="phone" style="background:#fff">
+    <div class="ph-top"><div class="logo" style="font-size:17px" data-logo></div><div class="ham"></div></div>
+    <div class="ph-body" style="padding:24px 20px;gap:16px">
+      <span class="b sm s-assessment" style="align-self:flex-start">Chrome extension gratis</span>
+      <h1 style="font-size:32px;line-height:1.15">Lacak setiap lamaran, <span style="color:var(--p600)">tanpa input manual.</span></h1>
+      <p class="muted" style="font-size:15px;line-height:1.55">Jejakerja otomatis mendeteksi lamaranmu dari JobStreet, Glints, Dealls, LinkedIn, dan Gmail. Kamu fokus melamar, kami catat jejaknya.</p>
+      <span class="btn pri">Pasang di Chrome</span><span class="btn sec">Lihat cara kerja</span>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:6px">
+        <div class="kc" style="flex-direction:row;gap:10px;align-items:center"><span style="width:28px;height:28px;border-radius:8px;background:var(--p100)"></span><div><b>Otomatis</b><div class="cap">Tanpa klik tambahan</div></div></div>
+        <div class="kc" style="flex-direction:row;gap:10px;align-items:center"><span style="width:28px;height:28px;border-radius:8px;background:var(--p100)"></span><div><b>Terenkripsi</b><div class="cap">Data hanya milikmu</div></div></div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+</section>
+
+<style>
+.rc{font-family:ui-monospace,Consolas,monospace;font-size:20px;font-weight:700;letter-spacing:.08em;background:#fff;border:1px solid var(--m200);border-radius:10px;padding:10px 0;text-align:center;color:var(--m900)}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--m200);border-radius:12px;padding:12px 14px}
+.opt.on{border-color:var(--p600);background:var(--p50)}
+.radio{width:18px;height:18px;border-radius:50%;border:2px solid var(--m500);margin-top:2px;flex:none}
+.radio.on{border:5px solid var(--p600)}
+.set{padding:18px 22px;display:flex;flex-direction:column;gap:12px}
+.set h3{font-size:17px}
+.srow{display:flex;justify-content:space-between;align-items:center;font-size:15px}
+.tg{width:42px;height:24px;border-radius:99px;background:var(--m200);position:relative;flex:none}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.tg.on{background:var(--p600)}.tg.on::after{left:21px}
+.lst{margin-top:10px;padding-left:18px;font-size:15px;color:var(--m700);line-height:1.7}
+.tl{display:flex;gap:14px;padding-bottom:18px;position:relative}
+.tl .dot{width:12px;height:12px;border-radius:50%;background:var(--p600);margin-top:5px;flex:none;box-shadow:0 0 0 4px var(--p100)}
+.tl .dot.off{background:var(--m200);box-shadow:none}
+.tl:not(:last-child)::before{content:"";position:absolute;left:5px;top:20px;bottom:0;width:2px;background:var(--m200)}
+
+.t-ok{color:#27704C}.t-warn{color:#8C5C0E}.t-int{color:#7048C4}.t-bad{color:#A0424D}
+/* ===== DARK ===== */
+.dark{--m50:#121629;--m100:#161B33;--m200:#2E3556;--m500:#7C84A6;--m600:#A3AAC6;--m700:#C9CEE3;--m900:#E8EBF7;--p50:#1E2547;--p100:#26305E;--p300:#4B5BA8;--p600:#8199FA;--p900:#C9D3FF;color:var(--m900)}
+.dark.frame,.dark .frame{background:#121629}
+.dark .card,.dark .kc,.dark .side,.dark .btn.sec,.dark .white,.dark .set,.dark .opt:not(.on){background:#1A1F38;color:var(--m900)}
+.dark .in{background:#121629;color:var(--m900)}
+.dark .btn.pri,.dark .nav .cnt{color:#121629}
+.dark .logo{color:var(--m900)}
+.dark .s-applied{background:#2A3150;color:#C9CEE3}.dark .s-assessment{background:#26305E;color:#B7C4FF}.dark .s-interview{background:#33285A;color:#D2BDFB}
+.dark .s-offer,.dark .r-aman{background:#163B2C;color:#8FE0B5}.dark .s-rejected,.dark .r-bahaya{background:#43202A;color:#F5A3AC}.dark .s-ghosted,.dark .r-waspada{background:#3D2E14;color:#F2C879}
+.dark .s-withdrawn{background:#1A1F38;color:#A3AAC6;border-color:#2E3556}
+.dark .t-ok,.dark .lock{color:#8FE0B5}.dark .t-warn{color:#F2C879}.dark .t-int{color:#D2BDFB}.dark .t-bad{color:#F5A3AC}
+.dark .tg{background:#2E3556}.dark .tg.on{background:#8199FA}
+.prow{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--m200)}
+/* segmented */
+.seg{display:inline-flex;background:var(--m100);border-radius:10px;padding:3px;gap:2px}
+.seg span{padding:6px 14px;border-radius:8px;font-size:14px;font-weight:600;color:var(--m600)}
+.seg span.on{background:#fff;color:var(--m900);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.dark .seg span.on{background:#2E3556}
+/* phones */
+.phones{display:flex;gap:36px;padding:48px;background:#e3e6f0}
+.phone{width:375px;height:812px;border-radius:36px;border:10px solid #1F2437;overflow:hidden;background:var(--m50);position:relative;display:flex;flex-direction:column}
+.ph-top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#fff;border-bottom:1px solid var(--m200)}
+.ph-body{flex:1;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:12px}
+.bnav{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border-top:1px solid var(--m200);padding:8px 4px 14px}
+.bnav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:600;color:var(--m600);position:relative}
+.bnav div i{width:22px;height:22px;border-radius:7px;background:var(--m200)}
+.bnav div.on{color:var(--p600)}.bnav div.on i{background:var(--p500)}
+.bnav .dotc{position:absolute;top:-4px;right:14px;background:var(--p600);color:#fff;font-size:10px;border-radius:99px;padding:0 5px}
+.chips{display:flex;gap:8px;overflow:hidden}
+.chips span{white-space:nowrap;border:1px solid var(--m200);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;background:#fff;color:var(--m700)}
+.chips span.on{background:var(--p600);color:#fff;border-color:var(--p600)}
+.ham{width:22px;height:16px;border-top:2.5px solid var(--m900);border-bottom:2.5px solid var(--m900);position:relative}
+.ham::after{content:"";position:absolute;left:0;right:0;top:4.5px;border-top:2.5px solid var(--m900)}
+</style>
+
+<script>
+const icon=s=>`<svg viewBox="0 0 80 80" width="${s}" height="${s}"><rect width="80" height="80" rx="20" fill="#6383F5"/><circle cx="16" cy="46" r="3" fill="#CBD5FF"/><circle cx="24" cy="35" r="3.5" fill="#E6EBFF"/><circle cx="35" cy="26" r="4" fill="#F3F5FF"/><circle cx="50" cy="20" r="6.5" fill="#FFFFFF"/><path d="M50 35 L50 54 Q50 67 37 67 Q29 67 25 60" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/></svg>`;
+document.querySelectorAll('[data-logo]').forEach(e=>e.innerHTML=icon(30)+'jejakerja');
+document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(+e.dataset.icon));
+const menu=[['Ringkasan'],['Semua lamaran'],['Perlu dicek',3],['Wawasan'],['Jadwal'],['Lowongan berisiko'],['Pengaturan']];
+document.querySelectorAll('.side').forEach(s=>{
+  const a=s.dataset.active;
+  s.innerHTML=`<div class="logo">${icon(30)}jejakerja</div>`+menu.map(([m,c])=>`<div class="nav ${m==a?'on':''}"><span><i></i>${m}</span>${c?`<span class="cnt">${c}</span>`:''}</div>`).join('')+
+  `<div class="foot"><div class="av"></div><div><b style="font-size:14px">Pengguna</b><div class="lock">&#128274; Data terenkripsi</div></div></div>`;
+});
+const sw=(n,h,dark)=>`<div style="background:${h};border-radius:14px;height:110px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;color:${dark?'#fff':'#1F2437'};border:1px solid ${h=='#FFFFFF'||h=='#F7F8FC'||h=='#F3F5FF'?'#DDE1EE':h}"><b style="font-size:14px">${n}</b><span style="font-size:13px;opacity:.85">${h}</span></div>`;
+prow.innerHTML=[['50','#F3F5FF'],['100','#E6EBFF'],['200','#CBD5FF'],['300','#A9B9FD'],['400 dekorasi','#8199FA'],['500 brand','#6383F5',1],['600 aksi','#4B66D9',1],['900','#232F66',1]].map(x=>sw(...x)).join('');
+mrow.innerHTML=[['0','#FFFFFF'],['50','#F7F8FC'],['100','#EEF0F7'],['200','#DDE1EE'],['500','#6B7392',1],['600 baru','#5F6786',1],['700','#3E4560',1],['900 teks','#1F2437',1],['Night','#161B33',1]].map(x=>sw(...x)).join('');
+const st=[['applied','Dilamar','#EEF0F7','#3E4560'],['assessment','Tes','#E6EBFF','#3B50B0'],['interview','Interview','#F1EAFE','#7048C4'],['offer','Ditawari','#E3F6EC','#27704C'],['rejected','Ditolak','#FDE8EA','#A0424D'],['ghosted','Tanpa kabar','#FDF3DF','#8C5C0E'],['withdrawn','Dibatalkan','#FFFFFF','#5F6786']];
+srow.innerHTML=st.map(([k,l,bg,t])=>`<div style="background:${bg};border:1px solid ${bg=='#FFFFFF'?'#DDE1EE':bg};border-radius:14px;padding:14px;color:${t}"><div class="lex" style="font-size:18px">${l}</div><div style="font-size:12px;margin-top:6px;font-family:ui-monospace,Consolas,monospace">${k}</div><div style="font-size:12px;margin-top:6px">bg ${bg}<br>teks ${t}</div></div>`).join('');
+rrow.innerHTML=[['Aman','#E3F6EC','#27704C','&#10003;'],['Waspada','#FDF3DF','#8C5C0E','!'],['Bahaya','#FDE8EA','#A0424D','&#10005;']].map(([l,bg,t,i])=>`<div style="background:${bg};border-radius:14px;padding:14px;color:${t}"><div class="lex" style="font-size:18px">${i} ${l}</div><div style="font-size:12px;margin-top:6px">bg ${bg} &middot; teks ${t}</div></div>`).join('');
+const kb={applied:['Dilamar',[['Web Developer','PT Demo Nusantara','Dealls'],['Data Analyst','PT Contoh Data','JobStreet'],['Admin IT','CV Ilustrasi','Situs']]],
+assessment:['Tes',[['QA Engineer','PT Sampel Digital','JobStreet'],['UI Engineer','PT Contoh Kreatif','Glints']]],
+interview:['Interview',[['Frontend Developer','PT Contoh Teknologi','Glints'],['IT Staff','PT Contoh Inovasi','LinkedIn']]],
+offer:['Ditawari',[['Junior Developer','PT Contoh Solusi','Dealls']]],
+rejected:['Ditolak',[['Backend Intern','PT Sampel Awan','LinkedIn']]],
+ghosted:['Tanpa kabar',[['IT Support','CV Ilustrasi','LinkedIn'],['Helpdesk','PT Sampel Jaya','JobStreet']]]};
+const KB=Object.entries(kb).map(([k,[l,items]])=>`<div class="col"><h4><span>${l}</span><span>${items.length}</span></h4>`+items.map(([t,c,p])=>`<div class="kc"><b>${t}</b><span class="cap">${c}</span><div class="row" style="gap:8px;flex-wrap:wrap"><span class="b sm s-${k}">${l}</span><span class="cap" style="font-size:12px">${p}</span></div></div>`).join('')+`</div>`).join('');
+document.querySelectorAll('.kan').forEach(e=>e.innerHTML=KB);
+poplist.innerHTML=[['Frontend Developer','PT Contoh Teknologi · Glints','interview','Interview','Hari ini'],['QA Engineer','PT Sampel Digital · JobStreet','assessment','Tes','Kemarin'],['IT Support','CV Ilustrasi · LinkedIn','ghosted','Tanpa kabar','12 hari']].map(([t,c,k,l,w])=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--m100)"><div><b style="font-size:13px">${t}</b><div class="cap" style="font-size:12px">${c}</div></div><div style="text-align:right"><span class="b sm s-${k}">${l}</span><div class="cap" style="font-size:11px;margin-top:2px">${w}</div></div></div>`).join('');
+timeline.innerHTML=[['Interview','Dari email PT Contoh Teknologi','7 Des 2026, 09.12',1],['Tes','Dari email Glints','5 Des 2026, 14.40',1],['Dilamar','Terdeteksi di Glints','3 Des 2026, 20.05',1]].map(([s,src,t,on])=>`<div class="tl"><span class="dot ${on?'':'off'}"></span><div><b style="font-size:15px">${s}</b><div class="cap">${src} &middot; ${t}</div></div></div>`).join('');
+bflist.innerHTML=[['UI Engineer','PT Contoh Kreatif · Glints','assessment','Tes'],['Data Analyst','PT Contoh Data · JobStreet','applied','Dilamar'],['Backend Intern','PT Sampel Awan · LinkedIn','rejected','Ditolak']].map(([t,c,k,l])=>`<div style="display:flex;justify-content:space-between;align-items:center;border:1px solid var(--m200);border-radius:12px;padding:10px 14px"><div><b style="font-size:14px">${t}</b><div class="cap">${c}</div></div><span class="b sm s-${k}">${l}</span></div>`).join('');
+feat.innerHTML=[['Otomatis','Lamaran tercatat tanpa klik tambahan dari JobStreet, Glints, Dealls, LinkedIn, dan Gmail.'],['Aman','Data dienkripsi, dan extension hanya membaca tanpa mengubah apa pun di halaman.'],['Pelindung pelamar','Peringatan dini untuk lowongan yang mencurigakan atau kemungkinan tidak aktif.'],['Asisten','Pengingat follow-up, jadwal interview, dan riwayat versi CV untuk tiap lamaran.']].map(([t,d])=>`<div class="card" style="padding:22px"><div style="width:40px;height:40px;border-radius:12px;background:var(--p100);margin-bottom:14px"></div><h3 style="font-size:19px;margin-bottom:8px">${t}</h3><p class="muted" style="font-size:15px;line-height:1.55">${d}</p></div>`).join('');
+steps.innerHTML=[['1','Pasang extension','Masuk dengan Google dan buat passphrase. Selesai dalam tiga menit.'],['2','Melamar seperti biasa','Jejakerja mendeteksi lamaranmu dan membaca email balasan.'],['3','Pantau dari dashboard','Lihat status, jadwal interview, dan lamaran yang perlu follow-up.']].map(([n,t,d])=>`<div class="card" style="padding:22px"><div class="lex" style="width:40px;height:40px;border-radius:50%;background:var(--p600);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:14px">${n}</div><h3 style="font-size:19px;margin-bottom:8px">${t}</h3><p class="muted" style="font-size:15px;line-height:1.55">${d}</p></div>`).join('');
+faq.innerHTML=['Apakah Jejakerja gratis?','Apakah Jejakerja bisa membaca semua emailku?','Bagaimana kalau aku lupa passphrase?','Apakah akun LinkedIn-ku aman?'].map((q,i)=>`<div class="card" style="padding:18px 22px;display:flex;justify-content:space-between;font-size:16px;font-weight:600"><span>${q}</span><span style="color:var(--p600)">${i?'+':'&minus;'}</span></div>`+(i?'':`<p class="muted" style="font-size:15px;padding:0 22px 6px">Ya. Semua fitur yang tersedia saat ini gratis.</p>`)).join('');
+
+drow.innerHTML=[['Latar halaman','#121629'],['Permukaan','#1A1F38'],['Kolom','#161B33'],['Garis','#2E3556'],['Teks utama','#E8EBF7'],['Teks sekunder','#A3AAC6'],['Aksi','#8199FA']].map(([n,h])=>`<div style="background:${h};border:1px solid #2E3556;border-radius:14px;height:110px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;color:${['#E8EBF7','#A3AAC6','#8199FA'].includes(h)?'#121629':'#E8EBF7'}"><b style="font-size:14px">${n}</b><span style="font-size:13px;opacity:.85">${h}</span></div>`).join('');
+dsrow.innerHTML=[['Dilamar','#2A3150','#C9CEE3'],['Tes','#26305E','#B7C4FF'],['Interview','#33285A','#D2BDFB'],['Ditawari','#163B2C','#8FE0B5'],['Ditolak','#43202A','#F5A3AC'],['Tanpa kabar','#3D2E14','#F2C879'],['Dibatalkan','#1A1F38','#A3AAC6']].map(([l,bg,t])=>`<div style="background:${bg};border:1px solid #2E3556;border-radius:14px;padding:14px;color:${t}"><div class="lex" style="font-size:18px">${l}</div><div style="font-size:12px;margin-top:6px">bg ${bg}<br>teks ${t}</div></div>`).join('');
+document.querySelectorAll('.tlm').forEach(e=>e.innerHTML=[['Interview','Dari email, 7 Des'],['Tes','Dari email Glints, 5 Des'],['Dilamar','Terdeteksi di Glints, 3 Des']].map(([a,b])=>`<div class="tl"><span class="dot"></span><div><b style="font-size:14px">${a}</b><div class="cap">${b}</div></div></div>`).join(''));
+</script>
+</body>
+</html>

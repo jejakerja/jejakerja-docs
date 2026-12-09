@@ -1,6 +1,6 @@
 # INTEGRATION ANALYSIS
 
-Versi 0.1 (draf) | 8 Desember 2026 | Pemilik: Rommy | Fase 04
+Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 04
 
 Nilai timeout dan retry adalah usulan awal; disesuaikan setelah pengukuran di staging.
 

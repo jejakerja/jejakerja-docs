@@ -43,4 +43,4 @@ Keterbatasan UJ-05 dicatat di R-12 dan menjadi future enhancement.
 ## Kebutuhan Aksesibilitas dan Konteks
 1. Pengguna utama memakai laptop dengan Chrome; dashboard juga harus terbaca di layar kecil.
 2. Bahasa Indonesia sederhana, tanpa istilah teknis.
-3. Kontras warna oranye dari brand kit harus memenuhi WCAG AA untuk teks.
+3. Kontras warna periwinkle dari brand kit harus memenuhi WCAG AA untuk teks (lihat UI_DESIGN_SYSTEM bagian 5).

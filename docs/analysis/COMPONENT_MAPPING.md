@@ -1,6 +1,6 @@
 # COMPONENT MAPPING
 
-Versi 0.1 (draf) | 8 Desember 2026 | Pemilik: Rommy | Fase 04
+Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 04
 
 Singkatan komponen:
 - EXT-CSP content script platform; EXT-CSG content script Gmail; EXT-BG background worker; EXT-UI popup, onboarding, opsi

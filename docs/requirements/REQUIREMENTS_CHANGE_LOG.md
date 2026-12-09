@@ -1,6 +1,6 @@
 # REQUIREMENTS CHANGE LOG
 
-Versi 1.3 | Pemilik: Rommy
+Versi 1.6 | Pemilik: Rommy
 
 Setiap perubahan requirement setelah PRD disetujui wajib dicatat di sini, beserta alasan, dampak, dan persetujuan.
 
@@ -10,6 +10,9 @@ Setiap perubahan requirement setelah PRD disetujui wajib dicatat di sini, besert
 | CR-01 | 8 Desember 2026 | Nama produk ditetapkan Jejakerja; OQ-02 sampai OQ-05 memakai nilai usulan | Keputusan pemilik proyek | Penyesuaian nama di seluruh dokumen; tidak ada perubahan requirement | Rommy, 8 Desember 2026 |
 | CR-02 | 8 Desember 2026 | Nama repo diganti dari `jobtrack-*` menjadi `jejakerja-*` (docs, api, web, extension, rules) | Konsistensi dengan nama produk | Penyesuaian nama repo di dokumen; tidak ada perubahan requirement | Rommy, 8 Desember 2026 |
 | CR-03 | 8 Desember 2026 | Hasil Fase 03: status `withdrawn`, peran Admin tanpa akses data pengguna, aturan perubahan terbaru menang (BR-26), satu akun Gmail dipantau (BR-18), umur akun minimal 7 hari untuk melapor (BR-56) | Elaborasi business rules | Menambah detail pada FR-11, FR-16, FR-06, FR-22; tidak ada FR baru | Rommy, 8 Desember 2026 |
+| CR-04 | 9 Desember 2026 | Repo keenam `jejakerja-core` (ADR-007); MVP memakai passphrase dan recovery code, passkey ditunda (ADR-009) | Hasil Fase 05 | FR-15 tetap terpenuhi lewat passphrase; menambah repo dan pipeline publikasi package | Rommy, 9 Desember 2026 |
+| CR-05 | 9 Desember 2026 | Brand kit 1.1: token aksesibilitas WCAG AA, label status Indonesia dengan pemetaan ke status sistem, menu dashboard (Perlu dicek, Wawasan, Jadwal, Lowongan berisiko), 7 mockup layar baru; dokumen discovery disesuaikan dengan warna periwinkle dan wordmark satu warna | Hasil Fase 06 | Tidak ada perubahan FR; mengubah tampilan FR-10, FR-19, FR-20, FR-24, FR-31 | Rommy, 9 Desember 2026 |
+| CR-06 | 9 Desember 2026 | Tambah FR-35 (bahasa Indonesia dan Inggris), FR-36 (tema Sistem, Terang, Gelap), NFR-28 (responsif), NFR-29 (kontras kedua tema), NFR-30 (tanpa kedipan tema); NFR-19 diperluas ke dua bahasa; US-24 sampai US-26 | Permintaan pemilik proyek di Fase 06 | Menambah pekerjaan i18n dan tema di extension dan web; berisiko menambah durasi sprint | Rommy, 9 Desember 2026 |
 
 ## Keputusan Pra-Baseline (dari diskusi discovery)
 | Tanggal | Keputusan |

@@ -59,4 +59,6 @@ Keterbatasan: belum ada interview dengan calon pengguna selain pemilik proyek. V
 1. Nama: Jejakerja, gabungan "jejak" dan "kerja": jejak menuju kerja.
 2. Tagline: "Kamu fokus melamar, Jejakerja yang mencatat setiap jejaknya."
 3. Keunggulan yang dikomunikasikan: otomatis, aman, pelindung pelamar, asisten.
-4. Filosofi logo: titik jejak yang makin terang (setiap lamaran tercatat), huruf j sebagai tujuan diterima kerja, warna oranye untuk energi dan optimisme, wordmark dua warna jejak dan kerja.
+4. Filosofi logo: titik jejak yang makin terang (setiap lamaran tercatat) dan huruf j sebagai tujuan diterima kerja.
+5. Warna utama Jejak Periwinkle (#6383F5) dengan neutral Mist, sesuai brand kit versi 1.0. Wordmark memakai satu warna gelap (#1F2437) sesuai brand kit.
+6. Tagline di brand kit: "Setiap jejak membawamu ke kerja." Tagline pitch tetap dipakai untuk presentasi dan landing.

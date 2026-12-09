@@ -54,3 +54,6 @@ Format: Sebagai [persona], saya ingin [tujuan], agar [manfaat].
 | US-21 | Sebagai calon pengguna, saya ingin memahami produk dan kebijakan privasinya sebelum install | FR-30 |
 | US-22 | Sebagai pengguna, saya ingin melihat semua lamaran dalam tabel dan kanban beserta riwayatnya | FR-31 |
 | US-23 | Sebagai pengguna, saya ingin melihat ringkasan cepat dari popup extension | FR-33 |
+| US-24 | Sebagai pengguna, saya ingin memakai Jejakerja dalam bahasa Indonesia atau Inggris | FR-35 |
+| US-25 | Sebagai pengguna, saya ingin memakai mode gelap atau mengikuti pengaturan perangkat | FR-36 |
+| US-26 | Sebagai pengguna, saya ingin membuka dashboard dan landing dengan nyaman dari HP | NFR-28 |

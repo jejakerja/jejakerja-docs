@@ -22,7 +22,7 @@ Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 02
 | NFR-16 | Kepatuhan | Permission extension minimum, sesuai kebijakan Chrome Web Store | Review manifest | M |
 | NFR-17 | Pasif | Extension tidak membuat request tambahan, klik otomatis, atau injeksi UI di halaman platform job | Uji perbandingan lalu lintas jaringan otomatis | M |
 | NFR-18 | Kompatibilitas | Mendukung Chrome desktop dua versi stabil terbaru | Uji manual dan CI | M |
-| NFR-19 | Usability | Antarmuka berbahasa Indonesia | Review UI | M |
+| NFR-19 | Usability | Seluruh teks antarmuka tersedia dalam bahasa Indonesia dan Inggris, tanpa teks yang tertanam di kode | Cek katalog pesan dan uji kedua bahasa | M |
 | NFR-20 | Aksesibilitas | Dashboard menargetkan WCAG 2.1 level AA | Audit Lighthouse dan axe | S |
 | NFR-21 | Reliability | Kegagalan AI atau server tidak menghentikan deteksi berbasis rule dan simpan manual | Uji failure mode | M |
 | NFR-22 | Reliability | Data yang belum tersinkron disimpan di antrian lokal dan dikirim ulang | Uji offline | M |
@@ -31,3 +31,6 @@ Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 02
 | NFR-25 | Observability | Error dicatat di Sentry per environment tanpa token atau isi email | Review konfigurasi | S |
 | NFR-26 | Biaya | Biaya operasional bulanan Rp0 selama tahap awal | Tagihan dan budget alert | M |
 | NFR-27 | Lingkungan | Local, staging, dan production terpisah; data production tidak pernah disalin ke environment lain | Review konfigurasi | M |
+| NFR-28 | Responsif | Landing dan dashboard bisa dipakai penuh pada lebar 360 sampai 1920 px tanpa scroll horizontal pada halaman (kecuali kanban yang bisa digeser); onboarding extension responsif; popup mengikuti batas ukuran popup Chrome | Uji Playwright di 360, 768, 1024, 1440 px | M |
+| NFR-29 | Aksesibilitas | Mode terang dan gelap sama-sama memenuhi kontras WCAG 2.1 AA | Audit kontras kedua tema | M |
+| NFR-30 | Usability | Tidak ada kedipan tema yang salah saat halaman dimuat | Uji muat ulang di kedua tema | S |

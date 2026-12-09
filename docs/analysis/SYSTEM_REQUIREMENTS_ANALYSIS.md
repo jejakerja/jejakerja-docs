@@ -1,6 +1,6 @@
 # SYSTEM REQUIREMENTS ANALYSIS
 
-Versi 0.1 (draf) | 8 Desember 2026 | Pemilik: Rommy | Fase 04
+Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 04
 
 ## 1. Ringkasan
 Dokumen ini menerjemahkan requirement Fase 02 dan business rules Fase 03 menjadi perilaku sistem. Rincian ada di dokumen pendamping:
@@ -51,3 +51,6 @@ Dokumen ini menerjemahkan requirement Fase 02 dan business rules Fase 03 menjadi
 1. Admin memantau laporan salah deteksi dan antrian rule mingguan.
 2. Runbook kill switch disiapkan di Fase 14.
 3. Health endpoint API tersedia untuk uptime monitor.
+
+## 7. Status Quality Gate Fase 04
+Lulus pada 8 Desember 2026. Pemilik proyek menyetujui tiga konsekuensi: logika inti di extension, pengecekan ghosted dan follow-up hanya saat browser aktif, dan notifikasi hanya dari browser.

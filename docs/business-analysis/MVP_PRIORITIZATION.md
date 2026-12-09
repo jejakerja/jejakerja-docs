@@ -17,6 +17,7 @@ Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 03
 | Skor risiko lowongan | FR-21 |
 | Laporan salah deteksi | FR-28 |
 | Landing, dashboard, pengaturan, popup, onboarding | FR-30 sampai FR-34 |
+| Dua bahasa dan tema | FR-35, FR-36 |
 
 ## 3. Sebaiknya (Should)
 | Kelompok | FR |

@@ -1,6 +1,6 @@
 # ERROR HANDLING SPECIFICATION
 
-Versi 0.1 (draf) | 8 Desember 2026 | Pemilik: Rommy | Fase 04
+Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 04
 
 ## 1. Prinsip
 1. Gagal dengan aman: kegagalan AI, server, atau rule tidak boleh menghentikan deteksi berbasis rule dan simpan manual (NFR-21).

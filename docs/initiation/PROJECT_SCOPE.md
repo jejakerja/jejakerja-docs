@@ -19,6 +19,7 @@ Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy
 ### Dashboard dan Landing (Next.js)
 12. Landing page, privacy policy, terms of service.
 13. Dashboard: daftar, kanban, detail dengan timeline, antrian Review, funnel pribadi, performa versi CV, pengaturan, export, hapus akun.
+13a. Dua bahasa (Indonesia dan Inggris), mode terang dan gelap, serta tampilan responsif untuk landing dan dashboard.
 
 ### Backend (Go)
 14. Autentikasi Google via Supabase, verifikasi JWT, RLS.

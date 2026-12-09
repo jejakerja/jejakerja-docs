@@ -75,3 +75,22 @@ Format Given/When/Then. Setiap AC punya ID `AC-<FR>.<n>`.
 - AC-32.1 Given pembacaan Gmail dimatikan, When Gmail web dibuka, Then extension tidak membaca email apa pun.
 - AC-33.1 Popup menampilkan status halaman saat ini dan 5 lamaran terakhir.
 - AC-34.1 Onboarding tidak bisa dilewati sebelum kunci enkripsi dan recovery code dibuat.
+
+## FR-35: Bahasa
+- AC-35.1 Given browser berbahasa Inggris dan pengguna belum memilih bahasa, When extension atau dashboard dibuka pertama kali, Then antarmuka tampil dalam bahasa Inggris.
+- AC-35.2 Given browser berbahasa selain Indonesia dan Inggris, When dibuka pertama kali, Then antarmuka tampil dalam bahasa Indonesia.
+- AC-35.3 Given pengguna mengganti bahasa di Pengaturan, When disimpan, Then extension dan dashboard memakai bahasa itu tanpa reload penuh dan pilihan tersinkron antar perangkat.
+- AC-35.4 Landing tersedia di `/` (Indonesia) dan `/en` (Inggris) dengan atribut `lang` dan tautan `hreflang` yang benar.
+- AC-35.5 Draf follow-up memakai bahasa antarmuka dan bisa diganti sebelum Gmail compose dibuka.
+- AC-35.6 Tidak ada kunci pesan yang hilang di kedua bahasa (dicek otomatis di CI).
+
+## FR-36: Tema
+- AC-36.1 Given tema Sistem, When perangkat memakai mode gelap, Then extension dan dashboard tampil gelap.
+- AC-36.2 Given pengguna memilih Terang atau Gelap, When halaman dimuat ulang, Then tema tetap dan tidak ada kedipan tema lain.
+- AC-36.3 Semua pasangan teks dan latar di kedua tema lulus kontras WCAG AA.
+
+## NFR-28: Responsif
+- AC-R.1 Given lebar layar 360 px, When dashboard dibuka, Then navigasi pindah ke bottom navigation, kartu statistik menjadi 2 kolom, kanban diganti daftar dengan filter status, dan tidak ada scroll horizontal pada halaman.
+- AC-R.2 Given lebar layar 768 sampai 1023 px, When dashboard dibuka, Then sidebar bisa diciutkan dan kanban bisa digeser horizontal.
+- AC-R.3 Tabel Semua lamaran berubah menjadi daftar kartu di bawah 768 px.
+- AC-R.4 Landing di HP menampilkan informasi bahwa extension dipasang dari Chrome desktop.

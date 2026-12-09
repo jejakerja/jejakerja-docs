@@ -1,6 +1,6 @@
 # DATA FLOW DIAGRAM
 
-Versi 0.1 (draf) | 8 Desember 2026 | Pemilik: Rommy | Fase 04
+Versi 1.0 (disetujui 8 Desember 2026) | Pemilik: Rommy | Fase 04
 
 Level 0 ada di `SYSTEM_BOUNDARY.md`. Dokumen ini berisi Level 1 per alur.
 

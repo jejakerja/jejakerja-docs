@@ -25,7 +25,7 @@ Mengacu ke `docs/initiation/PROJECT_SCOPE.md`. Seluruh requirement di dokumen in
 | E-04 Wawasan dan keamanan pelamar | Versi CV, funnel, lowongan palsu, ghost job | FR-19 sampai FR-23 |
 | E-05 Asisten | Kalender, follow-up, reminder | FR-24 sampai FR-26 |
 | E-06 Kualitas deteksi | Kill switch, rule remote, rule learning, laporan, alias | FR-04, FR-05, FR-27 sampai FR-29 |
-| E-07 Antarmuka | Landing, dashboard, popup | FR-30, FR-31, FR-33 |
+| E-07 Antarmuka | Landing, dashboard, popup, dua bahasa, mode terang dan gelap, responsif | FR-30, FR-31, FR-33, FR-35, FR-36 |
 
 Rincian: `FUNCTIONAL_REQUIREMENTS.md`, `NON_FUNCTIONAL_REQUIREMENTS.md`, `USER_STORIES.md`, `ACCEPTANCE_CRITERIA.md`.
 
