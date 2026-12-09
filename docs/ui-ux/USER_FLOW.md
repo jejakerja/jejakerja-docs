@@ -1,6 +1,6 @@
 # USER FLOW
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 06
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 06
 
 ## UF-01 Onboarding
 ```mermaid

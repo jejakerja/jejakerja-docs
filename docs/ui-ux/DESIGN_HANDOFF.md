@@ -1,6 +1,6 @@
 # DESIGN HANDOFF
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 06
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 06
 
 ## 1. Sumber Kebenaran
 | Hal | Sumber |
@@ -47,3 +47,6 @@ Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 06
 1. Label status final: Dilamar, Tes, Interview, Ditawari, Ditolak, Tanpa kabar, Dibatalkan (Inggris: Applied, Assessment, Interview, Offer, Rejected, No response, Withdrawn).
 3. Dua bahasa, mode gelap, dan responsif masuk scope MVP (CR-06).
 2. Warna brand mengikuti brand kit: Jejak Periwinkle. Dokumen discovery sudah disesuaikan.
+
+## 6. Status Quality Gate Fase 06
+Lulus pada 9 Desember 2026. Alur utama, layar, state, komponen, aksesibilitas, dua bahasa, mode gelap, dan responsif disetujui pemilik proyek. Mockup acuan: brand kit 1.1.

@@ -1,6 +1,6 @@
 # ACCESSIBILITY CHECKLIST
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 06
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 06
 
 Target: WCAG 2.1 level AA (NFR-20). Kolom status diisi saat Fase 10.
 

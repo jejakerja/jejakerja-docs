@@ -1,6 +1,6 @@
 # UI DESIGN SYSTEM
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 06
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 06
 
 Sumber: `jejakerja-brand-kit/` versi 1.0 dan pembaruan versi 1.1 di `jejakerja-brand-kit/v1.1/`. Versi 1.1 menerapkan seluruh penyesuaian di dokumen ini. Jika berbeda, versi 1.1 dan dokumen ini yang berlaku.
 

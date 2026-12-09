@@ -1,6 +1,6 @@
 # INFORMATION ARCHITECTURE
 
-Versi 0.1 (draf) | 9 Desember 2026 | Pemilik: Rommy | Fase 06
+Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 06
 
 ## 1. Landing (publik)
 Rute bahasa Indonesia tanpa prefiks; bahasa Inggris memakai prefiks `/en` (contoh `/en/privacy`). Dashboard tidak memakai prefiks bahasa karena bahasa diambil dari pengaturan pengguna.

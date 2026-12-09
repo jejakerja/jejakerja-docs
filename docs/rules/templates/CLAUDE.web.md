@@ -1,0 +1,59 @@
+# Aturan Proyek Jejakerja (WAJIB)
+
+Sistem ini dipakai banyak orang dan menyimpan data pribadi yang terenkripsi. Setiap perubahan berisiko berdampak ke repo lain. Jika aturan tidak bisa dipenuhi, BERHENTI dan jelaskan. Dilarang melanggar diam-diam.
+
+## Konteks
+- Repo: jejakerja-web
+- Stack: Next.js App Router, TypeScript strict, Tailwind, shadcn/ui, next-intl, next-themes, @jejakerja/core, Playwright
+- Modul utama:
+- `app/(landing)`: landing, privasi, ketentuan, sanggahan; rute `/` dan `/en`
+- `app/(dashboard)`: ringkasan, lamaran, perlu dicek, wawasan, jadwal, lowongan berisiko, pengaturan
+- `app/(admin)`: panel admin
+- `lib/vault`: unlock dan dekripsi
+- `lib/api-client`: klien hasil generate OpenAPI
+- Perintah:
+- Dev: `npm run dev`
+- Tes: `npm test`
+- E2E: `npm run test:e2e`
+- Lint dan tipe: `npm run lint && npm run typecheck`
+- Build: `npm run build`
+
+## Baca sebelum bekerja
+Aturan ada di `docs/rules/` (salinan dari repo jejakerja-docs; jangan diedit di sini, ubah di jejakerja-docs lalu salin ulang).
+- Selalu: docs/rules/code-quality.md
+- Selalu (AI coding agent): docs/rules/ai-agent.md
+- Branch, commit, PR, rilis: docs/rules/git-workflow.md
+- Library baru: docs/rules/dependencies.md
+- Perilaku, keputusan, atau kontrak berubah: docs/rules/documentation.md
+- Struktur, modul baru, dependency baru: docs/rules/architecture.md
+- Fitur dengan I/O, data, atau proses async: docs/rules/reliability.md
+- Auth, input, kripto, data sensitif: docs/rules/security.md
+- Semua perubahan kode: docs/rules/testing.md
+- Perubahan tampilan: docs/rules/ui.md
+- Keputusan sebelumnya: ADR di jejakerja-docs/docs/architecture/ADR/
+- Requirement: jejakerja-docs/docs/requirements/ (FR, NFR, acceptance criteria) dan docs/business-analysis/BUSINESS_RULES.md
+
+## Cara kerja
+1. Pahami dulu: baca kode terkait dan cari implementasi yang sudah ada.
+2. Tentukan tingkat perubahan (docs/rules/ai-agent.md):
+   - Tingkat 0: langsung kerjakan.
+   - Tingkat 1: tulis rencana singkat lalu kerjakan.
+   - Tingkat 2 (dependency baru, permission, migrasi, kontrak, kripto, auth, RLS, tes dilemahkan, lintas repo, CI atau deploy): jelaskan rencana dan risiko, TUNGGU persetujuan.
+3. Kerjakan bertahap, satu PR untuk satu task backlog (docs/rules/git-workflow.md).
+4. Dilarang mengubah di luar scope task atau rewrite total tanpa izin.
+5. Dilarang deploy production, memakai secret production, atau menjalankan perintah destruktif.
+6. Jika ragu, TANYA.
+
+## Catatan khusus repo ini
+- Dashboard dirender di klien untuk data pengguna; data didekripsi hanya di browser.
+- Setiap halaman diuji di 2 bahasa, 2 tema, dan 4 lebar layar.
+
+## Definisi selesai
+- [ ] Tes dijalankan dan lulus (tunjukkan output)
+- [ ] Lint, type check, build bersih
+- [ ] Unhappy path ditangani
+- [ ] Tidak ada duplikasi logika baru
+- [ ] Kontrak publik (API, skema, event) tidak rusak, atau perubahan breaking sudah disetujui
+- [ ] Keputusan penting tercatat sebagai ADR di jejakerja-docs
+- [ ] Traceability matrix diperbarui (kolom Implementasi dan Test) bila menyentuh FR
+- [ ] Laporan mengikuti format di docs/rules/ai-agent.md: apa, kenapa, output tes, dampak, risiko tersisa
