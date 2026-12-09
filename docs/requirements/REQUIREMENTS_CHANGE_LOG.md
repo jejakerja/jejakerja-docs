@@ -1,6 +1,6 @@
 # REQUIREMENTS CHANGE LOG
 
-Versi 1.7 | Pemilik: Rommy
+Versi 1.8 | Pemilik: Rommy
 
 Setiap perubahan requirement setelah PRD disetujui wajib dicatat di sini, beserta alasan, dampak, dan persetujuan.
 
@@ -14,6 +14,7 @@ Setiap perubahan requirement setelah PRD disetujui wajib dicatat di sini, besert
 | CR-05 | 9 Desember 2026 | Brand kit 1.1: token aksesibilitas WCAG AA, label status Indonesia dengan pemetaan ke status sistem, menu dashboard (Perlu dicek, Wawasan, Jadwal, Lowongan berisiko), 7 mockup layar baru; dokumen discovery disesuaikan dengan warna periwinkle dan wordmark satu warna | Hasil Fase 06 | Tidak ada perubahan FR; mengubah tampilan FR-10, FR-19, FR-20, FR-24, FR-31 | Rommy, 9 Desember 2026 |
 | CR-06 | 9 Desember 2026 | Tambah FR-35 (bahasa Indonesia dan Inggris), FR-36 (tema Sistem, Terang, Gelap), NFR-28 (responsif), NFR-29 (kontras kedua tema), NFR-30 (tanpa kedipan tema); NFR-19 diperluas ke dua bahasa; US-24 sampai US-26 | Permintaan pemilik proyek di Fase 06 | Menambah pekerjaan i18n dan tema di extension dan web; berisiko menambah durasi sprint | Rommy, 9 Desember 2026 |
 | CR-07 | 9 Desember 2026 | Target jadwal MVP diubah dari 7 hari menjadi 4 sprint x 7 hari dengan kapasitas 10 jam per hari | Estimasi PERT Fase 07 sekitar 240 jam | Tidak ada perubahan requirement; charter, scope, dan feasibility disesuaikan | Rommy, 9 Desember 2026 |
+| CR-08 | 9 Desember 2026 | Repo publik dan toolchain DevSecOps (ADR-013); 8 task DevSecOps baru (T-085 sampai T-08C) dan task desain Stitch (T-090); estimasi menjadi sekitar 274 jam, tetap 4 sprint | Permintaan pemilik proyek: security sebagai portofolio | Tidak ada FR baru; menambah security requirement SR di Fase 11 | Rommy, 9 Desember 2026 |
 
 ## Keputusan Pra-Baseline (dari diskusi discovery)
 | Tanggal | Keputusan |

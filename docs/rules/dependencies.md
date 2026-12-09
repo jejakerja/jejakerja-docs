@@ -9,7 +9,8 @@ Library di daftar ini boleh dipakai tanpa persetujuan baru (perubahan tingkat 1)
 | jejakerja-extension | wxt, react, react-dom, tailwindcss, i18next, react-i18next, @jejakerja/core, @sentry/browser, vitest, @playwright/test, gmail.js (bergantung hasil spike T-020) |
 | jejakerja-web | next, react, react-dom, tailwindcss, shadcn/ui beserta dependensi Radix-nya, lucide-react, next-intl, next-themes, @supabase/supabase-js, @jejakerja/core, @sentry/nextjs, vitest, @testing-library/react, @playwright/test |
 | jejakerja-rules | ajv, @noble/ed25519, tsx |
-| Semua | eslint, prettier, typescript-eslint, golangci-lint |
+| Semua | eslint, prettier, typescript-eslint, eslint-plugin-security, golangci-lint |
+| Alat CI (bukan dependency kode) | CodeQL, Semgrep, Gitleaks, OSV-Scanner, govulncheck, Trivy, Syft, cosign, OpenSSF Scorecard, OWASP ZAP, pgTAP |
 
 Aturan tambahan:
 - Versi dikunci lewat lockfile (`package-lock.json`, `go.sum`).

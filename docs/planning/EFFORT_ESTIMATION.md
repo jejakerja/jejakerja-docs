@@ -1,13 +1,13 @@
 # EFFORT ESTIMATION
 
-Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
+Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
 
 ## 1. Metode
 Three-point estimation (PERT) per task: O (optimis), M (paling mungkin), P (pesimis). Estimasi E = (O + 4M + P) / 6, simpangan SD = (P - O) / 6.
 
 ## 2. Asumsi
 1. Satu developer (Rommy) dibantu Claude Code. Angka sudah memperhitungkan percepatan AI, termasuk waktu review, testing, dan perbaikan hasil AI.
-2. Kapasitas fokus 10 jam per hari, 7 hari per sprint, sehingga 70 jam per sprint. Asumsi ini perlu dikonfirmasi pemilik proyek.
+2. Kapasitas fokus 10 jam per hari, 7 hari per sprint, sehingga 70 jam per sprint (disetujui pemilik proyek).
 3. Tidak termasuk: publikasi Chrome Web Store, domain, pembelajaran security di luar task, dan waktu tunggu tester UAT.
 4. Spike Gmail (T-020) berhasil. Jika gagal, ada tambahan sekitar 15 sampai 25 jam untuk jalur email forwarding.
 
@@ -72,17 +72,26 @@ Three-point estimation (PERT) per task: O (optimis), M (paling mungkin), P (pesi
 | T-082 | Audit aksesibilitas kedua tema | 2 | 3 | 4 | 3.0 | 0.3 |
 | T-083 | Buffer perbaikan bug | 6 | 8 | 14 | 8.7 | 1.3 |
 | T-084 | UAT bersama minimal 3 tester | 3 | 4 | 6 | 4.2 | 0.5 |
+| T-085 | Pemindaian di CI: CodeQL, Semgrep, Gitleaks (pre-commit dan CI), OSV-Scanner, govulncheck | 2 | 3 | 5 | 3.2 | 0.5 |
+| T-086 | Supply chain: Trivy scan image, SBOM CycloneDX, tanda tangan cosign, OpenSSF Scorecard, pin Actions ke SHA | 3 | 4 | 7 | 4.3 | 0.7 |
+| T-087 | Uji RLS dengan pgTAP dan uji IDOR otomatis | 2 | 3 | 5 | 3.2 | 0.5 |
+| T-088 | Header keamanan web dan API (CSP, HSTS, X-Content-Type-Options, Referrer-Policy) | 1 | 2 | 3 | 2.0 | 0.3 |
+| T-089 | Korpus uji prompt injection untuk rule learning | 2 | 3 | 4 | 3.0 | 0.3 |
+| T-08A | ZAP baseline otomatis di CI terhadap staging | 1 | 2 | 4 | 2.2 | 0.5 |
+| T-08B | Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio | 4 | 6 | 9 | 6.2 | 0.8 |
+| T-08C | SECURITY.md, security.txt, kebijakan pelaporan celah, badge di README | 1 | 1 | 2 | 1.2 | 0.2 |
+| T-090 | Desain lengkap di Google Stitch memakai DESIGN.md dan paket prompt (prioritas 1 dan 2), cek terhadap design system, ekspor ke brand kit 1.2 | 6 | 9 | 14 | 9.3 | 1.3 |
 
 ## 4. Total
 | Ukuran | Nilai |
 |---|---|
-| Total estimasi (E) | 239.8 jam |
-| Simpangan total | 5.1 jam |
-| Rentang keyakinan sekitar 95% | 230 sampai 250 jam |
+| Total estimasi (E) | 274.4 jam |
+| Simpangan total | 5.5 jam |
+| Rentang keyakinan sekitar 95% | 263 sampai 285 jam |
 | Kapasitas per sprint (asumsi) | 70 jam |
-| Jumlah sprint yang dibutuhkan | 3.4, dibulatkan menjadi 4 sprint |
+| Jumlah sprint yang dibutuhkan | 3.9, dibulatkan menjadi 4 sprint |
 
 ## 5. Kesimpulan
-Seluruh scope MVP yang sudah disetujui (36 FR, termasuk dua bahasa, mode gelap, dan responsif) membutuhkan sekitar 240 jam. Dengan kapasitas 70 jam per minggu, scope ini tidak muat dalam satu sprint 7 hari. Rencana realistis: 4 sprint 7 hari (sekitar 28 hari). Sprint 1 tetap 7 hari dan menghasilkan fondasi yang berjalan di staging.
+Seluruh scope MVP yang sudah disetujui (36 FR, termasuk dua bahasa, mode gelap, responsif, dan pipeline DevSecOps) membutuhkan sekitar 274 jam. Dengan kapasitas 70 jam per minggu, scope ini tidak muat dalam satu sprint 7 hari. Rencana realistis: 4 sprint 7 hari (sekitar 28 hari). Sprint 1 tetap 7 hari dan menghasilkan fondasi yang berjalan di staging.
 
 Simpangan total kecil karena dihitung dengan asumsi task independen. Dalam praktik risiko saling terkait (misalnya Gmail berubah), sehingga buffer bug di Sprint 4 tetap dipertahankan.

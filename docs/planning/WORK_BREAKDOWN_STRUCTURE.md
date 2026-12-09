@@ -1,6 +1,6 @@
 # WORK BREAKDOWN STRUCTURE
 
-Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
+Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
 
 Struktur: Proyek, Work Package (WP), Task. Estimasi per task ada di `EFFORT_ESTIMATION.md`.
 
@@ -73,6 +73,17 @@ Jejakerja MVP
 |   +-- T-082 Audit aksesibilitas kedua tema
 |   +-- T-083 Buffer perbaikan bug
 |   +-- T-084 UAT bersama minimal 3 tester
++-- WP-9 DevSecOps dan portofolio security
+|   +-- T-085 Pemindaian di CI: CodeQL, Semgrep, Gitleaks (pre-commit dan CI), OSV-Scanner, govulncheck
+|   +-- T-086 Supply chain: Trivy scan image, SBOM CycloneDX, tanda tangan cosign, OpenSSF Scorecard, pin Actions ke SHA
+|   +-- T-087 Uji RLS dengan pgTAP dan uji IDOR otomatis
+|   +-- T-088 Header keamanan web dan API (CSP, HSTS, X-Content-Type-Options, Referrer-Policy)
+|   +-- T-089 Korpus uji prompt injection untuk rule learning
+|   +-- T-08A ZAP baseline otomatis di CI terhadap staging
+|   +-- T-08B Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio
+|   +-- T-08C SECURITY.md, security.txt, kebijakan pelaporan celah, badge di README
++-- WP-10 Desain UI
+|   +-- T-090 Desain lengkap di Google Stitch memakai DESIGN.md dan paket prompt (prioritas 1 dan 2), cek terhadap design system, ekspor ke brand kit 1.2
 ```
 
 ## Ringkasan Work Package
@@ -87,4 +98,6 @@ Jejakerja MVP
 | WP-6 | jejakerja-extension | 12 | 50.4 |
 | WP-7 | jejakerja-web | 10 | 46.0 |
 | WP-8 | Kualitas dan keamanan | 5 | 26.4 |
-| | Total | 58 | 239.8 |
+| WP-9 | DevSecOps dan portofolio security | 8 | 25.3 |
+| WP-10 | Desain UI | 1 | 9.3 |
+| | Total | 67 | 274.4 |

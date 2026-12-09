@@ -1,6 +1,6 @@
 # PRODUCT BACKLOG
 
-Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
+Versi 1.1 (disetujui 9 Desember 2026, diperbarui CR-08) | Pemilik: Rommy | Fase 07
 
 Setiap item memiliki referensi requirement, acceptance criteria, dependensi, estimasi, dan owner (quality gate Fase 07).
 
@@ -24,7 +24,7 @@ Setiap item memiliki referensi requirement, acceptance criteria, dependensi, est
 | T-032 | Normalisasi nama dan resolusi perusahaan | Enabler | core | BR-12, BR-13 | - | DoD dan dokumen acuan | M | 2.0 | T-030 | S2 | Rommy |
 | T-033 | Klasifikasi email dwibahasa berbasis rule | Story | core | FR-08 | US-05 | AC-08.x | M | 4.3 | T-030, T-002 | S2 | Rommy |
 | T-034 | Matching engine: kandidat, skor, keputusan | Story | core | FR-09, BR-14..16 | US-05 | AC-09.x | M | 5.2 | T-032 | S2 | Rommy |
-| T-035 | Mesin status dan deduplikasi | Story | core | FR-11, FR-12, BR-20..26 | US-04, US-05, US-07 | AC-11.x, AC-12.x | M | 4.2 | T-030 | S1 | Rommy |
+| T-035 | Mesin status dan deduplikasi | Story | core | FR-11, FR-12, BR-20..26 | US-04, US-05, US-07 | AC-11.x, AC-12.x | M | 4.2 | T-030 | S2 | Rommy |
 | T-036 | Skor risiko lowongan | Story | core | FR-21, BR-50, BR-51 | US-14 | AC-21.x | M | 3.2 | T-030 | S3 | Rommy |
 | T-037 | Validator rule: schema dan Ed25519 | Story | core | FR-05 | US-19 | AC-05.x | M | 2.0 | T-030 | S2 | Rommy |
 | T-038 | Harness golden dataset: precision dan recall di CI | Story | core | NFR-01..03 | US-01, US-02 | AC-01.x, AC-02.x, AC-03.x | M | 3.2 | T-002, T-033 | S2 | Rommy |
@@ -34,7 +34,7 @@ Setiap item memiliki referensi requirement, acceptance criteria, dependensi, est
 | T-042 | Middleware JWT (JWKS Supabase) dan klaim admin | Story | api | FR-14 | US-11 | AC-14.x | M | 3.2 | T-040 | S1 | Rommy |
 | T-043 | Endpoint /me, /keys, hapus akun | Story | api | FR-15, FR-18 | US-08, US-10 | AC-15.x, AC-18.x | M | 3.0 | T-041, T-042 | S2 | Rommy |
 | T-044 | Sinkronisasi vault: upsert batch, kursor, idempotency, konflik | Story | api | FR-16 | US-08 | AC-16.x | M | 5.2 | T-041, T-042 | S1 | Rommy |
-| T-045 | Rate limit per pengguna dan IP | Story | api | NFR-10 | US-06 | AC-10.x | M | 2.0 | T-040 | S2 | Rommy |
+| T-045 | Rate limit per pengguna dan IP | Story | api | NFR-10 | US-06 | AC-10.x | M | 2.0 | T-040 | S3 | Rommy |
 | T-046 | Resolusi dan usulan alias perusahaan | Story | api | FR-29 | US-20 | AC-29.x | S | 2.0 | T-041 | S3 | Rommy |
 | T-047 | Laporan salah deteksi, laporan lowongan palsu, label, sanggahan | Story | api | FR-22, FR-28 | US-14, US-18 | AC-22.x, AC-28.x | M | 4.2 | T-041, T-042 | S3 | Rommy |
 | T-048 | Rule learning: antrian, worker, klien Gemini, RDAP | Story | api | FR-27, ADR-010 | US-20 | AC-27.x | S | 6.3 | T-041 | S3 | Rommy |
@@ -48,7 +48,7 @@ Setiap item memiliki referensi requirement, acceptance criteria, dependensi, est
 | T-063 | Pemuat rule dan kill switch | Story | extension | FR-04, FR-05 | US-19 | AC-04.x, AC-05.x | M | 2.0 | T-051, T-060 | S2 | Rommy |
 | T-064 | Detektor 4 platform dan pengamat input file CV | Story | extension | FR-01, FR-02, FR-19 | US-01, US-12 | AC-01.x, AC-02.x, AC-19.x | M | 8.5 | T-063, T-035 | S2 | Rommy |
 | T-065 | Pembaca Gmail dan pipeline email baru | Story | extension | FR-06, FR-08..11 | US-05, US-06, US-07 | AC-06.x, AC-08.x, AC-09.x, AC-10.x, AC-11.x | M | 5.3 | T-020, T-033, T-034 | S2 | Rommy |
-| T-066 | Mesin dan UI backfill dengan checkpoint | Story | extension | FR-07 | US-03 | AC-07.x | M | 4.3 | T-065 | S2 | Rommy |
+| T-066 | Mesin dan UI backfill dengan checkpoint | Story | extension | FR-07 | US-03 | AC-07.x | M | 4.3 | T-065 | S3 | Rommy |
 | T-067 | Wrapper Gemini Nano dan fallback ke Review | Story | extension | FR-08 | US-05 | AC-08.x | M | 2.2 | T-065 | S3 | Rommy |
 | T-068 | Popup: semua state, risiko, laporan, simpan manual | Story | extension | FR-03, FR-21, FR-22, FR-33 | US-02, US-14, US-23 | AC-03.x, AC-21.x, AC-22.x, AC-33.x | M | 6.2 | T-062 | S3 | Rommy |
 | T-069 | Onboarding 5 langkah | Story | extension | FR-34 | US-11 | AC-34.x | M | 5.0 | T-062 | S3 | Rommy |
@@ -56,12 +56,12 @@ Setiap item memiliki referensi requirement, acceptance criteria, dependensi, est
 | T-06B | Kirim halaman tak dikenal untuk rule learning | Story | extension | FR-27 | US-20 | AC-27.x | S | 2.0 | T-039, T-048 | S3 | Rommy |
 | T-070 | Scaffold Next.js, next-intl, next-themes, token, shell responsif (sidebar dan bottom nav) | Story | web | FR-35, FR-36, NFR-28 | US-18, US-24, US-25, US-26 | AC-35.x, AC-36.x, AC-28.x | M | 5.2 | T-014 | S2 | Rommy |
 | T-071 | Login, layar kunci, dekripsi vault | Story | web | FR-14, FR-15 | US-08, US-11 | AC-14.x, AC-15.x | M | 4.0 | T-070, T-031, T-044 | S2 | Rommy |
-| T-072 | Ringkasan: statistik, kanban, daftar versi HP | Story | web | FR-31 | US-22 | AC-31.x | M | 5.0 | T-071 | S2 | Rommy |
-| T-073 | Semua lamaran dan detail: filter, ubah status, kalender, follow-up | Story | web | FR-24, FR-25, FR-31 | US-16, US-17, US-22 | AC-24.x, AC-25.x, AC-31.x | M | 6.2 | T-072 | S3 | Rommy |
-| T-074 | Perlu dicek | Story | web | FR-10, FR-13 | US-06 | AC-10.x, AC-13.x | M | 3.2 | T-071 | S2 | Rommy |
+| T-072 | Ringkasan: statistik, kanban, daftar versi HP | Story | web | FR-31 | US-22 | AC-31.x | M | 5.0 | T-071 | S3 | Rommy |
+| T-073 | Semua lamaran dan detail: filter, ubah status, kalender, follow-up | Story | web | FR-24, FR-25, FR-31 | US-16, US-17, US-22 | AC-24.x, AC-25.x, AC-31.x | M | 6.2 | T-072 | S4 | Rommy |
+| T-074 | Perlu dicek | Story | web | FR-10, FR-13 | US-06 | AC-10.x, AC-13.x | M | 3.2 | T-071 | S3 | Rommy |
 | T-075 | Wawasan: funnel dan versi CV | Story | web | FR-19, FR-20 | US-12, US-13 | AC-19.x, AC-20.x | S | 4.0 | T-071 | S3 | Rommy |
 | T-076 | Jadwal dan Lowongan berisiko | Story | web | FR-21..24 | US-14, US-15, US-16 | AC-21.x, AC-22.x, AC-23.x, AC-24.x | M | 3.2 | T-071 | S3 | Rommy |
-| T-077 | Pengaturan: tampilan, Gmail, platform, keamanan, ekspor, hapus akun | Story | web | FR-17, FR-18, FR-32, FR-35, FR-36 | US-09, US-10, US-24, US-25 | AC-17.x, AC-18.x, AC-32.x, AC-35.x, AC-36.x | M | 5.0 | T-071, T-043 | S3 | Rommy |
+| T-077 | Pengaturan: tampilan, Gmail, platform, keamanan, ekspor, hapus akun | Story | web | FR-17, FR-18, FR-32, FR-35, FR-36 | US-09, US-10, US-24, US-25 | AC-17.x, AC-18.x, AC-32.x, AC-35.x, AC-36.x | M | 5.0 | T-071, T-043 | S4 | Rommy |
 | T-078 | Landing id dan en, privasi, ketentuan, sanggahan | Story | web | FR-30 | US-21 | AC-30.x | M | 6.2 | T-070 | S3 | Rommy |
 | T-079 | Panel admin | Enabler | web | BP-11 | - | DoD dan dokumen acuan | M | 4.0 | T-049 | S4 | Rommy |
 | T-080 | E2E Playwright: alur kritis, matriks bahasa, tema, lebar layar | QA | semua | NFR-28, FR-35, FR-36 | US-18, US-24, US-25, US-26 | AC-28.x, AC-35.x, AC-36.x | M | 6.3 | T-068, T-077 | S4 | Rommy |
@@ -69,5 +69,14 @@ Setiap item memiliki referensi requirement, acceptance criteria, dependensi, est
 | T-082 | Audit aksesibilitas kedua tema | QA | web | NFR-20, NFR-29 | US-12, US-13, US-20 | AC-20.x, AC-29.x | S | 3.0 | T-077 | S4 | Rommy |
 | T-083 | Buffer perbaikan bug | QA | semua | DoD | - | DoD dan dokumen acuan | M | 8.7 | - | S4 | Rommy |
 | T-084 | UAT bersama minimal 3 tester | QA | semua | KPI-06 | - | DoD dan dokumen acuan | M | 4.2 | T-080 | S4 | Rommy |
+| T-085 | Pemindaian di CI: CodeQL, Semgrep, Gitleaks (pre-commit dan CI), OSV-Scanner, govulncheck | Story | semua | NFR-07, NFR-12, ADR-013 | US-03, US-04 | AC-07.x, AC-12.x | M | 3.2 | T-011 | S1 | Rommy |
+| T-086 | Supply chain: Trivy scan image, SBOM CycloneDX, tanda tangan cosign, OpenSSF Scorecard, pin Actions ke SHA | Story | api | NFR-07, ADR-013 | US-03 | AC-07.x | M | 4.3 | T-04A | S4 | Rommy |
+| T-087 | Uji RLS dengan pgTAP dan uji IDOR otomatis | Story | api | NFR-09, SR-08 | US-05 | AC-09.x | M | 3.2 | T-041, T-044 | S3 | Rommy |
+| T-088 | Header keamanan web dan API (CSP, HSTS, X-Content-Type-Options, Referrer-Policy) | Enabler | web | SR-03 | - | DoD dan dokumen acuan | M | 2.0 | T-070, T-040 | S3 | Rommy |
+| T-089 | Korpus uji prompt injection untuk rule learning | Enabler | api | SR-13, BR-40 | - | DoD dan dokumen acuan | M | 3.0 | T-048 | S3 | Rommy |
+| T-08A | ZAP baseline otomatis di CI terhadap staging | Story | semua | NFR-07 | US-03 | AC-07.x | M | 2.2 | T-04A | S4 | Rommy |
+| T-08B | Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio | Enabler | semua | KPI-05 | - | DoD dan dokumen acuan | M | 6.2 | T-081 | S4 | Rommy |
+| T-08C | SECURITY.md, security.txt, kebijakan pelaporan celah, badge di README | Enabler | semua | ADR-013 | - | DoD dan dokumen acuan | M | 1.2 | T-010 | S2 | Rommy |
+| T-090 | Desain lengkap di Google Stitch memakai DESIGN.md dan paket prompt (prioritas 1 dan 2), cek terhadap design system, ekspor ke brand kit 1.2 | Story | brand-kit | FR-30..36, NFR-28 | US-09, US-11, US-18, US-21, US-22, US-23, US-24, US-25, US-26 | AC-30.x, AC-31.x, AC-32.x, AC-33.x, AC-34.x, AC-35.x, AC-36.x, AC-28.x | M | 9.3 | - | S2 | Rommy |
 
 Catatan: `AC-NN.x` berarti seluruh acceptance criteria untuk FR tersebut di `docs/requirements/ACCEPTANCE_CRITERIA.md`.

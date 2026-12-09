@@ -22,6 +22,14 @@ Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 07
 | VS-07 | Fitur Should dan admin | T-048, T-049, T-06A, T-06B, T-075, T-076, T-079 | 3 sampai 4 |
 | VS-08 | Kualitas dan UAT | T-080 sampai T-084 | 4 |
 
+## 2a. Pekerjaan Paralel
+| Pekerjaan | Kapan | Acuan |
+|---|---|---|
+| Desain lengkap di Google Stitch (T-090) | Mulai paralel dengan Sprint 1, wajib selesai di awal Sprint 2 sebelum T-070 | `jejakerja-brand-kit/stitch/DESIGN.md` dan `STITCH_PROMPTS.md` |
+| Rencana QA dan security | Sebelum Sprint 1 (selesai) | `docs/testing/`, `docs/security/` |
+| Belajar security per sprint | Setiap sprint | `docs/security/SECURITY_LEARNING_PLAN.md` |
+| Draf rencana rilis dan operasional (Fase 12 sampai 14) | Menjelang akhir Sprint 3 | Panduan SDLC |
+
 ## 3. Cara Kerja dengan AI Coding Agent
 1. Setiap repo punya `CLAUDE.md` dan `docs/rules/` (lihat `docs/rules/README.md`).
 2. Prompt per task menyertakan: ID task, FR dan AC, file acuan, batasan, dan definisi selesai.

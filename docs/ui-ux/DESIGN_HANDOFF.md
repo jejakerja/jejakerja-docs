@@ -9,7 +9,8 @@ Versi 1.0 (disetujui 9 Desember 2026) | Pemilik: Rommy | Fase 06
 | Navigasi dan rute | `INFORMATION_ARCHITECTURE.md` |
 | Alur | `USER_FLOW.md` |
 | State layar | `UI_STATE_SPECIFICATION.md` |
-| Tampilan visual | `jejakerja-brand-kit/v1.1/` (utama), `jejakerja-brand-kit/` 1.0 untuk logo dan ikon |
+| Tampilan visual | `jejakerja-brand-kit/v1.2/stitch/` setelah T-090 selesai, `jejakerja-brand-kit/v1.1/` sebelumnya, 1.0 untuk logo dan ikon |
+| Design system untuk Stitch | `jejakerja-brand-kit/stitch/DESIGN.md` (turunan dokumen ini; jika berbeda, dokumen ini yang berlaku) |
 
 ## 2. Implementasi Token
 1. Token didefinisikan sebagai CSS variables dan diekspor ke konfigurasi Tailwind di `jejakerja-web` dan `jejakerja-extension`.

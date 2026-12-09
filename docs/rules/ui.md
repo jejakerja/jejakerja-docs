@@ -1,6 +1,6 @@
 # Konsistensi UI
 
-Acuan: `docs/ui-ux/UI_DESIGN_SYSTEM.md`, `UI_STATE_SPECIFICATION.md`, dan `jejakerja-brand-kit/v1.1/`.
+Acuan: `docs/ui-ux/UI_DESIGN_SYSTEM.md`, `UI_STATE_SPECIFICATION.md`, dan mockup di `jejakerja-brand-kit/` (v1.2/stitch jika sudah ada, selain itu v1.1). Kode hasil Stitch hanya referensi visual, tidak disalin.
 
 ## Design System
 - Pakai design token dari `@jejakerja/core/tokens` (warna terang dan gelap, spacing, tipografi, radius, shadow, breakpoint). Dilarang hardcode nilai.
