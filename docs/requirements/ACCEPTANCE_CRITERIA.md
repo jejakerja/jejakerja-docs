@@ -60,8 +60,11 @@ Format Given/When/Then. Setiap AC punya ID `AC-<FR>.<n>`.
 
 ## FR-24 sampai FR-26: Asisten
 - AC-24.1 Given email interview berisi tanggal dan jam, When ditampilkan, Then tombol kalender membuka Google Calendar dengan data terisi.
+- AC-24.2 Given email interview berisi tanggal dan jam, When pengguna memilih unduh `.ics`, Then file `.ics` berisi tanggal, jam, dan judul interview.
+- AC-24.3 Given email interview tanpa tanggal atau jam yang jelas, When ditampilkan, Then tombol kalender dan unduhan `.ics` tidak ditampilkan.
 - AC-25.1 Given lamaran 14 hari tanpa kabar, When pengguna menekan follow-up, Then Gmail compose terbuka dengan draf terisi dan tidak ada email yang terkirim otomatis.
 - AC-26.1 Given reminder aktif, When jadwal tiba, Then notifikasi browser muncul.
+- AC-26.2 Given reminder aktif, When satu minggu berakhir, Then ringkasan mingguan muncul sebagai notifikasi browser.
 
 ## FR-27 sampai FR-29: Rule dan kontribusi
 - AC-27.1 Given halaman lowongan tidak dikenali, When dikirim ke server, Then hanya URL, judul, dan teks halaman publik yang dikirim, tanpa data pribadi.
