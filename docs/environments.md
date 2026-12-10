@@ -1,6 +1,6 @@
 # Environments
 
-Versi 0.2 (draf, diisi saat setup) | 9 Desember 2026 | Pemilik: Rommy
+Versi 0.3 (draf, diisi saat setup) | 9 Desember 2026 | Pemilik: Rommy
 
 Dokumen hidup. Nilai yang belum ada ditulis sebagai placeholder `<...>` dan diisi pemilik proyek saat setup (Tahap 4 dan 5 di `docs/rules/environments-release.md`). Rancangan lengkap ada di `docs/architecture/INFRASTRUCTURE_DESIGN.md`.
 
@@ -71,3 +71,21 @@ Semua variabel dibaca lewat satu modul config per repo dan divalidasi saat start
 Variabel `NEXT_PUBLIC_*` dan `WXT_*` ikut masuk ke bundle dan bisa dibaca siapa saja, jadi dilarang berisi secret. `jejakerja-core` dan `jejakerja-rules` tidak membaca environment.
 
 Daftar final ada di `.env.example` setiap repo.
+
+## 6. CI dan Pemindaian Keamanan (T-011, T-085)
+| Workflow | Repo | Isi | Kapan |
+|---|---|---|---|
+| `ci.yml` job `build-test` | api, core, web, extension | Install, lint, cek tipe, tes, build (urutan gagal-cepat) | Setiap PR dan push ke `main` |
+| `ci.yml` job `validate` | rules | Validasi schema rule dan kill switch | Setiap PR dan push ke `main` |
+| `ci.yml` job `docs-check` | docs | Tolak em dash di dokumen | Setiap PR dan push ke `main` |
+| `security.yml` | semua | Gitleaks (seluruh riwayat); Semgrep, CodeQL `security-extended`, OSV-Scanner (kecuali docs); govulncheck (api) | Setiap PR, push ke `main`, dan Senin 09.00 WIB |
+| `dependabot.yml` | semua | Pembaruan npm atau Go module dan GitHub Actions, dikelompokkan minor dan patch | Senin 09.00 WIB |
+| `.githooks/pre-commit` | semua | Gitleaks pada perubahan yang di-stage | Setiap commit di laptop |
+
+Aturan pipeline:
+- Semua action dipin ke commit SHA; versi tertulis di komentar. Alat yang diunduh (gitleaks, golangci-lint, Semgrep, govulncheck) dikunci versinya, dan gitleaks juga dicek checksum SHA-256.
+- Permission token default kosong (`permissions: {}`), tiap job hanya mendapat izin yang dibutuhkan. Checkout memakai `persist-credentials: false`.
+- Versi runtime sama dengan laptop: Node dari `.nvmrc`, Go dari baris `toolchain` di `go.mod`.
+- Build di CI memakai nilai env lokal palsu (bukan secret). Nilai staging dan production hanya ada di GitHub Environments (T-04A).
+- Required status checks di ruleset `main`: `build-test` atau `validate` atau `docs-check`, `gitleaks`, serta `semgrep`, `codeql (...)`, `osv-scanner`, dan `govulncheck` sesuai repo.
+

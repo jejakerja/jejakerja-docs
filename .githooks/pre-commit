@@ -1,0 +1,14 @@
+#!/bin/sh
+# Pre-commit: mencegah secret ikut ter-commit (T-085, ADR-013).
+# Aktifkan sekali per clone: git config core.hooksPath .githooks
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "gitleaks belum terpasang. Pasang dengan: go install github.com/zricethezav/gitleaks/v8@v8.30.1"
+  echo "Commit dibatalkan supaya tidak ada secret yang lolos."
+  exit 1
+fi
+gitleaks git --pre-commit --staged --redact --no-banner .
+status=$?
+if [ $status -ne 0 ]; then
+  echo "gitleaks menemukan kemungkinan secret. Hapus dari file sebelum commit."
+fi
+exit $status

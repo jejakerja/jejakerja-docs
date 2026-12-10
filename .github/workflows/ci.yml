@@ -1,0 +1,36 @@
+# Dibuat untuk T-011. Semua action dipin ke commit SHA (ADR-013); versi ada di komentar.
+# Dependabot memperbarui SHA ini lewat PR.
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docs-check:
+    name: docs-check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Tolak karakter em dash di dokumen
+        run: |
+          # Aturan gaya proyek: tidak memakai em dash (U+2014).
+          if grep -rnP "\x{2014}" --include="*.md" --include="*.html" --include="*.json" --include="*.yml" .; then
+            echo "Ditemukan em dash. Ganti dengan koma, titik dua, atau kalimat baru."
+            exit 1
+          fi
+          echo "Tidak ada em dash."
