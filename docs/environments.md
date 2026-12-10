@@ -1,6 +1,6 @@
 # Environments
 
-Versi 0.1 (draf, diisi saat setup) | 9 Desember 2026 | Pemilik: Rommy
+Versi 0.2 (draf, diisi saat setup) | 9 Desember 2026 | Pemilik: Rommy
 
 Dokumen hidup. Nilai yang belum ada ditulis sebagai placeholder `<...>` dan diisi pemilik proyek saat setup (Tahap 4 dan 5 di `docs/rules/environments-release.md`). Rancangan lengkap ada di `docs/architecture/INFRASTRUCTURE_DESIGN.md`.
 
@@ -45,16 +45,29 @@ Dokumen hidup. Nilai yang belum ada ditulis sebagai placeholder `<...>` dan diis
 Semua perbedaan lain harus nol. Jika ditemukan perbedaan yang tidak tercatat di sini, itu dianggap defect.
 
 ## 5. Daftar Variabel (nama saja, tanpa nilai)
-| Variabel | Repo | Fungsi |
-|---|---|---|
-| `APP_ENV` | api, web | `local`, `staging`, atau `production` |
-| `DATABASE_URL` | api | Koneksi PostgreSQL (dari Secret Manager di staging dan production) |
-| `SUPABASE_URL`, `SUPABASE_JWKS_URL` | api, web, extension | Alamat Supabase dan kunci publik JWT |
-| `SUPABASE_ANON_KEY` | web, extension | Kunci publik Supabase untuk login |
-| `GEMINI_API_KEY` | api | Rule learning (secret) |
-| `ALLOWED_ORIGINS` | api | Origin web dan ID extension untuk CORS |
-| `RULES_URL`, `RULES_PUBLIC_KEY` | extension | Lokasi rule dan kunci publik Ed25519 |
-| `SENTRY_DSN` | api, web, extension | Pelaporan error |
-| `SCHEDULER_AUDIENCE` | api | Verifikasi OIDC Cloud Scheduler |
+Semua variabel dibaca lewat satu modul config per repo dan divalidasi saat start atau build. Jika ada yang kosong atau salah, aplikasi berhenti dan menampilkan daftar semua masalah tanpa menampilkan nilainya.
+
+| Variabel | Repo | Wajib | Fungsi |
+|---|---|---|---|
+| `APP_ENV` | api | Ya | `local`, `staging`, atau `production` |
+| `PORT` | api | Tidak (default 8080) | Port HTTP |
+| `DATABASE_URL` | api | Ya | Koneksi PostgreSQL (secret; Secret Manager di staging dan production) |
+| `SUPABASE_URL`, `SUPABASE_JWKS_URL` | api | Ya | Alamat Supabase dan kunci publik JWT |
+| `ALLOWED_ORIGINS` | api | Ya | Origin web dan extension untuk CORS; wajib https di luar lokal |
+| `GEMINI_API_KEY` | api | Di staging dan production | Rule learning (secret) |
+| `SCHEDULER_AUDIENCE` | api | Di staging dan production | Verifikasi OIDC Cloud Scheduler |
+| `SENTRY_DSN` | api | Di staging dan production | Pelaporan error |
+| `LOG_LEVEL` | api | Tidak (default info) | `debug` dilarang di production |
+| `NEXT_PUBLIC_APP_ENV` | web | Ya | Environment |
+| `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_SUPABASE_URL` | web | Ya | Alamat API dan Supabase; wajib https di luar lokal |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | web | Ya | Kunci publik Supabase |
+| `NEXT_PUBLIC_SENTRY_DSN` | web | Di staging dan production | Pelaporan error |
+| `WXT_APP_ENV` | extension | Ya | Environment |
+| `WXT_API_URL`, `WXT_SUPABASE_URL` | extension | Ya | Alamat API dan Supabase; wajib https di luar lokal |
+| `WXT_SUPABASE_ANON_KEY` | extension | Ya | Kunci publik Supabase |
+| `WXT_RULES_URL`, `WXT_RULES_PUBLIC_KEY` | extension | Ya | Lokasi rule dan kunci publik Ed25519 |
+| `WXT_SENTRY_DSN` | extension | Di staging dan production | Pelaporan error |
+
+Variabel `NEXT_PUBLIC_*` dan `WXT_*` ikut masuk ke bundle dan bisa dibaca siapa saja, jadi dilarang berisi secret. `jejakerja-core` dan `jejakerja-rules` tidak membaca environment.
 
 Daftar final ada di `.env.example` setiap repo.
