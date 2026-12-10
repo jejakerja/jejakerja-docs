@@ -1,8 +1,17 @@
 # SPRINT PLAN
 
-Versi 1.2 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09) | Pemilik: Rommy | Fase 07
+Versi 1.3 (disetujui 9 Desember 2026, diperbarui CR-08 dan CR-09; tanggal sprint ditetapkan 10 Desember 2026) | Pemilik: Rommy | Fase 07
 
-Panjang sprint 7 hari. Kapasitas asumsi 70 jam per sprint (lihat EFFORT_ESTIMATION). Tanggal mulai ditentukan saat Fase 08 selesai.
+Panjang sprint 7 hari. Kapasitas asumsi 70 jam per sprint (lihat EFFORT_ESTIMATION).
+
+Tanggal sprint (ditetapkan pemilik proyek 10 Desember 2026, sama dengan field Sprint di GitHub Project):
+
+| Sprint | Mulai | Selesai | Milestone |
+|---|---|---|---|
+| Sprint 1 | 9 Desember 2026 | 15 Desember 2026 | M1 Fondasi |
+| Sprint 2 | 16 Desember 2026 | 22 Desember 2026 | M2 Pencatatan otomatis |
+| Sprint 3 | 23 Desember 2026 | 29 Desember 2026 | M3 MVP hampir lengkap |
+| Sprint 4 | 30 Desember 2026 | 5 Januari 2027 | M4 Siap beta |
 
 ## Sprint 1 (73.8 jam)
 Tujuan: Fondasi berjalan: repo publik, CI dengan pemindaian keamanan, kontrak API, kripto, API inti di staging, login extension, dan keputusan spike Gmail.

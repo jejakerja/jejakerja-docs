@@ -1,0 +1,4511 @@
+{
+ "org": "jejakerja",
+ "projectTitle": "Jejakerja",
+ "repos": [
+  "jejakerja-docs",
+  "jejakerja-core",
+  "jejakerja-api",
+  "jejakerja-web",
+  "jejakerja-extension",
+  "jejakerja-rules"
+ ],
+ "epics": [
+  {
+   "id": "E-01",
+   "title": "Pencatatan Otomatis",
+   "stories": [
+    "US-01",
+    "US-02",
+    "US-03",
+    "US-04"
+   ]
+  },
+  {
+   "id": "E-02",
+   "title": "Status Otomatis",
+   "stories": [
+    "US-05",
+    "US-06",
+    "US-07"
+   ]
+  },
+  {
+   "id": "E-03",
+   "title": "Privasi dan Kontrol Data",
+   "stories": [
+    "US-08",
+    "US-09",
+    "US-10",
+    "US-11"
+   ]
+  },
+  {
+   "id": "E-04",
+   "title": "Wawasan dan Keamanan Pelamar",
+   "stories": [
+    "US-12",
+    "US-13",
+    "US-14",
+    "US-15"
+   ]
+  },
+  {
+   "id": "E-05",
+   "title": "Asisten",
+   "stories": [
+    "US-16",
+    "US-17"
+   ]
+  },
+  {
+   "id": "E-06",
+   "title": "Kualitas Deteksi",
+   "stories": [
+    "US-18",
+    "US-19",
+    "US-20"
+   ]
+  },
+  {
+   "id": "E-07",
+   "title": "Antarmuka",
+   "stories": [
+    "US-21",
+    "US-22",
+    "US-23",
+    "US-24",
+    "US-25",
+    "US-26"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "US-01",
+   "text": "Sebagai pencari kerja, saya ingin lamaran saya tercatat otomatis saat apply di JobStreet, Glints, Dealls, atau LinkedIn, agar saya tidak perlu mencatat manual",
+   "refs": "FR-01, FR-02",
+   "epic": "E-01",
+   "title": "Lamaran tercatat otomatis di JobStreet, Glints, Dealls, LinkedIn",
+   "frs": [
+    "FR-01",
+    "FR-02"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-01.1",
+    "AC-02.1",
+    "AC-02.2",
+    "AC-02.3"
+   ]
+  },
+  {
+   "id": "US-02",
+   "text": "Sebagai pencari kerja, saya ingin menyimpan lamaran dengan satu klik di situs yang tidak dikenali, agar semua lamaran tetap tercatat",
+   "refs": "FR-03",
+   "epic": "E-01",
+   "title": "Simpan lamaran manual dengan satu klik",
+   "frs": [
+    "FR-03"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-03.1"
+   ]
+  },
+  {
+   "id": "US-03",
+   "text": "Sebagai pengguna baru, saya ingin lamaran lama saya dari email ikut tercatat, agar dashboard langsung berisi sejak hari pertama",
+   "refs": "FR-07",
+   "epic": "E-01",
+   "title": "Lamaran lama dari email ikut tercatat (backfill)",
+   "frs": [
+    "FR-07"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-07.1",
+    "AC-07.2"
+   ]
+  },
+  {
+   "id": "US-04",
+   "text": "Sebagai pencari kerja, saya ingin lamaran yang sama tidak tercatat dua kali, agar data saya rapi",
+   "refs": "FR-12",
+   "epic": "E-01",
+   "title": "Lamaran yang sama tidak tercatat dua kali",
+   "frs": [
+    "FR-12"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-12.1"
+   ]
+  },
+  {
+   "id": "US-05",
+   "text": "Sebagai pencari kerja, saya ingin status lamaran berubah otomatis saat ada email assessment, interview, offer, atau penolakan, agar saya selalu tahu posisi terakhir",
+   "refs": "FR-06, FR-08, FR-09, FR-11",
+   "epic": "E-02",
+   "title": "Status lamaran berubah otomatis dari email",
+   "frs": [
+    "FR-06",
+    "FR-08",
+    "FR-09",
+    "FR-11"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-06.1",
+    "AC-06.2",
+    "AC-08.1",
+    "AC-08.2",
+    "AC-09.1",
+    "AC-09.2",
+    "AC-11.1",
+    "AC-11.2",
+    "AC-11.3"
+   ]
+  },
+  {
+   "id": "US-06",
+   "text": "Sebagai pencari kerja, saya ingin ditanya saat sistem ragu email itu untuk lamaran yang mana, agar data tetap akurat",
+   "refs": "FR-10, FR-13",
+   "epic": "E-02",
+   "title": "Ditanya saat sistem ragu email untuk lamaran mana",
+   "frs": [
+    "FR-10",
+    "FR-13"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-10.1",
+    "AC-13.1"
+   ]
+  },
+  {
+   "id": "US-07",
+   "text": "Sebagai pencari kerja, saya ingin lamaran tanpa kabar ditandai ghosted, agar saya tahu mana yang sudah tidak perlu ditunggu",
+   "refs": "FR-11",
+   "epic": "E-02",
+   "title": "Lamaran tanpa kabar ditandai ghosted",
+   "frs": [
+    "FR-11"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-11.1",
+    "AC-11.2",
+    "AC-11.3"
+   ]
+  },
+  {
+   "id": "US-08",
+   "text": "Sebagai pengguna yang peduli privasi, saya ingin data lamaran saya terenkripsi sehingga pengelola layanan pun tidak bisa membacanya",
+   "refs": "FR-15, FR-16",
+   "epic": "E-03",
+   "title": "Data lamaran terenkripsi end-to-end",
+   "frs": [
+    "FR-15",
+    "FR-16"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-15.1",
+    "AC-15.2",
+    "AC-16.1"
+   ]
+  },
+  {
+   "id": "US-09",
+   "text": "Sebagai pengguna, saya ingin bisa mematikan pembacaan Gmail kapan saja",
+   "refs": "FR-32",
+   "epic": "E-03",
+   "title": "Mematikan pembacaan Gmail kapan saja",
+   "frs": [
+    "FR-32"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-32.1"
+   ]
+  },
+  {
+   "id": "US-10",
+   "text": "Sebagai pengguna, saya ingin mengekspor dan menghapus seluruh data saya",
+   "refs": "FR-17, FR-18",
+   "epic": "E-03",
+   "title": "Ekspor dan hapus seluruh data",
+   "frs": [
+    "FR-17",
+    "FR-18"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-17.1",
+    "AC-18.1"
+   ]
+  },
+  {
+   "id": "US-11",
+   "text": "Sebagai pengguna baru, saya ingin onboarding singkat yang menjelaskan data apa saja yang dibaca",
+   "refs": "FR-14, FR-34",
+   "epic": "E-03",
+   "title": "Onboarding singkat dan transparan",
+   "frs": [
+    "FR-14",
+    "FR-34"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-14.1",
+    "AC-34.1"
+   ]
+  },
+  {
+   "id": "US-12",
+   "text": "Sebagai pencari kerja, saya ingin tahu versi CV mana yang paling banyak mendapat respons",
+   "refs": "FR-19, FR-20",
+   "epic": "E-04",
+   "title": "Versi CV dengan respons terbanyak",
+   "frs": [
+    "FR-19",
+    "FR-20"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-19.1",
+    "AC-20.1"
+   ]
+  },
+  {
+   "id": "US-13",
+   "text": "Sebagai pencari kerja, saya ingin melihat di tahap mana saya paling sering gagal",
+   "refs": "FR-20",
+   "epic": "E-04",
+   "title": "Tahap paling sering gagal",
+   "frs": [
+    "FR-20"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-20.1"
+   ]
+  },
+  {
+   "id": "US-14",
+   "text": "Sebagai pencari kerja, saya ingin diperingatkan jika lowongan terindikasi penipuan",
+   "refs": "FR-21, FR-22",
+   "epic": "E-04",
+   "title": "Peringatan lowongan terindikasi penipuan",
+   "frs": [
+    "FR-21",
+    "FR-22"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-21.1",
+    "AC-22.1",
+    "AC-22.2",
+    "AC-22.3"
+   ]
+  },
+  {
+   "id": "US-15",
+   "text": "Sebagai pencari kerja, saya ingin tahu jika lowongan kemungkinan tidak benar-benar merekrut",
+   "refs": "FR-23",
+   "epic": "E-04",
+   "title": "Indikator lowongan yang tidak benar-benar merekrut",
+   "frs": [
+    "FR-23"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-23.1"
+   ]
+  },
+  {
+   "id": "US-16",
+   "text": "Sebagai pencari kerja, saya ingin jadwal interview masuk ke kalender dengan sekali klik",
+   "refs": "FR-24",
+   "epic": "E-05",
+   "title": "Jadwal interview ke kalender sekali klik",
+   "frs": [
+    "FR-24"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-24.1"
+   ]
+  },
+  {
+   "id": "US-17",
+   "text": "Sebagai pencari kerja, saya ingin diingatkan dan dibantu menulis follow-up",
+   "refs": "FR-25, FR-26",
+   "epic": "E-05",
+   "title": "Pengingat dan bantuan menulis follow-up",
+   "frs": [
+    "FR-25",
+    "FR-26"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-25.1",
+    "AC-26.1"
+   ]
+  },
+  {
+   "id": "US-18",
+   "text": "Sebagai pengguna, saya ingin melaporkan salah deteksi agar sistem diperbaiki",
+   "refs": "FR-28",
+   "epic": "E-06",
+   "title": "Melaporkan salah deteksi",
+   "frs": [
+    "FR-28"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-28.1"
+   ]
+  },
+  {
+   "id": "US-19",
+   "text": "Sebagai pemilik produk, saya ingin mematikan deteksi platform yang rusak tanpa rilis ulang",
+   "refs": "FR-04, FR-05",
+   "epic": "E-06",
+   "title": "Mematikan deteksi platform tanpa rilis ulang",
+   "frs": [
+    "FR-04",
+    "FR-05"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-04.1",
+    "AC-05.1"
+   ]
+  },
+  {
+   "id": "US-20",
+   "text": "Sebagai pemilik produk, saya ingin sistem belajar mengenali halaman lowongan baru",
+   "refs": "FR-27, FR-29",
+   "epic": "E-06",
+   "title": "Sistem belajar mengenali halaman lowongan baru",
+   "frs": [
+    "FR-27",
+    "FR-29"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-27.1",
+    "AC-27.2",
+    "AC-29.1"
+   ]
+  },
+  {
+   "id": "US-21",
+   "text": "Sebagai calon pengguna, saya ingin memahami produk dan kebijakan privasinya sebelum install",
+   "refs": "FR-30",
+   "epic": "E-07",
+   "title": "Landing dan kebijakan privasi sebelum install",
+   "frs": [
+    "FR-30"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-30.1"
+   ]
+  },
+  {
+   "id": "US-22",
+   "text": "Sebagai pengguna, saya ingin melihat semua lamaran dalam tabel dan kanban beserta riwayatnya",
+   "refs": "FR-31",
+   "epic": "E-07",
+   "title": "Semua lamaran dalam tabel dan kanban",
+   "frs": [
+    "FR-31"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-31.1"
+   ]
+  },
+  {
+   "id": "US-23",
+   "text": "Sebagai pengguna, saya ingin melihat ringkasan cepat dari popup extension",
+   "refs": "FR-33",
+   "epic": "E-07",
+   "title": "Ringkasan cepat di popup extension",
+   "frs": [
+    "FR-33"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-33.1"
+   ]
+  },
+  {
+   "id": "US-24",
+   "text": "Sebagai pengguna, saya ingin memakai Jejakerja dalam bahasa Indonesia atau Inggris",
+   "refs": "FR-35",
+   "epic": "E-07",
+   "title": "Bahasa Indonesia dan Inggris",
+   "frs": [
+    "FR-35"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6"
+   ]
+  },
+  {
+   "id": "US-25",
+   "text": "Sebagai pengguna, saya ingin memakai mode gelap atau mengikuti pengaturan perangkat",
+   "refs": "FR-36",
+   "epic": "E-07",
+   "title": "Mode gelap atau ikuti perangkat",
+   "frs": [
+    "FR-36"
+   ],
+   "nfrs": [],
+   "acs": [
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3"
+   ]
+  },
+  {
+   "id": "US-26",
+   "text": "Sebagai pengguna, saya ingin membuka dashboard dan landing dengan nyaman dari HP",
+   "refs": "NFR-28",
+   "epic": "E-07",
+   "title": "Dashboard dan landing nyaman di HP",
+   "frs": [],
+   "nfrs": [
+    "NFR-28"
+   ],
+   "acs": [
+    "AC-R.1",
+    "AC-R.2",
+    "AC-R.3",
+    "AC-R.4"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "T-001",
+   "title": "Buat akun dan project: 6 repo GitHub, Supabase staging dan prod, GCP staging dan prod, Vercel, Sentry, key Gemini",
+   "wp": "WP-0",
+   "wpName": "Persiapan",
+   "repoKey": "infra",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "NFR-27",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-27",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-26",
+    "NFR-27"
+   ],
+   "srs": [
+    "SR-23"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "In progress",
+   "acs": []
+  },
+  {
+   "id": "T-002",
+   "title": "Kumpulkan dan anonimkan golden dataset awal: 40 halaman dan email dari 4 platform",
+   "wp": "WP-0",
+   "wpName": "Persiapan",
+   "repoKey": "rules",
+   "repo": "jejakerja-rules",
+   "type": "Enabler",
+   "refRaw": "NFR-01..03",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-01..03",
+   "priority": "Must",
+   "estimate": 5.2,
+   "deps": [],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-01",
+    "NFR-02",
+    "NFR-03"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-010",
+   "title": "Scaffold 6 repo, salin CLAUDE.md dan docs/rules, PR template, branch protection",
+   "wp": "WP-1",
+   "wpName": "Fondasi engineering",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "DoD",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-001"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "In progress",
+   "acs": []
+  },
+  {
+   "id": "T-011",
+   "title": "CI per repo: lint, typecheck, test, build, secret scanning, Dependabot",
+   "wp": "WP-1",
+   "wpName": "Fondasi engineering",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "NFR-24",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-24",
+   "priority": "Must",
+   "estimate": 4.2,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-24"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "In review",
+   "acs": []
+  },
+  {
+   "id": "T-012",
+   "title": "Kontrak OpenAPI v0 dan generate klien TypeScript",
+   "wp": "WP-1",
+   "wpName": "Fondasi engineering",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "API_SPECIFICATION",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-013",
+   "title": "Docker Compose lokal: PostgreSQL dan Supabase CLI",
+   "wp": "WP-1",
+   "wpName": "Fondasi engineering",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "INFRASTRUCTURE_DESIGN",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi INFRASTRUCTURE_DESIGN",
+   "priority": "Must",
+   "estimate": 2.2,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-014",
+   "title": "Token desain terang dan gelap, preset Tailwind, kerangka katalog i18n id dan en di core",
+   "wp": "WP-1",
+   "wpName": "Fondasi engineering",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Enabler",
+   "refRaw": "FR-35, FR-36",
+   "usRaw": "US-24, US-25",
+   "acRaw": "AC-35.x, AC-36.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-35",
+    "FR-36"
+   ],
+   "nfrs": [
+    "NFR-19"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-24",
+    "US-25"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6",
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3"
+   ]
+  },
+  {
+   "id": "T-020",
+   "title": "Spike Gmail web: daftar email, pencarian, baca thread, ritme backfill; putuskan gmail.js atau parser sendiri",
+   "wp": "WP-2",
+   "wpName": "Spike Gmail web",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Spike",
+   "refRaw": "R-01, ADR-005",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 6.3,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-030",
+   "title": "Schema data dan validasi Zod",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-15, FR-16",
+   "usRaw": "US-08",
+   "acRaw": "AC-15.x, AC-16.x",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-014"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-15",
+    "FR-16"
+   ],
+   "nfrs": [],
+   "srs": [
+    "SR-01"
+   ],
+   "brs": [
+    "BR-02"
+   ],
+   "kpis": [],
+   "us": [
+    "US-08"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-15.1",
+    "AC-15.2",
+    "AC-16.1"
+   ]
+  },
+  {
+   "id": "T-031",
+   "title": "Modul kripto: data key, Argon2id, HKDF, pembungkus, AES-GCM, recovery code",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-15, ADR-009",
+   "usRaw": "US-08",
+   "acRaw": "AC-15.x",
+   "priority": "Must",
+   "estimate": 6.3,
+   "deps": [
+    "T-030"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-15"
+   ],
+   "nfrs": [],
+   "srs": [
+    "SR-10"
+   ],
+   "brs": [
+    "BR-65"
+   ],
+   "kpis": [],
+   "us": [
+    "US-08"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-15.1",
+    "AC-15.2"
+   ]
+  },
+  {
+   "id": "T-032",
+   "title": "Normalisasi nama dan resolusi perusahaan",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Enabler",
+   "refRaw": "BR-12, BR-13",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 2.0,
+   "deps": [
+    "T-030"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-12",
+    "BR-13"
+   ],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-033",
+   "title": "Klasifikasi email dwibahasa berbasis rule",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-08",
+   "usRaw": "US-05",
+   "acRaw": "AC-08.x",
+   "priority": "Must",
+   "estimate": 4.3,
+   "deps": [
+    "T-030",
+    "T-002"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-08"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-11"
+   ],
+   "kpis": [],
+   "us": [
+    "US-05"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-08.1",
+    "AC-08.2"
+   ]
+  },
+  {
+   "id": "T-034",
+   "title": "Matching engine: kandidat, skor, keputusan",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-09, BR-14..16",
+   "usRaw": "US-05",
+   "acRaw": "AC-09.x",
+   "priority": "Must",
+   "estimate": 5.2,
+   "deps": [
+    "T-032"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-09"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-14",
+    "BR-15",
+    "BR-16",
+    "BR-17"
+   ],
+   "kpis": [],
+   "us": [
+    "US-05"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-09.1",
+    "AC-09.2"
+   ]
+  },
+  {
+   "id": "T-035",
+   "title": "Mesin status dan deduplikasi",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-11, FR-12, BR-20..26",
+   "usRaw": "US-04, US-05, US-07",
+   "acRaw": "AC-11.x, AC-12.x",
+   "priority": "Must",
+   "estimate": 4.2,
+   "deps": [
+    "T-030"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-11",
+    "FR-12"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-03",
+    "BR-04",
+    "BR-20",
+    "BR-21",
+    "BR-22",
+    "BR-23",
+    "BR-24",
+    "BR-25",
+    "BR-26"
+   ],
+   "kpis": [],
+   "us": [
+    "US-04",
+    "US-05",
+    "US-07"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-11.1",
+    "AC-11.2",
+    "AC-11.3",
+    "AC-12.1"
+   ]
+  },
+  {
+   "id": "T-036",
+   "title": "Skor risiko lowongan",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-21, BR-50, BR-51",
+   "usRaw": "US-14",
+   "acRaw": "AC-21.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-030"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-21"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-50",
+    "BR-51",
+    "BR-55"
+   ],
+   "kpis": [],
+   "us": [
+    "US-14"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-21.1"
+   ]
+  },
+  {
+   "id": "T-037",
+   "title": "Validator rule: schema dan Ed25519",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Story",
+   "refRaw": "FR-05",
+   "usRaw": "US-19",
+   "acRaw": "AC-05.x",
+   "priority": "Must",
+   "estimate": 2.0,
+   "deps": [
+    "T-030"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-05"
+   ],
+   "nfrs": [
+    "NFR-11"
+   ],
+   "srs": [
+    "SR-12"
+   ],
+   "brs": [
+    "BR-41"
+   ],
+   "kpis": [],
+   "us": [
+    "US-19"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-05.1"
+   ]
+  },
+  {
+   "id": "T-038",
+   "title": "Harness golden dataset: precision dan recall di CI",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Enabler",
+   "refRaw": "NFR-01..03",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-01..03",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-002",
+    "T-033"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-01",
+    "NFR-02",
+    "NFR-03"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [
+    "KPI-01",
+    "KPI-02",
+    "KPI-03"
+   ],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-039",
+   "title": "Fungsi sanitasi data pribadi",
+   "wp": "WP-3",
+   "wpName": "jejakerja-core",
+   "repoKey": "core",
+   "repo": "jejakerja-core",
+   "type": "Enabler",
+   "refRaw": "BR-43",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 2.0,
+   "deps": [
+    "T-030"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [
+    "NFR-14"
+   ],
+   "srs": [
+    "SR-14"
+   ],
+   "brs": [
+    "BR-43"
+   ],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-040",
+   "title": "Kerangka API: config, slog, problem+json, healthz",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "ADR-011",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-012"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-25"
+   ],
+   "srs": [
+    "SR-01",
+    "SR-15",
+    "SR-19",
+    "SR-20"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-041",
+   "title": "Migrasi semua tabel, role, dan kebijakan RLS",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "DATABASE_DESIGN, AUTHORIZATION_DESIGN",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 5.2,
+   "deps": [
+    "T-013"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-08"
+   ],
+   "srs": [
+    "SR-08"
+   ],
+   "brs": [
+    "BR-60"
+   ],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-042",
+   "title": "Middleware JWT (JWKS Supabase) dan klaim admin",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Story",
+   "refRaw": "FR-14",
+   "usRaw": "US-11",
+   "acRaw": "AC-14.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-040"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-14"
+   ],
+   "nfrs": [],
+   "srs": [
+    "SR-06"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-11"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-14.1"
+   ]
+  },
+  {
+   "id": "T-043",
+   "title": "Endpoint /me, /keys, hapus akun",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Story",
+   "refRaw": "FR-15, FR-18",
+   "usRaw": "US-08, US-10",
+   "acRaw": "AC-15.x, AC-18.x",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-041",
+    "T-042"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-15",
+    "FR-18"
+   ],
+   "nfrs": [
+    "NFR-15"
+   ],
+   "srs": [
+    "SR-21"
+   ],
+   "brs": [
+    "BR-63"
+   ],
+   "kpis": [],
+   "us": [
+    "US-08",
+    "US-10"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-15.1",
+    "AC-15.2",
+    "AC-18.1"
+   ]
+  },
+  {
+   "id": "T-044",
+   "title": "Sinkronisasi vault: upsert batch, kursor, idempotency, konflik",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Story",
+   "refRaw": "FR-16",
+   "usRaw": "US-08",
+   "acRaw": "AC-16.x",
+   "priority": "Must",
+   "estimate": 5.2,
+   "deps": [
+    "T-041",
+    "T-042"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-16"
+   ],
+   "nfrs": [
+    "NFR-06",
+    "NFR-08"
+   ],
+   "srs": [
+    "SR-07"
+   ],
+   "brs": [
+    "BR-26",
+    "BR-60"
+   ],
+   "kpis": [],
+   "us": [
+    "US-08"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-16.1"
+   ]
+  },
+  {
+   "id": "T-045",
+   "title": "Rate limit per pengguna dan IP",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "NFR-10",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-10",
+   "priority": "Must",
+   "estimate": 2.0,
+   "deps": [
+    "T-040"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-10"
+   ],
+   "srs": [
+    "SR-16"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-046",
+   "title": "Resolusi dan usulan alias perusahaan",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Story",
+   "refRaw": "FR-29",
+   "usRaw": "US-20",
+   "acRaw": "AC-29.x",
+   "priority": "Should",
+   "estimate": 2.0,
+   "deps": [
+    "T-041"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-29"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-20"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-29.1"
+   ]
+  },
+  {
+   "id": "T-047",
+   "title": "Laporan salah deteksi, laporan lowongan palsu, label, sanggahan",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Story",
+   "refRaw": "FR-22, FR-28",
+   "usRaw": "US-14, US-18",
+   "acRaw": "AC-22.x, AC-28.x",
+   "priority": "Must",
+   "estimate": 4.2,
+   "deps": [
+    "T-041",
+    "T-042"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-22",
+    "FR-28"
+   ],
+   "nfrs": [],
+   "srs": [
+    "SR-22"
+   ],
+   "brs": [
+    "BR-52",
+    "BR-53",
+    "BR-54",
+    "BR-56"
+   ],
+   "kpis": [],
+   "us": [
+    "US-14",
+    "US-18"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-22.1",
+    "AC-22.2",
+    "AC-22.3",
+    "AC-28.1"
+   ]
+  },
+  {
+   "id": "T-048",
+   "title": "Rule learning: antrian, worker, klien Gemini, RDAP",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Story",
+   "refRaw": "FR-27, ADR-010",
+   "usRaw": "US-20",
+   "acRaw": "AC-27.x",
+   "priority": "Should",
+   "estimate": 6.3,
+   "deps": [
+    "T-041"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-27"
+   ],
+   "nfrs": [
+    "NFR-14"
+   ],
+   "srs": [
+    "SR-13"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-20"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-27.1",
+    "AC-27.2"
+   ]
+  },
+  {
+   "id": "T-049",
+   "title": "Endpoint admin",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "BP-11",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-047",
+    "T-048"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [],
+   "srs": [
+    "SR-09"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-04A",
+   "title": "Dockerfile, deploy Cloud Run staging, Cloud Scheduler OIDC, Secret Manager",
+   "wp": "WP-4",
+   "wpName": "jejakerja-api",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "INFRASTRUCTURE_DESIGN",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi INFRASTRUCTURE_DESIGN",
+   "priority": "Must",
+   "estimate": 4.5,
+   "deps": [
+    "T-040",
+    "T-001"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-06"
+   ],
+   "srs": [
+    "SR-23"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Ready",
+   "acs": []
+  },
+  {
+   "id": "T-050",
+   "title": "Schema rule dan rule 4 platform dari observasi halaman nyata",
+   "wp": "WP-5",
+   "wpName": "jejakerja-rules",
+   "repoKey": "rules",
+   "repo": "jejakerja-rules",
+   "type": "Story",
+   "refRaw": "FR-01, FR-02",
+   "usRaw": "US-01",
+   "acRaw": "AC-01.x, AC-02.x",
+   "priority": "Must",
+   "estimate": 6.3,
+   "deps": [
+    "T-002",
+    "T-037"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-01",
+    "FR-02"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-41"
+   ],
+   "kpis": [],
+   "us": [
+    "US-01"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-01.1",
+    "AC-02.1",
+    "AC-02.2",
+    "AC-02.3"
+   ]
+  },
+  {
+   "id": "T-051",
+   "title": "CI rules: validasi, evaluasi golden dataset, tanda tangan, unggah ke Storage",
+   "wp": "WP-5",
+   "wpName": "jejakerja-rules",
+   "repoKey": "rules",
+   "repo": "jejakerja-rules",
+   "type": "Enabler",
+   "refRaw": "ADR-008",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-050",
+    "T-038"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-11",
+    "NFR-23"
+   ],
+   "srs": [
+    "SR-12"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-060",
+   "title": "Scaffold WXT, manifest dan permission, i18n, tema",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-35, FR-36",
+   "usRaw": "US-24, US-25",
+   "acRaw": "AC-35.x, AC-36.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-014"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-35",
+    "FR-36"
+   ],
+   "nfrs": [
+    "NFR-16",
+    "NFR-19",
+    "NFR-25"
+   ],
+   "srs": [
+    "SR-19",
+    "SR-24"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-24",
+    "US-25"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6",
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3"
+   ]
+  },
+  {
+   "id": "T-061",
+   "title": "Login lewat launchWebAuthFlow dan penyimpanan token",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-14",
+   "usRaw": "US-11",
+   "acRaw": "AC-14.x",
+   "priority": "Must",
+   "estimate": 3.3,
+   "deps": [
+    "T-060",
+    "T-042"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [
+    "FR-14"
+   ],
+   "nfrs": [],
+   "srs": [
+    "SR-04",
+    "SR-05"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-11"
+   ],
+   "status": "Ready",
+   "acs": [
+    "AC-14.1"
+   ]
+  },
+  {
+   "id": "T-062",
+   "title": "Vault lokal IndexedDB, buka kunci, antrian sinkronisasi",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-15, FR-16",
+   "usRaw": "US-08",
+   "acRaw": "AC-15.x, AC-16.x",
+   "priority": "Must",
+   "estimate": 5.2,
+   "deps": [
+    "T-031",
+    "T-044",
+    "T-061"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-15",
+    "FR-16"
+   ],
+   "nfrs": [
+    "NFR-21",
+    "NFR-22"
+   ],
+   "srs": [
+    "SR-11"
+   ],
+   "brs": [
+    "BR-65"
+   ],
+   "kpis": [],
+   "us": [
+    "US-08"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-15.1",
+    "AC-15.2",
+    "AC-16.1"
+   ]
+  },
+  {
+   "id": "T-063",
+   "title": "Pemuat rule dan kill switch",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-04, FR-05",
+   "usRaw": "US-19",
+   "acRaw": "AC-04.x, AC-05.x",
+   "priority": "Must",
+   "estimate": 2.0,
+   "deps": [
+    "T-051",
+    "T-060"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-04",
+    "FR-05"
+   ],
+   "nfrs": [
+    "NFR-11",
+    "NFR-23"
+   ],
+   "srs": [],
+   "brs": [
+    "BR-42"
+   ],
+   "kpis": [],
+   "us": [
+    "US-19"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-04.1",
+    "AC-05.1"
+   ]
+  },
+  {
+   "id": "T-064",
+   "title": "Detektor 4 platform dan pengamat input file CV",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-01, FR-02, FR-19",
+   "usRaw": "US-01, US-12",
+   "acRaw": "AC-01.x, AC-02.x, AC-19.x",
+   "priority": "Must",
+   "estimate": 8.5,
+   "deps": [
+    "T-063",
+    "T-035"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-01",
+    "FR-02",
+    "FR-19"
+   ],
+   "nfrs": [
+    "NFR-05",
+    "NFR-17"
+   ],
+   "srs": [],
+   "brs": [
+    "BR-01",
+    "BR-62"
+   ],
+   "kpis": [],
+   "us": [
+    "US-01",
+    "US-12"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-01.1",
+    "AC-02.1",
+    "AC-02.2",
+    "AC-02.3",
+    "AC-19.1"
+   ]
+  },
+  {
+   "id": "T-065",
+   "title": "Pembaca Gmail dan pipeline email baru",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-06, FR-08..11",
+   "usRaw": "US-05, US-06, US-07",
+   "acRaw": "AC-06.x, AC-08.x, AC-09.x, AC-10.x, AC-11.x",
+   "priority": "Must",
+   "estimate": 5.3,
+   "deps": [
+    "T-020",
+    "T-033",
+    "T-034"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-06",
+    "FR-08",
+    "FR-09",
+    "FR-10",
+    "FR-11"
+   ],
+   "nfrs": [
+    "NFR-13"
+   ],
+   "srs": [],
+   "brs": [
+    "BR-10",
+    "BR-18",
+    "BR-61"
+   ],
+   "kpis": [],
+   "us": [
+    "US-05",
+    "US-06",
+    "US-07"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-06.1",
+    "AC-06.2",
+    "AC-08.1",
+    "AC-08.2",
+    "AC-09.1",
+    "AC-09.2",
+    "AC-10.1",
+    "AC-11.1",
+    "AC-11.2",
+    "AC-11.3"
+   ]
+  },
+  {
+   "id": "T-066",
+   "title": "Mesin dan UI backfill dengan checkpoint",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-07",
+   "usRaw": "US-03",
+   "acRaw": "AC-07.x",
+   "priority": "Must",
+   "estimate": 4.3,
+   "deps": [
+    "T-065"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [
+    "FR-07"
+   ],
+   "nfrs": [
+    "NFR-04"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [
+    "KPI-04"
+   ],
+   "us": [
+    "US-03"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-07.1",
+    "AC-07.2"
+   ]
+  },
+  {
+   "id": "T-067",
+   "title": "Wrapper Gemini Nano dan fallback ke Review",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-08",
+   "usRaw": "US-05",
+   "acRaw": "AC-08.x",
+   "priority": "Must",
+   "estimate": 2.2,
+   "deps": [
+    "T-065"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-08"
+   ],
+   "nfrs": [
+    "NFR-21"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-05"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-08.1",
+    "AC-08.2"
+   ]
+  },
+  {
+   "id": "T-068",
+   "title": "Popup: semua state, risiko, laporan, simpan manual",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-03, FR-21, FR-22, FR-33",
+   "usRaw": "US-02, US-14, US-23",
+   "acRaw": "AC-03.x, AC-21.x, AC-22.x, AC-33.x",
+   "priority": "Must",
+   "estimate": 6.2,
+   "deps": [
+    "T-062"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [
+    "FR-03",
+    "FR-21",
+    "FR-22",
+    "FR-33"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-02",
+    "US-14",
+    "US-23"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-03.1",
+    "AC-21.1",
+    "AC-22.1",
+    "AC-22.2",
+    "AC-22.3",
+    "AC-33.1"
+   ]
+  },
+  {
+   "id": "T-069",
+   "title": "Onboarding 5 langkah",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-34",
+   "usRaw": "US-11",
+   "acRaw": "AC-34.x",
+   "priority": "Must",
+   "estimate": 5.0,
+   "deps": [
+    "T-062"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [
+    "FR-34"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-11"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-34.1"
+   ]
+  },
+  {
+   "id": "T-06A",
+   "title": "Alarm harian: ghosted, follow-up, reminder, notifikasi",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-11, FR-25, FR-26",
+   "usRaw": "US-05, US-07, US-17",
+   "acRaw": "AC-11.x, AC-25.x, AC-26.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-062"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-11",
+    "FR-25",
+    "FR-26"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-23",
+    "BR-30",
+    "BR-31"
+   ],
+   "kpis": [],
+   "us": [
+    "US-05",
+    "US-07",
+    "US-17"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-11.1",
+    "AC-11.2",
+    "AC-11.3",
+    "AC-25.1",
+    "AC-26.1"
+   ]
+  },
+  {
+   "id": "T-06B",
+   "title": "Kirim halaman tak dikenal untuk rule learning",
+   "wp": "WP-6",
+   "wpName": "jejakerja-extension",
+   "repoKey": "extension",
+   "repo": "jejakerja-extension",
+   "type": "Story",
+   "refRaw": "FR-27",
+   "usRaw": "US-20",
+   "acRaw": "AC-27.x",
+   "priority": "Should",
+   "estimate": 2.0,
+   "deps": [
+    "T-039",
+    "T-048"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-27"
+   ],
+   "nfrs": [
+    "NFR-14"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-20"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-27.1",
+    "AC-27.2"
+   ]
+  },
+  {
+   "id": "T-070",
+   "title": "Scaffold Next.js, next-intl, next-themes, token, shell responsif (sidebar dan bottom nav)",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-35, FR-36, NFR-28",
+   "usRaw": "US-24, US-25, US-26",
+   "acRaw": "AC-35.x, AC-36.x",
+   "priority": "Must",
+   "estimate": 5.2,
+   "deps": [
+    "T-014"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-35",
+    "FR-36"
+   ],
+   "nfrs": [
+    "NFR-19",
+    "NFR-25",
+    "NFR-28",
+    "NFR-30"
+   ],
+   "srs": [
+    "SR-02"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-24",
+    "US-25",
+    "US-26"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6",
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3",
+    "AC-R.1",
+    "AC-R.2",
+    "AC-R.3",
+    "AC-R.4"
+   ]
+  },
+  {
+   "id": "T-071",
+   "title": "Login, layar kunci, dekripsi vault",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-14, FR-15",
+   "usRaw": "US-08, US-11",
+   "acRaw": "AC-14.x, AC-15.x",
+   "priority": "Must",
+   "estimate": 4.0,
+   "deps": [
+    "T-070",
+    "T-031",
+    "T-044"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-14",
+    "FR-15"
+   ],
+   "nfrs": [],
+   "srs": [
+    "SR-04"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-08",
+    "US-11"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-14.1",
+    "AC-15.1",
+    "AC-15.2"
+   ]
+  },
+  {
+   "id": "T-072",
+   "title": "Ringkasan: statistik, kanban, daftar versi HP",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-31",
+   "usRaw": "US-22",
+   "acRaw": "AC-31.x",
+   "priority": "Must",
+   "estimate": 5.0,
+   "deps": [
+    "T-071"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [
+    "FR-31"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-22"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-31.1"
+   ]
+  },
+  {
+   "id": "T-073",
+   "title": "Semua lamaran dan detail: filter, ubah status, kalender, follow-up",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-24, FR-25, FR-31",
+   "usRaw": "US-16, US-17, US-22",
+   "acRaw": "AC-24.x, AC-25.x, AC-31.x",
+   "priority": "Must",
+   "estimate": 6.2,
+   "deps": [
+    "T-072"
+   ],
+   "sprint": "S4",
+   "release": "R1",
+   "frs": [
+    "FR-24",
+    "FR-25",
+    "FR-31"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-24",
+    "BR-25",
+    "BR-32"
+   ],
+   "kpis": [],
+   "us": [
+    "US-16",
+    "US-17",
+    "US-22"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-24.1",
+    "AC-25.1",
+    "AC-31.1"
+   ]
+  },
+  {
+   "id": "T-074",
+   "title": "Perlu dicek",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-10, FR-13",
+   "usRaw": "US-06",
+   "acRaw": "AC-10.x, AC-13.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-071"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [
+    "FR-10",
+    "FR-13"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-17"
+   ],
+   "kpis": [],
+   "us": [
+    "US-06"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-10.1",
+    "AC-13.1"
+   ]
+  },
+  {
+   "id": "T-075",
+   "title": "Wawasan: funnel dan versi CV",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-19, FR-20",
+   "usRaw": "US-12, US-13",
+   "acRaw": "AC-19.x, AC-20.x",
+   "priority": "Should",
+   "estimate": 4.0,
+   "deps": [
+    "T-071"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-19",
+    "FR-20"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-64"
+   ],
+   "kpis": [],
+   "us": [
+    "US-12",
+    "US-13"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-19.1",
+    "AC-20.1"
+   ]
+  },
+  {
+   "id": "T-076",
+   "title": "Jadwal dan Lowongan berisiko",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-21..24",
+   "usRaw": "US-14, US-15, US-16",
+   "acRaw": "AC-21.x, AC-22.x, AC-23.x, AC-24.x",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-071"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [
+    "FR-21",
+    "FR-22",
+    "FR-23",
+    "FR-24"
+   ],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-55"
+   ],
+   "kpis": [],
+   "us": [
+    "US-14",
+    "US-15",
+    "US-16"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-21.1",
+    "AC-22.1",
+    "AC-22.2",
+    "AC-22.3",
+    "AC-23.1",
+    "AC-24.1"
+   ]
+  },
+  {
+   "id": "T-077",
+   "title": "Pengaturan: tampilan, Gmail, platform, keamanan, ekspor, hapus akun",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-17, FR-18, FR-32, FR-35, FR-36",
+   "usRaw": "US-09, US-10, US-24, US-25",
+   "acRaw": "AC-17.x, AC-18.x, AC-32.x, AC-35.x, AC-36.x",
+   "priority": "Must",
+   "estimate": 5.0,
+   "deps": [
+    "T-071",
+    "T-043"
+   ],
+   "sprint": "S4",
+   "release": "R1",
+   "frs": [
+    "FR-17",
+    "FR-18",
+    "FR-32",
+    "FR-35",
+    "FR-36"
+   ],
+   "nfrs": [
+    "NFR-15"
+   ],
+   "srs": [
+    "SR-21"
+   ],
+   "brs": [
+    "BR-18"
+   ],
+   "kpis": [],
+   "us": [
+    "US-09",
+    "US-10",
+    "US-24",
+    "US-25"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-17.1",
+    "AC-18.1",
+    "AC-32.1",
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6",
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3"
+   ]
+  },
+  {
+   "id": "T-078",
+   "title": "Landing id dan en, privasi, ketentuan, sanggahan",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Story",
+   "refRaw": "FR-30",
+   "usRaw": "US-21",
+   "acRaw": "AC-30.x",
+   "priority": "Must",
+   "estimate": 6.2,
+   "deps": [
+    "T-070"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [
+    "FR-30"
+   ],
+   "nfrs": [
+    "NFR-15"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-21"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-30.1"
+   ]
+  },
+  {
+   "id": "T-079",
+   "title": "Panel admin",
+   "wp": "WP-7",
+   "wpName": "jejakerja-web",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Enabler",
+   "refRaw": "BP-11",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 4.0,
+   "deps": [
+    "T-049"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [
+    "BR-54"
+   ],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-080",
+   "title": "E2E Playwright: alur kritis, matriks bahasa, tema, lebar layar",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "QA",
+   "refRaw": "NFR-28, FR-35, FR-36",
+   "usRaw": "US-24, US-25, US-26",
+   "acRaw": "AC-35.x, AC-36.x",
+   "priority": "Must",
+   "estimate": 6.3,
+   "deps": [
+    "T-068",
+    "T-077"
+   ],
+   "sprint": "S4",
+   "release": "R1",
+   "frs": [
+    "FR-35",
+    "FR-36"
+   ],
+   "nfrs": [
+    "NFR-05",
+    "NFR-17",
+    "NFR-18",
+    "NFR-28"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-24",
+    "US-25",
+    "US-26"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6",
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3",
+    "AC-R.1",
+    "AC-R.2",
+    "AC-R.3",
+    "AC-R.4"
+   ]
+  },
+  {
+   "id": "T-081",
+   "title": "Uji keamanan: IDOR, rate limit, ZAP baseline, prompt injection",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "QA",
+   "refRaw": "NFR-07, NFR-09",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-07, NFR-09",
+   "priority": "Must",
+   "estimate": 4.2,
+   "deps": [
+    "T-044",
+    "T-047"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [
+    "NFR-07",
+    "NFR-09"
+   ],
+   "srs": [
+    "SR-07"
+   ],
+   "brs": [],
+   "kpis": [
+    "KPI-05"
+   ],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-082",
+   "title": "Audit aksesibilitas kedua tema",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "QA",
+   "refRaw": "NFR-20, NFR-29",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-20, NFR-29",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-077"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [
+    "NFR-20",
+    "NFR-29"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-083",
+   "title": "Buffer perbaikan bug",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "QA",
+   "refRaw": "DoD",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 8.7,
+   "deps": [],
+   "sprint": "S4",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-084",
+   "title": "UAT bersama minimal 3 tester",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "QA",
+   "refRaw": "KPI-06",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 4.2,
+   "deps": [
+    "T-080"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [
+    "KPI-06"
+   ],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-085",
+   "title": "Pemindaian di CI: CodeQL, Semgrep, Gitleaks (pre-commit dan CI), OSV-Scanner, govulncheck",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "NFR-07, NFR-12, ADR-013",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-07, NFR-12, ADR-013",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-011"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-07",
+    "NFR-12"
+   ],
+   "srs": [
+    "SR-02",
+    "SR-17",
+    "SR-18"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "In review",
+   "acs": []
+  },
+  {
+   "id": "T-086",
+   "title": "Supply chain: Trivy scan image, SBOM CycloneDX, tanda tangan cosign, OpenSSF Scorecard, pin Actions ke SHA",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "NFR-07, ADR-013",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-07, ADR-013",
+   "priority": "Must",
+   "estimate": 4.3,
+   "deps": [
+    "T-04A"
+   ],
+   "sprint": "S4",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-07"
+   ],
+   "srs": [
+    "SR-18"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-087",
+   "title": "Uji RLS dengan pgTAP dan uji IDOR otomatis",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "NFR-09, SR-08",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-09, SR-08",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-041",
+    "T-044"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [
+    "NFR-09"
+   ],
+   "srs": [
+    "SR-08"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-088",
+   "title": "Header keamanan web dan API (CSP, HSTS, X-Content-Type-Options, Referrer-Policy)",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "web",
+   "repo": "jejakerja-web",
+   "type": "Enabler",
+   "refRaw": "SR-03",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 2.0,
+   "deps": [
+    "T-070",
+    "T-040"
+   ],
+   "sprint": "S3",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [
+    "SR-03"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-089",
+   "title": "Korpus uji prompt injection untuk rule learning",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "api",
+   "repo": "jejakerja-api",
+   "type": "Enabler",
+   "refRaw": "SR-13, BR-40",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.0,
+   "deps": [
+    "T-048"
+   ],
+   "sprint": "S3",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [],
+   "srs": [
+    "SR-13"
+   ],
+   "brs": [
+    "BR-40"
+   ],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-08A",
+   "title": "ZAP baseline otomatis di CI terhadap staging",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "NFR-07",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi NFR-07",
+   "priority": "Must",
+   "estimate": 2.2,
+   "deps": [
+    "T-04A"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [
+    "NFR-07"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-08B",
+   "title": "Laporan pentest dengan CVSS, uji ulang, dan tulisan teknis portofolio",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "KPI-05",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 6.2,
+   "deps": [
+    "T-081"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [
+    "KPI-05"
+   ],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-08C",
+   "title": "SECURITY.md, security.txt, kebijakan pelaporan celah, badge di README",
+   "wp": "WP-9",
+   "wpName": "DevSecOps dan portofolio security",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "ADR-013",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 1.2,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-090",
+   "title": "Desain lengkap di Google Stitch memakai DESIGN.md dan paket prompt (prioritas 1 dan 2), cek terhadap design system, ekspor ke brand kit 1.2",
+   "wp": "WP-10",
+   "wpName": "Desain UI",
+   "repoKey": "brand-kit",
+   "repo": "jejakerja-docs",
+   "type": "Story",
+   "refRaw": "FR-30..36, NFR-28",
+   "usRaw": "US-09, US-11, US-21, US-22, US-23, US-24, US-25, US-26",
+   "acRaw": "AC-30.x, AC-31.x, AC-32.x, AC-33.x, AC-34.x, AC-35.x, AC-36.x",
+   "priority": "Must",
+   "estimate": 9.3,
+   "deps": [],
+   "sprint": "S2",
+   "release": "R1",
+   "frs": [
+    "FR-30",
+    "FR-31",
+    "FR-32",
+    "FR-33",
+    "FR-34",
+    "FR-35",
+    "FR-36"
+   ],
+   "nfrs": [
+    "NFR-28"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [
+    "US-09",
+    "US-11",
+    "US-21",
+    "US-22",
+    "US-23",
+    "US-24",
+    "US-25",
+    "US-26"
+   ],
+   "status": "Backlog",
+   "acs": [
+    "AC-30.1",
+    "AC-31.1",
+    "AC-32.1",
+    "AC-33.1",
+    "AC-34.1",
+    "AC-35.1",
+    "AC-35.2",
+    "AC-35.3",
+    "AC-35.4",
+    "AC-35.5",
+    "AC-35.6",
+    "AC-36.1",
+    "AC-36.2",
+    "AC-36.3",
+    "AC-R.1",
+    "AC-R.2",
+    "AC-R.3",
+    "AC-R.4"
+   ]
+  },
+  {
+   "id": "T-093",
+   "title": "Modul config terpusat dengan validasi, .env.example berkomentar, dan penegakan linter di api, web, extension; inventaris hardcode",
+   "wp": "WP-1",
+   "wpName": "Fondasi engineering",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "Enabler",
+   "refRaw": "ADR-014, SR-17",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 3.2,
+   "deps": [
+    "T-010"
+   ],
+   "sprint": "S1",
+   "release": "R1",
+   "frs": [],
+   "nfrs": [],
+   "srs": [
+    "SR-17"
+   ],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Done",
+   "acs": []
+  },
+  {
+   "id": "T-091",
+   "title": "Setup production (Supabase, Cloud Run, Vercel, bucket rule, GitHub Environment dengan approval) dan deploy beta pertama",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "QA",
+   "refRaw": "ADR-014, NFR-27",
+   "usRaw": "-",
+   "acRaw": "Ukuran verifikasi ADR-014, NFR-27",
+   "priority": "Must",
+   "estimate": 4.3,
+   "deps": [
+    "T-04A",
+    "T-080"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [
+    "NFR-26",
+    "NFR-27"
+   ],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  },
+  {
+   "id": "T-092",
+   "title": "Uji rollback semua komponen di staging dan uji restore backup database",
+   "wp": "WP-8",
+   "wpName": "Kualitas dan keamanan",
+   "repoKey": "semua",
+   "repo": "jejakerja-docs",
+   "type": "QA",
+   "refRaw": "ADR-014, docs/deployment.md",
+   "usRaw": "-",
+   "acRaw": "DoD dan dokumen acuan",
+   "priority": "Must",
+   "estimate": 4.0,
+   "deps": [
+    "T-04A"
+   ],
+   "sprint": "S4",
+   "release": "R2",
+   "frs": [],
+   "nfrs": [],
+   "srs": [],
+   "brs": [],
+   "kpis": [],
+   "us": [],
+   "status": "Backlog",
+   "acs": []
+  }
+ ],
+ "requirements": {
+  "FR": {
+   "FR-01": {
+    "text": "Sistem harus mengenali halaman detail lowongan di JobStreet, Glints, Dealls, dan LinkedIn, lalu menyimpan sementara judul, perusahaan, lokasi, dan URL",
+    "tasks": [
+     "T-050",
+     "T-064"
+    ]
+   },
+   "FR-02": {
+    "text": "Sistem harus mendeteksi apply yang berhasil di keempat platform dan membuat lamaran berstatus `applied`",
+    "tasks": [
+     "T-050",
+     "T-064"
+    ]
+   },
+   "FR-03": {
+    "text": "Pengguna harus bisa menyimpan lamaran secara manual dari halaman mana pun lewat popup",
+    "tasks": [
+     "T-068"
+    ]
+   },
+   "FR-04": {
+    "text": "Sistem harus bisa menonaktifkan deteksi per platform dari konfigurasi remote (kill switch)",
+    "tasks": [
+     "T-063"
+    ]
+   },
+   "FR-05": {
+    "text": "Sistem harus memuat rule deteksi dari konfigurasi remote yang bertanda tangan, memvalidasinya dengan schema, dan memperbaruinya minimal sekali sehari",
+    "tasks": [
+     "T-037",
+     "T-063"
+    ]
+   },
+   "FR-06": {
+    "text": "Saat Gmail web dibuka, sistem harus membaca email baru dari pengirim terkait lowongan",
+    "tasks": [
+     "T-065"
+    ]
+   },
+   "FR-07": {
+    "text": "Sistem harus melakukan backfill email lowongan 6 bulan terakhir dengan progress, jeda acak, dan bisa dilanjutkan",
+    "tasks": [
+     "T-066"
+    ]
+   },
+   "FR-08": {
+    "text": "Sistem harus mengklasifikasikan email menjadi `confirmation`, `assessment`, `interview`, `offer`, `rejection`, atau `other` dengan rule, lalu Gemini Nano sebagai fallback",
+    "tasks": [
+     "T-033",
+     "T-065",
+     "T-067"
+    ]
+   },
+   "FR-09": {
+    "text": "Sistem harus mencocokkan email ke lamaran memakai algoritma skor di `BUSINESS_RULES.md` (Fase 03)",
+    "tasks": [
+     "T-034",
+     "T-065"
+    ]
+   },
+   "FR-10": {
+    "text": "Sistem harus memasukkan hasil pencocokan yang ambigu ke antrian Review",
+    "tasks": [
+     "T-065",
+     "T-074"
+    ]
+   },
+   "FR-11": {
+    "text": "Sistem harus memperbarui status lamaran sesuai mesin status dan menandai `ghosted` setelah 30 hari tanpa kabar",
+    "tasks": [
+     "T-035",
+     "T-065",
+     "T-06A"
+    ]
+   },
+   "FR-12": {
+    "text": "Sistem harus menggabungkan lamaran duplikat dari extension dan email",
+    "tasks": [
+     "T-035"
+    ]
+   },
+   "FR-13": {
+    "text": "Sistem harus mengingat pilihan pengguna di antrian Review (thread dan alias perusahaan)",
+    "tasks": [
+     "T-074"
+    ]
+   },
+   "FR-14": {
+    "text": "Pengguna harus bisa login dengan akun Google",
+    "tasks": [
+     "T-042",
+     "T-061",
+     "T-071"
+    ]
+   },
+   "FR-15": {
+    "text": "Data lamaran harus dienkripsi end-to-end di sisi klien; kunci dilindungi passkey atau passphrase plus recovery code",
+    "tasks": [
+     "T-030",
+     "T-031",
+     "T-043",
+     "T-062",
+     "T-071"
+    ]
+   },
+   "FR-16": {
+    "text": "Data terenkripsi harus tersinkron antara extension dan dashboard",
+    "tasks": [
+     "T-030",
+     "T-044",
+     "T-062"
+    ]
+   },
+   "FR-17": {
+    "text": "Pengguna harus bisa mengekspor datanya dalam CSV dan JSON",
+    "tasks": [
+     "T-077"
+    ]
+   },
+   "FR-18": {
+    "text": "Pengguna harus bisa menghapus akun beserta seluruh datanya",
+    "tasks": [
+     "T-043",
+     "T-077"
+    ]
+   },
+   "FR-19": {
+    "text": "Sistem harus mencatat versi CV per lamaran memakai hash SHA-256 yang dihitung lokal",
+    "tasks": [
+     "T-064",
+     "T-075"
+    ]
+   },
+   "FR-20": {
+    "text": "Dashboard harus menampilkan funnel pribadi per platform dan per versi CV",
+    "tasks": [
+     "T-075"
+    ]
+   },
+   "FR-21": {
+    "text": "Sistem harus memberi skor risiko lowongan palsu berbasis rule dengan tiga level",
+    "tasks": [
+     "T-036",
+     "T-068",
+     "T-076"
+    ]
+   },
+   "FR-22": {
+    "text": "Pengguna harus bisa melaporkan lowongan palsu dengan bukti; peringatan muncul setelah ambang laporan dari akun berbeda atau review manual",
+    "tasks": [
+     "T-047",
+     "T-068",
+     "T-076"
+    ]
+   },
+   "FR-23": {
+    "text": "Sistem harus menandai kemungkinan ghost job dari sinyal publik dan riwayat pribadi",
+    "tasks": [
+     "T-076"
+    ]
+   },
+   "FR-24": {
+    "text": "Dari email interview, sistem harus menyediakan link \"Add to Google Calendar\" dan file `.ics`",
+    "tasks": [
+     "T-073",
+     "T-076"
+    ]
+   },
+   "FR-25": {
+    "text": "Sistem harus menyarankan follow-up setelah 14 hari tanpa kabar, dengan membuka Gmail compose berisi draf",
+    "tasks": [
+     "T-06A",
+     "T-073"
+    ]
+   },
+   "FR-26": {
+    "text": "Sistem harus mengirim reminder dan ringkasan mingguan lewat notifikasi browser",
+    "tasks": [
+     "T-06A"
+    ]
+   },
+   "FR-27": {
+    "text": "Untuk halaman lowongan yang belum dikenali, sistem harus menghasilkan kandidat rule dengan Gemini Flash; rule aktif setelah validasi",
+    "tasks": [
+     "T-048",
+     "T-06B"
+    ]
+   },
+   "FR-28": {
+    "text": "Pengguna harus bisa melaporkan salah deteksi",
+    "tasks": [
+     "T-047"
+    ]
+   },
+   "FR-29": {
+    "text": "Sistem harus memelihara tabel alias perusahaan bersama",
+    "tasks": [
+     "T-046"
+    ]
+   },
+   "FR-30": {
+    "text": "Landing page dengan penjelasan produk, bagian privasi, privacy policy, dan terms of service",
+    "tasks": [
+     "T-078",
+     "T-090"
+    ]
+   },
+   "FR-31": {
+    "text": "Dashboard dengan tampilan tabel, kanban, dan detail lamaran beserta timeline status",
+    "tasks": [
+     "T-072",
+     "T-073",
+     "T-090"
+    ]
+   },
+   "FR-32": {
+    "text": "Halaman pengaturan: aktif atau nonaktif pembacaan Gmail, platform yang dipantau",
+    "tasks": [
+     "T-077",
+     "T-090"
+    ]
+   },
+   "FR-33": {
+    "text": "Popup extension menampilkan status halaman saat ini, 5 lamaran terakhir, dan tautan ke dashboard",
+    "tasks": [
+     "T-068",
+     "T-090"
+    ]
+   },
+   "FR-34": {
+    "text": "Onboarding setelah install: login, pengaturan kunci enkripsi, izin Gmail",
+    "tasks": [
+     "T-069",
+     "T-090"
+    ]
+   },
+   "FR-35": {
+    "text": "Pengguna harus bisa memilih bahasa antarmuka Indonesia atau Inggris untuk extension, dashboard, dan landing; default mengikuti bahasa browser dengan fallback Indonesia",
+    "tasks": [
+     "T-014",
+     "T-060",
+     "T-070",
+     "T-077",
+     "T-080",
+     "T-090"
+    ]
+   },
+   "FR-36": {
+    "text": "Pengguna harus bisa memilih tema Sistem, Terang, atau Gelap untuk extension dan dashboard; default Sistem",
+    "tasks": [
+     "T-014",
+     "T-060",
+     "T-070",
+     "T-077",
+     "T-080",
+     "T-090"
+    ]
+   }
+  },
+  "NFR": {
+   "NFR-01": {
+    "text": "Akurasi: Precision deteksi lamaran minimal 95%",
+    "tasks": [
+     "T-002",
+     "T-038"
+    ],
+    "verify": "Golden dataset di CI (KPI-01)"
+   },
+   "NFR-02": {
+    "text": "Akurasi: Recall deteksi lamaran minimal 90% untuk platform yang didukung",
+    "tasks": [
+     "T-002",
+     "T-038"
+    ],
+    "verify": "Golden dataset di CI (KPI-02)"
+   },
+   "NFR-03": {
+    "text": "Akurasi: Akurasi klasifikasi email minimal 90%",
+    "tasks": [
+     "T-002",
+     "T-038"
+    ],
+    "verify": "Golden dataset di CI (KPI-03)"
+   },
+   "NFR-04": {
+    "text": "Performa: Backfill 100 email selesai kurang dari 10 menit",
+    "tasks": [
+     "T-066"
+    ],
+    "verify": "Uji di staging (KPI-04)"
+   },
+   "NFR-05": {
+    "text": "Performa: Content script tidak menambah waktu muat halaman platform lebih dari 100 ms",
+    "tasks": [
+     "T-064",
+     "T-080"
+    ],
+    "verify": "Pengukuran Playwright"
+   },
+   "NFR-06": {
+    "text": "Performa: Respons API p95 di bawah 500 ms, tidak termasuk cold start",
+    "tasks": [
+     "T-044",
+     "T-04A"
+    ],
+    "verify": "Monitoring"
+   },
+   "NFR-07": {
+    "text": "Keamanan: Nol vulnerability kritis dan tinggi terbuka saat rilis",
+    "tasks": [
+     "T-081",
+     "T-085",
+     "T-086",
+     "T-08A"
+    ],
+    "verify": "Scan dan pentest (KPI-05)"
+   },
+   "NFR-08": {
+    "text": "Keamanan: Data lamaran di server hanya disimpan sebagai ciphertext",
+    "tasks": [
+     "T-041",
+     "T-044"
+    ],
+    "verify": "Review skema dan uji"
+   },
+   "NFR-09": {
+    "text": "Keamanan: Setiap operasi data menerapkan autentikasi dan otorisasi pemilik data (RLS dan cek di API)",
+    "tasks": [
+     "T-081",
+     "T-087"
+    ],
+    "verify": "Uji IDOR"
+   },
+   "NFR-10": {
+    "text": "Keamanan: Rate limit per pengguna dan per IP untuk semua endpoint",
+    "tasks": [
+     "T-045"
+    ],
+    "verify": "Uji beban"
+   },
+   "NFR-11": {
+    "text": "Keamanan: Rule dari server hanya berupa data, ditandatangani, dan divalidasi schema; tidak ada remote code",
+    "tasks": [
+     "T-037",
+     "T-051",
+     "T-063"
+    ],
+    "verify": "Review dan uji"
+   },
+   "NFR-12": {
+    "text": "Keamanan: Secret tidak pernah berada di repository, extension, prompt, atau log",
+    "tasks": [
+     "T-085"
+    ],
+    "verify": "Secret scanning di CI"
+   },
+   "NFR-13": {
+    "text": "Privasi: Isi email tidak dikirim ke server; hanya hasil ekstraksi terenkripsi",
+    "tasks": [
+     "T-065"
+    ],
+    "verify": "Review lalu lintas jaringan"
+   },
+   "NFR-14": {
+    "text": "Privasi: Teks yang dikirim ke AI server hanya berasal dari halaman lowongan publik dan sudah dibersihkan dari data pribadi",
+    "tasks": [
+     "T-039",
+     "T-048",
+     "T-06B"
+    ],
+    "verify": "Review dan uji"
+   },
+   "NFR-15": {
+    "text": "Kepatuhan: Memenuhi hak akses, ekspor, dan hapus data sesuai UU 27/2022",
+    "tasks": [
+     "T-043",
+     "T-077",
+     "T-078"
+    ],
+    "verify": "Checklist kepatuhan"
+   },
+   "NFR-16": {
+    "text": "Kepatuhan: Permission extension minimum, sesuai kebijakan Chrome Web Store",
+    "tasks": [
+     "T-060"
+    ],
+    "verify": "Review manifest"
+   },
+   "NFR-17": {
+    "text": "Pasif: Extension tidak membuat request tambahan, klik otomatis, atau injeksi UI di halaman platform job",
+    "tasks": [
+     "T-064",
+     "T-080"
+    ],
+    "verify": "Uji perbandingan lalu lintas jaringan otomatis"
+   },
+   "NFR-18": {
+    "text": "Kompatibilitas: Mendukung Chrome desktop dua versi stabil terbaru",
+    "tasks": [
+     "T-080"
+    ],
+    "verify": "Uji manual dan CI"
+   },
+   "NFR-19": {
+    "text": "Usability: Seluruh teks antarmuka tersedia dalam bahasa Indonesia dan Inggris, tanpa teks yang tertanam di kode",
+    "tasks": [
+     "T-014",
+     "T-060",
+     "T-070"
+    ],
+    "verify": "Cek katalog pesan dan uji kedua bahasa"
+   },
+   "NFR-20": {
+    "text": "Aksesibilitas: Dashboard menargetkan WCAG 2.1 level AA",
+    "tasks": [
+     "T-082"
+    ],
+    "verify": "Audit Lighthouse dan axe"
+   },
+   "NFR-21": {
+    "text": "Reliability: Kegagalan AI atau server tidak menghentikan deteksi berbasis rule dan simpan manual",
+    "tasks": [
+     "T-062",
+     "T-067"
+    ],
+    "verify": "Uji failure mode"
+   },
+   "NFR-22": {
+    "text": "Reliability: Data yang belum tersinkron disimpan di antrian lokal dan dikirim ulang",
+    "tasks": [
+     "T-062"
+    ],
+    "verify": "Uji offline"
+   },
+   "NFR-23": {
+    "text": "Maintainability: Rule per platform bisa diperbarui tanpa merilis ulang extension",
+    "tasks": [
+     "T-051",
+     "T-063"
+    ],
+    "verify": "Uji update config"
+   },
+   "NFR-24": {
+    "text": "Maintainability: Setiap repo memiliki lint, test, dan CI yang wajib lulus sebelum merge",
+    "tasks": [
+     "T-011"
+    ],
+    "verify": "Branch protection"
+   },
+   "NFR-25": {
+    "text": "Observability: Error dicatat di Sentry per environment tanpa token atau isi email",
+    "tasks": [
+     "T-040",
+     "T-060",
+     "T-070"
+    ],
+    "verify": "Review konfigurasi"
+   },
+   "NFR-26": {
+    "text": "Biaya: Biaya operasional bulanan Rp0 selama tahap awal",
+    "tasks": [
+     "T-001",
+     "T-091"
+    ],
+    "verify": "Tagihan dan budget alert"
+   },
+   "NFR-27": {
+    "text": "Lingkungan: Local, staging, dan production terpisah; data production tidak pernah disalin ke environment lain",
+    "tasks": [
+     "T-001",
+     "T-091"
+    ],
+    "verify": "Review konfigurasi"
+   },
+   "NFR-28": {
+    "text": "Responsif: Landing dan dashboard bisa dipakai penuh pada lebar 360 sampai 1920 px tanpa scroll horizontal pada halaman (kecuali kanban yang bisa digeser); onboarding extension responsif; popup mengikuti batas ukuran popup Chrome",
+    "tasks": [
+     "T-070",
+     "T-080",
+     "T-090"
+    ],
+    "verify": "Uji Playwright di 360, 768, 1024, 1440 px"
+   },
+   "NFR-29": {
+    "text": "Aksesibilitas: Mode terang dan gelap sama-sama memenuhi kontras WCAG 2.1 AA",
+    "tasks": [
+     "T-082"
+    ],
+    "verify": "Audit kontras kedua tema"
+   },
+   "NFR-30": {
+    "text": "Usability: Tidak ada kedipan tema yang salah saat halaman dimuat",
+    "tasks": [
+     "T-070"
+    ],
+    "verify": "Uji muat ulang di kedua tema"
+   }
+  },
+  "SR": {
+   "SR-01": {
+    "text": "Semua input di batas sistem divalidasi dengan schema dan batas ukuran",
+    "tasks": [
+     "T-030",
+     "T-040"
+    ]
+   },
+   "SR-02": {
+    "text": "Output ke HTML selalu di-escape; tidak ada `innerHTML` dari data eksternal",
+    "tasks": [
+     "T-070",
+     "T-085"
+    ]
+   },
+   "SR-03": {
+    "text": "Header keamanan diterapkan di web dan API",
+    "tasks": [
+     "T-088"
+    ]
+   },
+   "SR-04": {
+    "text": "Login hanya lewat OAuth Google via Supabase dengan PKCE dan redirect URI terdaftar",
+    "tasks": [
+     "T-061",
+     "T-071"
+    ]
+   },
+   "SR-05": {
+    "text": "Token berumur pendek, disimpan di storage extension, dihapus saat logout",
+    "tasks": [
+     "T-061"
+    ]
+   },
+   "SR-06": {
+    "text": "JWT diverifikasi signature, `exp`, `aud`, `iss` di setiap request",
+    "tasks": [
+     "T-042"
+    ]
+   },
+   "SR-07": {
+    "text": "Setiap aksi dicek kepemilikan berdasarkan `user_id` dari token",
+    "tasks": [
+     "T-044",
+     "T-081"
+    ]
+   },
+   "SR-08": {
+    "text": "Semua tabel mengaktifkan RLS dengan kebijakan teruji",
+    "tasks": [
+     "T-041",
+     "T-087"
+    ]
+   },
+   "SR-09": {
+    "text": "Peran admin hanya dari klaim yang tidak bisa diubah pengguna; aksi admin dicatat",
+    "tasks": [
+     "T-049"
+    ]
+   },
+   "SR-10": {
+    "text": "Data lamaran dienkripsi AES-256-GCM di klien; nonce unik; data key dibungkus Argon2id dan recovery key",
+    "tasks": [
+     "T-031"
+    ]
+   },
+   "SR-11": {
+    "text": "Kunci data, passphrase, dan recovery code tidak pernah dikirim ke server dalam bentuk terbaca",
+    "tasks": [
+     "T-062"
+    ]
+   },
+   "SR-12": {
+    "text": "Rule ditandatangani Ed25519, divalidasi schema, versi monoton, regex aman",
+    "tasks": [
+     "T-037",
+     "T-051"
+    ]
+   },
+   "SR-13": {
+    "text": "Isi halaman dan email diperlakukan sebagai data; output AI divalidasi dan tidak langsung aktif",
+    "tasks": [
+     "T-048",
+     "T-089"
+    ]
+   },
+   "SR-14": {
+    "text": "Data pribadi dibersihkan sebelum dikirim ke server untuk rule learning",
+    "tasks": [
+     "T-039"
+    ]
+   },
+   "SR-15": {
+    "text": "Komunikasi hanya HTTPS; CORS hanya untuk origin web dan ID extension",
+    "tasks": [
+     "T-040"
+    ]
+   },
+   "SR-16": {
+    "text": "Rate limit dan batas ukuran di semua endpoint",
+    "tasks": [
+     "T-045"
+    ]
+   },
+   "SR-17": {
+    "text": "Secret hanya di Secret Manager dan GitHub Secrets; tidak ada secret di repo atau extension",
+    "tasks": [
+     "T-085",
+     "T-093"
+    ]
+   },
+   "SR-18": {
+    "text": "Dependency dan image dipindai; build menghasilkan SBOM dan image bertanda tangan",
+    "tasks": [
+     "T-085",
+     "T-086"
+    ]
+   },
+   "SR-19": {
+    "text": "Log dan Sentry tidak memuat token, kunci, isi email, atau data lamaran",
+    "tasks": [
+     "T-040",
+     "T-060"
+    ]
+   },
+   "SR-20": {
+    "text": "Error ke klien tidak membocorkan detail internal",
+    "tasks": [
+     "T-040"
+    ]
+   },
+   "SR-21": {
+    "text": "Pengguna bisa mengekspor dan menghapus seluruh datanya",
+    "tasks": [
+     "T-043",
+     "T-077"
+    ]
+   },
+   "SR-22": {
+    "text": "Laporan lowongan palsu memerlukan bukti, akun minimal 7 hari, ambang 3 akun, dan sanggahan",
+    "tasks": [
+     "T-047"
+    ]
+   },
+   "SR-23": {
+    "text": "Akun cloud dan GitHub pemilik proyek memakai 2FA; CI tanpa kunci service account",
+    "tasks": [
+     "T-001",
+     "T-04A"
+    ]
+   },
+   "SR-24": {
+    "text": "Extension memakai permission minimum dan tanpa remote code",
+    "tasks": [
+     "T-060"
+    ]
+   }
+  },
+  "BR": {
+   "BR-01": {
+    "text": "Lamaran otomatis hanya dibuat jika penanda sukses apply terdeteksi, bukan saat tombol apply diklik",
+    "tasks": [
+     "T-064"
+    ]
+   },
+   "BR-02": {
+    "text": "Setiap lamaran wajib memiliki perusahaan, posisi, tanggal, dan sumber (`platform`, `email`, atau `manual`)",
+    "tasks": [
+     "T-030"
+    ]
+   },
+   "BR-03": {
+    "text": "Lamaran dianggap duplikat jika `company_id` sama, posisi ternormalisasi sama, dan tanggal berselisih maksimal 3 hari; duplikat digabung, data yang lebih lengkap dipertahankan",
+    "tasks": [
+     "T-035"
+    ]
+   },
+   "BR-04": {
+    "text": "Melamar ulang ke lowongan yang sama setelah lebih dari 3 hari dicatat sebagai lamaran baru",
+    "tasks": [
+     "T-035"
+    ]
+   },
+   "BR-10": {
+    "text": "Hanya email dari daftar pengirim atau domain terkait lowongan yang diproses; email lain tidak dibaca",
+    "tasks": [
+     "T-065"
+    ]
+   },
+   "BR-11": {
+    "text": "Jenis email: `confirmation`, `assessment`, `interview`, `offer`, `rejection`, `other`; email `other` diabaikan",
+    "tasks": [
+     "T-033"
+    ]
+   },
+   "BR-12": {
+    "text": "Perusahaan ditentukan berurutan: tenant ATS dari subdomain atau link, lalu domain pengirim ke tabel alias, lalu fuzzy match nama ternormalisasi (Jaro-Winkler minimal 0,9)",
+    "tasks": [
+     "T-032"
+    ]
+   },
+   "BR-13": {
+    "text": "Normalisasi nama: huruf kecil, hapus \"PT\", \"Tbk\", \"Indonesia\", dan tanda baca",
+    "tasks": [
+     "T-032"
+    ]
+   },
+   "BR-14": {
+    "text": "Kandidat lamaran: `company_id` sama, `applied_at` sebelum tanggal email, maksimal 180 hari",
+    "tasks": [
+     "T-034"
+    ]
+   },
+   "BR-15": {
+    "text": "Skor: ID atau URL lowongan cocok +100; thread sudah terhubung +100; kemiripan posisi 0 sampai +40; platform cocok +10; kebaruan 0 sampai +10; transisi status tidak wajar -20",
+    "tasks": [
+     "T-034"
+    ]
+   },
+   "BR-16": {
+    "text": "Keputusan: skor tertinggi di atas 80 dan selisih dengan kandidat kedua di atas 20, hubungkan otomatis; satu kandidat dengan perusahaan cocok, hubungkan otomatis; skor mirip, masuk Review; tanpa kandidat dan jenis `confirmation`, buat lamaran baru; tanpa kandidat dan jenis lain, buat lamaran baru berlabel \"ditemukan dari email\"",
+    "tasks": [
+     "T-034"
+    ]
+   },
+   "BR-17": {
+    "text": "Pilihan pengguna di Review disimpan sebagai pemetaan thread dan alias, dan berlaku untuk email berikutnya",
+    "tasks": [
+     "T-034",
+     "T-074"
+    ]
+   },
+   "BR-18": {
+    "text": "Pengguna memilih tepat satu akun Gmail yang dipantau; akun lain tidak dibaca (EC-01)",
+    "tasks": [
+     "T-065",
+     "T-077"
+    ]
+   },
+   "BR-20": {
+    "text": "Status: `applied`, `assessment`, `interview`, `offer`, `rejected`, `ghosted`, `withdrawn`",
+    "tasks": [
+     "T-035"
+    ]
+   },
+   "BR-21": {
+    "text": "Transisi otomatis yang sah: applied ke assessment, interview, offer, atau rejected; assessment ke interview, offer, atau rejected; interview ke interview (tahap lanjutan), offer, atau rejected; ghosted ke status mana pun jika ada email baru",
+    "tasks": [
+     "T-035"
+    ]
+   },
+   "BR-22": {
+    "text": "Status otomatis tidak boleh mundur; transisi tidak sah masuk Review",
+    "tasks": [
+     "T-035"
+    ]
+   },
+   "BR-23": {
+    "text": "`ghosted` diberikan otomatis setelah 30 hari tanpa email lanjutan, hanya dari `applied` atau `assessment`",
+    "tasks": [
+     "T-035",
+     "T-06A"
+    ]
+   },
+   "BR-24": {
+    "text": "Pengguna boleh mengubah status apa pun secara manual, termasuk `withdrawn`; perubahan manual tidak ditimpa otomatis kecuali ada email baru yang lebih baru",
+    "tasks": [
+     "T-035",
+     "T-073"
+    ]
+   },
+   "BR-25": {
+    "text": "Setiap perubahan status dicatat di timeline beserta sumber dan waktunya",
+    "tasks": [
+     "T-035",
+     "T-073"
+    ]
+   },
+   "BR-26": {
+    "text": "Jika extension dan dashboard mengubah lamaran yang sama, perubahan dengan `updated_at` terbaru yang berlaku (EC-13)",
+    "tasks": [
+     "T-035",
+     "T-044"
+    ]
+   },
+   "BR-30": {
+    "text": "Saran follow-up muncul sekali setelah 14 hari tanpa kabar, hanya untuk status `applied` atau `assessment`",
+    "tasks": [
+     "T-06A"
+    ]
+   },
+   "BR-31": {
+    "text": "Sistem tidak pernah mengirim email atas nama pengguna",
+    "tasks": [
+     "T-06A"
+    ]
+   },
+   "BR-32": {
+    "text": "Link kalender hanya dibuat jika tanggal dan jam berhasil diekstrak; jika tidak, tombol tidak ditampilkan",
+    "tasks": [
+     "T-073"
+    ]
+   },
+   "BR-40": {
+    "text": "Kandidat rule dari AI aktif hanya setelah dikonfirmasi minimal 3 pengguna berbeda atau disetujui admin",
+    "tasks": [
+     "T-089"
+    ]
+   },
+   "BR-41": {
+    "text": "Rule berisi data saja (pola URL, selector, teks penanda), tanpa kode",
+    "tasks": [
+     "T-037",
+     "T-050"
+    ]
+   },
+   "BR-42": {
+    "text": "Kill switch berlaku untuk semua pengguna maksimal 24 jam setelah dipublikasikan, atau segera saat extension dibuka",
+    "tasks": [
+     "T-063"
+    ]
+   },
+   "BR-43": {
+    "text": "Data yang dikirim ke server untuk rule learning hanya berasal dari halaman lowongan publik dan sudah dibersihkan dari email, nomor telepon, dan nama pengguna",
+    "tasks": [
+     "T-039"
+    ]
+   },
+   "BR-50": {
+    "text": "Skor risiko lowongan dihitung dari sinyal: permintaan uang, email gratisan untuk perusahaan besar, kontak hanya WhatsApp, link pendek, domain tidak cocok atau baru, gaji tidak wajar, desakan waktu, laporan pengguna",
+    "tasks": [
+     "T-036"
+    ]
+   },
+   "BR-51": {
+    "text": "Level risiko: aman, waspada, bahaya; permintaan uang langsung menghasilkan level bahaya",
+    "tasks": [
+     "T-036"
+    ]
+   },
+   "BR-52": {
+    "text": "Laporan lowongan palsu wajib disertai bukti; satu akun hanya bisa melaporkan satu lowongan sekali",
+    "tasks": [
+     "T-047"
+    ]
+   },
+   "BR-53": {
+    "text": "Label laporan muncul setelah 3 laporan dari akun berbeda atau review admin, dengan teks \"dilaporkan oleh X pengguna\"",
+    "tasks": [
+     "T-047"
+    ]
+   },
+   "BR-54": {
+    "text": "Sanggahan perusahaan ditinjau admin; label bisa dicabut",
+    "tasks": [
+     "T-047",
+     "T-079"
+    ]
+   },
+   "BR-55": {
+    "text": "Indikator ghost job muncul jika lowongan tayang lebih dari 60 hari, sering di-repost, berlabel \"urgently hiring\" terus-menerus, atau perusahaan tidak pernah membalas lamaran pengguna sebelumnya",
+    "tasks": [
+     "T-036",
+     "T-076"
+    ]
+   },
+   "BR-56": {
+    "text": "Akun harus berumur minimal 7 hari sebelum bisa melaporkan lowongan palsu",
+    "tasks": [
+     "T-047"
+    ]
+   },
+   "BR-60": {
+    "text": "Data lamaran hanya disimpan di server dalam bentuk ciphertext",
+    "tasks": [
+     "T-041",
+     "T-044"
+    ]
+   },
+   "BR-61": {
+    "text": "Isi email tidak pernah dikirim ke server",
+    "tasks": [
+     "T-065"
+    ]
+   },
+   "BR-62": {
+    "text": "File CV tidak pernah diunggah ke server Jejakerja; hanya hash, nama file, dan ukuran yang dicatat, terenkripsi",
+    "tasks": [
+     "T-064"
+    ]
+   },
+   "BR-63": {
+    "text": "Hapus akun menghapus seluruh data pengguna di server tanpa sisa, kecuali laporan lowongan palsu yang dianonimkan",
+    "tasks": [
+     "T-043"
+    ]
+   },
+   "BR-64": {
+    "text": "Statistik versi CV dengan kurang dari 15 lamaran diberi peringatan sampel kecil",
+    "tasks": [
+     "T-075"
+    ]
+   },
+   "BR-65": {
+    "text": "Kunci enkripsi tidak pernah dikirim ke server dalam bentuk yang bisa dibaca",
+    "tasks": [
+     "T-031",
+     "T-062"
+    ]
+   }
+  },
+  "KPI": {
+   "KPI-01": {
+    "text": "Precision deteksi lamaran: Minimal 95%",
+    "tasks": [
+     "T-038"
+    ]
+   },
+   "KPI-02": {
+    "text": "Recall deteksi lamaran (platform yang didukung): Minimal 90%",
+    "tasks": [
+     "T-038"
+    ]
+   },
+   "KPI-03": {
+    "text": "Akurasi klasifikasi status email: Minimal 90%",
+    "tasks": [
+     "T-038"
+    ]
+   },
+   "KPI-04": {
+    "text": "Waktu backfill 100 email: Kurang dari 10 menit",
+    "tasks": [
+     "T-066"
+    ]
+   },
+   "KPI-05": {
+    "text": "Vulnerability kritis dan tinggi terbuka saat rilis: 0",
+    "tasks": [
+     "T-081",
+     "T-08B"
+    ]
+   },
+   "KPI-06": {
+    "text": "Tester UAT yang menyetujui: Minimal 3",
+    "tasks": [
+     "T-084"
+    ]
+   }
+  }
+ },
+ "acceptanceCriteria": {
+  "AC-01.1": {
+   "text": "Given pengguna membuka halaman detail lowongan di platform yang didukung, When halaman selesai dimuat, Then judul, perusahaan, lokasi, dan URL tersimpan sementara di extension.",
+   "tasks": [
+    "T-050",
+    "T-064"
+   ]
+  },
+  "AC-02.1": {
+   "text": "Given konteks lowongan tersimpan, When halaman atau penanda sukses apply muncul, Then lamaran baru berstatus `applied` dibuat dengan tanggal hari itu.",
+   "tasks": [
+    "T-050",
+    "T-064"
+   ]
+  },
+  "AC-02.2": {
+   "text": "Given penanda sukses tidak muncul, When pengguna meninggalkan halaman, Then tidak ada lamaran yang dibuat.",
+   "tasks": [
+    "T-050",
+    "T-064"
+   ]
+  },
+  "AC-02.3": {
+   "text": "Given golden dataset, When CI berjalan, Then precision minimal 95% dan recall minimal 90%.",
+   "tasks": [
+    "T-050",
+    "T-064"
+   ]
+  },
+  "AC-03.1": {
+   "text": "Given pengguna di halaman mana pun, When menekan \"Simpan lamaran\" di popup, Then form terisi otomatis dari halaman dan bisa diedit sebelum disimpan.",
+   "tasks": [
+    "T-068"
+   ]
+  },
+  "AC-04.1": {
+   "text": "Given platform dinonaktifkan di config, When extension memuat config, Then deteksi platform itu berhenti dan popup menampilkan tombol manual.",
+   "tasks": [
+    "T-063"
+   ]
+  },
+  "AC-05.1": {
+   "text": "Given file rule dengan tanda tangan tidak valid atau gagal validasi schema, When extension memuatnya, Then rule ditolak dan rule terakhir yang valid tetap dipakai.",
+   "tasks": [
+    "T-037",
+    "T-063"
+   ]
+  },
+  "AC-06.1": {
+   "text": "Given pembacaan Gmail aktif, When email dari pengirim terkait lowongan tiba dan Gmail web terbuka, Then email diproses dalam 1 menit.",
+   "tasks": [
+    "T-065"
+   ]
+  },
+  "AC-06.2": {
+   "text": "Given email bukan dari pengirim terkait lowongan, When diproses, Then isinya tidak dibaca lebih lanjut dan tidak disimpan.",
+   "tasks": [
+    "T-065"
+   ]
+  },
+  "AC-07.1": {
+   "text": "Given pengguna menjalankan backfill, When proses berjalan, Then progress ditampilkan dan proses bisa dilanjutkan setelah tab ditutup.",
+   "tasks": [
+    "T-066"
+   ]
+  },
+  "AC-07.2": {
+   "text": "Given 100 email lowongan, When backfill berjalan, Then selesai dalam kurang dari 10 menit.",
+   "tasks": [
+    "T-066"
+   ]
+  },
+  "AC-08.1": {
+   "text": "Given golden dataset email, When klasifikasi diuji, Then akurasi minimal 90%.",
+   "tasks": [
+    "T-033",
+    "T-065",
+    "T-067"
+   ]
+  },
+  "AC-08.2": {
+   "text": "Given Gemini Nano tidak tersedia, When rule tidak cocok, Then email masuk antrian Review, bukan gagal diam-diam.",
+   "tasks": [
+    "T-033",
+    "T-065",
+    "T-067"
+   ]
+  },
+  "AC-09.1": {
+   "text": "Given email dengan thread atau ID lowongan yang sudah terhubung, When diproses, Then terhubung otomatis ke lamaran yang benar.",
+   "tasks": [
+    "T-034",
+    "T-065"
+   ]
+  },
+  "AC-09.2": {
+   "text": "Given skor tertinggi di atas 80 dan selisih dengan kandidat kedua di atas 20, When diproses, Then terhubung otomatis.",
+   "tasks": [
+    "T-034",
+    "T-065"
+   ]
+  },
+  "AC-10.1": {
+   "text": "Given beberapa kandidat dengan skor mirip, When diproses, Then email masuk antrian Review dengan 2 sampai 3 pilihan.",
+   "tasks": [
+    "T-065",
+    "T-074"
+   ]
+  },
+  "AC-11.1": {
+   "text": "Given lamaran `applied` tanpa email lanjutan selama 30 hari, When pengecekan harian berjalan, Then status berubah menjadi `ghosted`.",
+   "tasks": [
+    "T-035",
+    "T-065",
+    "T-06A"
+   ]
+  },
+  "AC-11.2": {
+   "text": "Given email rejection untuk lamaran berstatus `offer`, When diproses, Then status tidak berubah otomatis dan masuk antrian Review.",
+   "tasks": [
+    "T-035",
+    "T-065",
+    "T-06A"
+   ]
+  },
+  "AC-11.3": {
+   "text": "Setiap perubahan status tercatat di timeline beserta sumbernya.",
+   "tasks": [
+    "T-035",
+    "T-065",
+    "T-06A"
+   ]
+  },
+  "AC-12.1": {
+   "text": "Given lamaran dari extension dan email dengan perusahaan dan posisi sama dalam rentang 3 hari, When diproses, Then keduanya digabung menjadi satu.",
+   "tasks": [
+    "T-035"
+   ]
+  },
+  "AC-13.1": {
+   "text": "Given pengguna memilih lamaran di antrian Review, When email berikutnya di thread yang sama tiba, Then terhubung otomatis tanpa Review.",
+   "tasks": [
+    "T-074"
+   ]
+  },
+  "AC-14.1": {
+   "text": "Given pengguna menekan login Google, When berhasil, Then extension dan dashboard memakai sesi akun yang sama.",
+   "tasks": [
+    "T-042",
+    "T-061",
+    "T-071"
+   ]
+  },
+  "AC-15.1": {
+   "text": "Given data lamaran disimpan, When diperiksa di database, Then hanya ada ciphertext tanpa teks perusahaan atau posisi yang terbaca.",
+   "tasks": [
+    "T-030",
+    "T-031",
+    "T-043",
+    "T-062",
+    "T-071"
+   ]
+  },
+  "AC-15.2": {
+   "text": "Given pengguna kehilangan passkey, When memasukkan recovery code yang benar, Then data bisa didekripsi kembali.",
+   "tasks": [
+    "T-030",
+    "T-031",
+    "T-043",
+    "T-062",
+    "T-071"
+   ]
+  },
+  "AC-16.1": {
+   "text": "Given lamaran dibuat di extension, When dashboard dibuka, Then lamaran muncul dalam 1 menit.",
+   "tasks": [
+    "T-030",
+    "T-044",
+    "T-062"
+   ]
+  },
+  "AC-17.1": {
+   "text": "Given pengguna menekan ekspor, When selesai, Then file CSV dan JSON berisi seluruh lamaran yang sudah didekripsi terunduh.",
+   "tasks": [
+    "T-077"
+   ]
+  },
+  "AC-18.1": {
+   "text": "Given pengguna mengonfirmasi hapus akun, When proses selesai, Then seluruh data pengguna terhapus dari database dan sesi diakhiri.",
+   "tasks": [
+    "T-043",
+    "T-077"
+   ]
+  },
+  "AC-19.1": {
+   "text": "Given pengguna memilih file CV di form apply, When file dipilih, Then hash dihitung lokal dan file tidak pernah diunggah ke server Jejakerja.",
+   "tasks": [
+    "T-064",
+    "T-075"
+   ]
+  },
+  "AC-20.1": {
+   "text": "Given versi CV dengan kurang dari 15 lamaran, When funnel ditampilkan, Then ada peringatan sampel kecil.",
+   "tasks": [
+    "T-075"
+   ]
+  },
+  "AC-21.1": {
+   "text": "Given lowongan meminta transfer biaya, When halaman atau email diproses, Then peringatan level \"bahaya\" ditampilkan beserta alasannya.",
+   "tasks": [
+    "T-036",
+    "T-068",
+    "T-076"
+   ]
+  },
+  "AC-22.1": {
+   "text": "Given laporan tanpa bukti, When dikirim, Then laporan ditolak.",
+   "tasks": [
+    "T-047",
+    "T-068",
+    "T-076"
+   ]
+  },
+  "AC-22.2": {
+   "text": "Given laporan dari akun berbeda belum mencapai ambang, When pengguna lain membuka lowongan itu, Then belum ada peringatan.",
+   "tasks": [
+    "T-047",
+    "T-068",
+    "T-076"
+   ]
+  },
+  "AC-22.3": {
+   "text": "Label yang ditampilkan berbunyi \"dilaporkan oleh X pengguna\", bukan \"penipuan\".",
+   "tasks": [
+    "T-047",
+    "T-068",
+    "T-076"
+   ]
+  },
+  "AC-23.1": {
+   "text": "Given lowongan tayang lebih dari 60 hari atau sering di-repost, When dibuka, Then ditampilkan indikator kemungkinan ghost job.",
+   "tasks": [
+    "T-076"
+   ]
+  },
+  "AC-24.1": {
+   "text": "Given email interview berisi tanggal dan jam, When ditampilkan, Then tombol kalender membuka Google Calendar dengan data terisi.",
+   "tasks": [
+    "T-073",
+    "T-076"
+   ]
+  },
+  "AC-25.1": {
+   "text": "Given lamaran 14 hari tanpa kabar, When pengguna menekan follow-up, Then Gmail compose terbuka dengan draf terisi dan tidak ada email yang terkirim otomatis.",
+   "tasks": [
+    "T-06A",
+    "T-073"
+   ]
+  },
+  "AC-26.1": {
+   "text": "Given reminder aktif, When jadwal tiba, Then notifikasi browser muncul.",
+   "tasks": [
+    "T-06A"
+   ]
+  },
+  "AC-27.1": {
+   "text": "Given halaman lowongan tidak dikenali, When dikirim ke server, Then hanya URL, judul, dan teks halaman publik yang dikirim, tanpa data pribadi.",
+   "tasks": [
+    "T-048",
+    "T-06B"
+   ]
+  },
+  "AC-27.2": {
+   "text": "Given kandidat rule dari AI, When belum divalidasi, Then rule tidak aktif untuk pengguna mana pun.",
+   "tasks": [
+    "T-048",
+    "T-06B"
+   ]
+  },
+  "AC-28.1": {
+   "text": "Given pengguna melaporkan salah deteksi, When terkirim, Then laporan tercatat dengan versi rule dan platform.",
+   "tasks": [
+    "T-047"
+   ]
+  },
+  "AC-29.1": {
+   "text": "Given koreksi alias perusahaan, When diterapkan, Then matching pengguna lain memakai alias tersebut.",
+   "tasks": [
+    "T-046"
+   ]
+  },
+  "AC-30.1": {
+   "text": "Landing page memuat tautan privacy policy dan terms of service yang bisa diakses tanpa login.",
+   "tasks": [
+    "T-078",
+    "T-090"
+   ]
+  },
+  "AC-31.1": {
+   "text": "Dashboard menampilkan tabel dan kanban; perpindahan status di kanban tersimpan.",
+   "tasks": [
+    "T-072",
+    "T-073",
+    "T-090"
+   ]
+  },
+  "AC-32.1": {
+   "text": "Given pembacaan Gmail dimatikan, When Gmail web dibuka, Then extension tidak membaca email apa pun.",
+   "tasks": [
+    "T-077",
+    "T-090"
+   ]
+  },
+  "AC-33.1": {
+   "text": "Popup menampilkan status halaman saat ini dan 5 lamaran terakhir.",
+   "tasks": [
+    "T-068",
+    "T-090"
+   ]
+  },
+  "AC-34.1": {
+   "text": "Onboarding tidak bisa dilewati sebelum kunci enkripsi dan recovery code dibuat.",
+   "tasks": [
+    "T-069",
+    "T-090"
+   ]
+  },
+  "AC-35.1": {
+   "text": "Given browser berbahasa Inggris dan pengguna belum memilih bahasa, When extension atau dashboard dibuka pertama kali, Then antarmuka tampil dalam bahasa Inggris.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-35.2": {
+   "text": "Given browser berbahasa selain Indonesia dan Inggris, When dibuka pertama kali, Then antarmuka tampil dalam bahasa Indonesia.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-35.3": {
+   "text": "Given pengguna mengganti bahasa di Pengaturan, When disimpan, Then extension dan dashboard memakai bahasa itu tanpa reload penuh dan pilihan tersinkron antar perangkat.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-35.4": {
+   "text": "Landing tersedia di `/` (Indonesia) dan `/en` (Inggris) dengan atribut `lang` dan tautan `hreflang` yang benar.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-35.5": {
+   "text": "Draf follow-up memakai bahasa antarmuka dan bisa diganti sebelum Gmail compose dibuka.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-35.6": {
+   "text": "Tidak ada kunci pesan yang hilang di kedua bahasa (dicek otomatis di CI).",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-36.1": {
+   "text": "Given tema Sistem, When perangkat memakai mode gelap, Then extension dan dashboard tampil gelap.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-36.2": {
+   "text": "Given pengguna memilih Terang atau Gelap, When halaman dimuat ulang, Then tema tetap dan tidak ada kedipan tema lain.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-36.3": {
+   "text": "Semua pasangan teks dan latar di kedua tema lulus kontras WCAG AA.",
+   "tasks": [
+    "T-014",
+    "T-060",
+    "T-070",
+    "T-077",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-R.1": {
+   "text": "Given lebar layar 360 px, When dashboard dibuka, Then navigasi pindah ke bottom navigation, kartu statistik menjadi 2 kolom, kanban diganti daftar dengan filter status, dan tidak ada scroll horizontal pada halaman.",
+   "tasks": [
+    "T-070",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-R.2": {
+   "text": "Given lebar layar 768 sampai 1023 px, When dashboard dibuka, Then sidebar bisa diciutkan dan kanban bisa digeser horizontal.",
+   "tasks": [
+    "T-070",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-R.3": {
+   "text": "Tabel Semua lamaran berubah menjadi daftar kartu di bawah 768 px.",
+   "tasks": [
+    "T-070",
+    "T-080",
+    "T-090"
+   ]
+  },
+  "AC-R.4": {
+   "text": "Landing di HP menampilkan informasi bahwa extension dipasang dari Chrome desktop.",
+   "tasks": [
+    "T-070",
+    "T-080",
+    "T-090"
+   ]
+  }
+ },
+ "wp": {
+  "WP-0": "Persiapan",
+  "WP-1": "Fondasi engineering",
+  "WP-2": "Spike Gmail web",
+  "WP-3": "jejakerja-core",
+  "WP-4": "jejakerja-api",
+  "WP-5": "jejakerja-rules",
+  "WP-6": "jejakerja-extension",
+  "WP-7": "jejakerja-web",
+  "WP-8": "Kualitas dan keamanan",
+  "WP-9": "DevSecOps dan portofolio security",
+  "WP-10": "Desain UI"
+ },
+ "counts": {
+  "FR": 36,
+  "NFR": 30,
+  "SR": 24,
+  "BR": 40,
+  "KPI": 6,
+  "US": 26,
+  "AC": 59,
+  "tasks": 70
+ }
+}
